@@ -1,6 +1,352 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-11-30",
+    "headline": "Wall Street ends a shortened session up 1.6% and a strong week, DAX closes at 25,441 (+0.9%); Rheinmetall trims its 2030 targets but the shares rise, and today brings German inflation",
+    "intro": "Stocks ended last week on a firm note: US shares had their best week since April 2025 and the DAX gained 2.6%, although November as a whole still finished lower in Europe and the US. Today's focus is German flash inflation at 14:00 and a speech by ECB President Lagarde, with Monday's Asian session figures not yet verified at the time of writing.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,441.24",
+        "change": "+0.90%",
+        "asOf": "Xetra close Fri 27 Nov (dpa-AFX)",
+        "source": {
+          "label": "aktiencheck: DAX Wochenbilanz 25.441 Punkte, plus 2,6 Prozent (27 Nov)",
+          "url": "https://aktiencheck.de/artikel/dax-wochenbilanz-25441-punkte-plus-26-prozent-rente-zoelle-eu-gipfel-und-fed"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "29,705.60",
+        "change": "+1.51%",
+        "asOf": "Close Fri 27 Nov",
+        "source": {
+          "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+          "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,089.20",
+        "change": "+1.24%",
+        "asOf": "Close Fri 27 Nov",
+        "source": {
+          "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+          "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,297.49",
+        "change": "+1.60%",
+        "asOf": "Close Fri 27 Nov (shortened session, early close 13:00 New York time)",
+        "source": {
+          "label": "Alain Guillot: Stock Market Recap, 27 Nov 2026",
+          "url": "https://www.alainguillot.com/stock-market-recap-november-27-2026/"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,129.50",
+        "change": "+2.31%",
+        "asOf": "Close Fri 27 Nov (shortened session)",
+        "source": {
+          "label": "Alain Guillot: Stock Market Recap, 27 Nov 2026",
+          "url": "https://www.alainguillot.com/stock-market-recap-november-27-2026/"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,774.94",
+        "change": "+1.18%",
+        "asOf": "Close Fri 27 Nov (shortened session)",
+        "source": {
+          "label": "Alain Guillot: Stock Market Recap, 27 Nov 2026",
+          "url": "https://www.alainguillot.com/stock-market-recap-november-27-2026/"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified Friday or Monday close found this morning; last verified close was 57,499.16 on Thu 26 Nov (AP)",
+        "source": {
+          "label": "AP via WSLS: Asian shares rebound led by AI stocks, 26 Nov",
+          "url": "https://www.wsls.com/business/2026/11/26/asian-shares-rebound-led-by-ai-stocks-after-wall-street-pares-sharp-losses/"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0963",
+        "change": "not available",
+        "asOf": "Fri 27 Nov, evening (Börsenradio)",
+        "source": {
+          "label": "Börsenradio Schlussbericht 27.11.26",
+          "url": "https://www.brn-ag.de/46140-DAX-Silber-Rally-literarischer-Adventskalender"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,648 USD",
+        "change": "+2.3%",
+        "asOf": "Fri 27 Nov (Lang & Schwarz quote via Goldesel); Börsenradio quoted about 3,671 USD, so the exact close varies by source",
+        "source": {
+          "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+          "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "about 95 USD",
+        "change": "−1.5%",
+        "asOf": "Fri 27 Nov, afternoon (Goldesel); Börsenradio quoted about 97 USD",
+        "source": {
+          "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+          "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "about 59,800 USD",
+        "change": "−1%",
+        "asOf": "Fri 27 Nov, evening (Goldesel)",
+        "source": {
+          "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+          "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "3.28%",
+        "change": "not available",
+        "asOf": "Fri 27 Nov (dpa-AFX, via aktiencheck)",
+        "source": {
+          "label": "aktiencheck: DAX-Analyse – Rheinmetall kappt die Ziele und führt die Rally an (27 Nov)",
+          "url": "https://aktiencheck.de/artikel/dax-analyse-rheinmetall-kappt-ziele-und-fuehrt-rally-an-commerzbank-faellt"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "4.93%",
+        "change": "not available",
+        "asOf": "Fri 27 Nov (Goldesel); another source gave 4.92%",
+        "source": {
+          "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+          "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Wall Street rebounds in a shortened session and posts its best week since April 2025",
+        "summary": "US stocks rose sharply on Friday in a session that ended early at 13:00 New York time: the S&P 500 gained 1.6%, the Nasdaq Composite 2.3% and the Dow 1.2%. Chip and AI-related shares led, with Micron, AMD and Broadcom among the winners. For the week the S&P 500 rose about 5.6% and the Nasdaq about 6.7%. Even so, the S&P 500 and Nasdaq ended November 3.7% and 5.1% lower than at the end of October, based on closing levels.",
+        "whyItMatters": "A strong week after a sharp sell-off shows how quickly sentiment around AI shares has been swinging; thin holiday volumes can exaggerate moves in either direction.",
+        "sources": [
+          {
+            "label": "Alain Guillot: Stock Market Recap, 27 Nov 2026",
+            "url": "https://www.alainguillot.com/stock-market-recap-november-27-2026/"
+          },
+          {
+            "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+            "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+          }
+        ]
+      },
+      {
+        "title": "Rheinmetall trims its 2030 targets, yet the shares rise 3.3%",
+        "summary": "At its capital markets day, Rheinmetall set 2030 sales of €33–37bn and an operating profit of €6.6–7.4bn, with a margin of about 20%, according to reports; these are lower than earlier ambitions, but close to the €36.8bn analysts had averaged, per aktiencheck. The 2026 outlook was confirmed. The share closed at €791.10 and was the top DAX gainer. CEO Armin Papperger was quoted as saying the company is now more conservative, and LBBW cut its target to €1,150 while keeping its Buy rating.",
+        "whyItMatters": "The reaction suggests that investors had already expected lower targets, a reminder that a share price responds to results versus expectations, not to the headline numbers alone.",
+        "sources": [
+          {
+            "label": "aktiencheck: DAX-Analyse – Rheinmetall kappt die Ziele und führt die Rally an (27 Nov)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-rheinmetall-kappt-ziele-und-fuehrt-rally-an-commerzbank-faellt"
+          },
+          {
+            "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+            "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+          }
+        ]
+      },
+      {
+        "title": "Euro-area data point to easing inflation but weak sentiment",
+        "summary": "French consumer prices rose 3.2% in November (from 3.7%), below the 3.6% forecast, and Spain's rate eased to 4.1% from 4.9%. Euro-area consumer confidence fell to 95.8, the lowest since June, while consumers' inflation expectations rose to 3.5%. German unemployment fell by 19,000 in unadjusted terms to 2.936 million, though it was up 9,000 after seasonal adjustment. Commentators cited by aktiencheck still describe an ECB rate hike on 17 December as very likely.",
+        "whyItMatters": "Euro-area inflation readings today and tomorrow will help show whether price pressure is easing enough to change expectations for the ECB's December decision.",
+        "sources": [
+          {
+            "label": "aktiencheck: DAX-Analyse – Rheinmetall kappt die Ziele und führt die Rally an (27 Nov)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-rheinmetall-kappt-ziele-und-fuehrt-rally-an-commerzbank-faellt"
+          }
+        ]
+      },
+      {
+        "title": "SAP job-cut report grows to 10,000–15,000 roles, decision expected early 2027",
+        "summary": "Last week Bloomberg reported that SAP was weighing about 10,000 job cuts. A report attributed to Süddeutsche Zeitung, relayed by FirstSquawk and cited by Goldesel, now puts the possible range at 10,000 to 15,000, with a decision expected in early 2027. SAP had declined to confirm the earlier report. The share closed at €195.64, up 0.77%.",
+        "whyItMatters": "Large restructurings can lift profitability but also bring one-off costs and uncertainty, and they show how software groups are reacting to AI.",
+        "sources": [
+          {
+            "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+            "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+          },
+          {
+            "label": "aktiencheck: DAX-Analyse – Rheinmetall kappt die Ziele und führt die Rally an (27 Nov)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-rheinmetall-kappt-ziele-und-fuehrt-rally-an-commerzbank-faellt"
+          }
+        ]
+      },
+      {
+        "title": "Nvidia: report on Blackwell chips in China, rising on the day",
+        "summary": "Bloomberg, as cited by Goldesel, reported that Nvidia Blackwell chips were installed in a data centre in Shanghai linked to a firm called Megaspeed, which touches on US export restrictions. Nvidia closed at $150.49, up about 0.8%, and was described as lagging other chip stocks. The same source says President Trump mentioned a possible government stake in Nvidia, comparable to the one in Intel; this is unconfirmed and no detail was given.",
+        "whyItMatters": "Export-control questions and political involvement are regulatory risks for chip companies that can affect sentiment independently of demand.",
+        "sources": [
+          {
+            "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+            "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+          },
+          {
+            "label": "Alain Guillot: Stock Market Recap, 27 Nov 2026",
+            "url": "https://www.alainguillot.com/stock-market-recap-november-27-2026/"
+          }
+        ]
+      },
+      {
+        "title": "Silver and gold jump, oil eases while OPEC+ met on Sunday",
+        "summary": "Silver gained between 4.5% and 6.2% on Friday depending on the quote, to about $44 an ounce, and gold rose around 2.3–2.9% to roughly $3,650–3,670 after touching its lowest level since September 2025 earlier in the week. Brent crude eased to about $95 per barrel. Reuters, via Eurasia Business News, said OPEC+ was expected to keep production targets unchanged through at least the first quarter of 2027 at its Sunday meeting; the outcome was not verified this morning.",
+        "whyItMatters": "Oil prices feed directly into inflation expectations and therefore into central bank decisions.",
+        "sources": [
+          {
+            "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+            "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+          },
+          {
+            "label": "Eurasia Business News: US stock market today, 27 Nov 2026",
+            "url": "https://eurasiabusinessnews.com/2026/11/27/u-s-stock-market-today-november-27-2026-tech-rebounds-in-shortened-black-friday-session/"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "change": "+0.77% to €195.64 (Xetra close Fri 27 Nov)",
+        "note": "Reports on a possible cut of 10,000–15,000 jobs continue, with a decision expected in early 2027 according to a report attributed to Süddeutsche Zeitung; SAP has not confirmed it.",
+        "sources": [
+          {
+            "label": "aktiencheck: DAX-Analyse – Rheinmetall kappt die Ziele und führt die Rally an (27 Nov)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-rheinmetall-kappt-ziele-und-fuehrt-rally-an-commerzbank-faellt"
+          },
+          {
+            "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+            "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+          }
+        ]
+      },
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "+0.8% to $150.49 (US close Fri 27 Nov)",
+        "note": "A Bloomberg report on Blackwell chips in a Shanghai data centre drew attention, but the shares ended higher. A comment on a possible US government stake was mentioned without detail.",
+        "sources": [
+          {
+            "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+            "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+          },
+          {
+            "label": "Alain Guillot: Stock Market Recap, 27 Nov 2026",
+            "url": "https://www.alainguillot.com/stock-market-recap-november-27-2026/"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "change": "+0.92% to €252.60 (Xetra close Fri 27 Nov)",
+        "note": "No significant news",
+        "sources": [
+          {
+            "label": "aktiencheck: DAX-Analyse – Rheinmetall kappt die Ziele und führt die Rally an (27 Nov)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-rheinmetall-kappt-ziele-und-fuehrt-rally-an-commerzbank-faellt"
+          }
+        ]
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "change": "+0.87% to €463.40 (Xetra close Fri 27 Nov)",
+        "note": "No significant news",
+        "sources": [
+          {
+            "label": "aktiencheck: DAX-Analyse – Rheinmetall kappt die Ziele und führt die Rally an (27 Nov)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-rheinmetall-kappt-ziele-und-fuehrt-rally-an-commerzbank-faellt"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "note": "No significant news"
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-11-30",
+        "time": "11:00",
+        "event": "MTU Aero Engines: capital markets day (Munich)",
+        "why": "The engine maker is expected to present longer-term targets."
+      },
+      {
+        "date": "2026-11-30",
+        "time": "14:00",
+        "event": "Germany: flash inflation (November)",
+        "why": "Key input for ECB expectations ahead of its 17 December meeting."
+      },
+      {
+        "date": "2026-11-30",
+        "time": "15:30",
+        "event": "ECB President Lagarde at the European Parliament",
+        "why": "Her remarks may hint at the thinking behind the December decision."
+      },
+      {
+        "date": "2026-12-01",
+        "time": "11:00",
+        "event": "Euro area: flash inflation (November); US ISM manufacturing at 16:00",
+        "why": "Forecast is 3.9% after 4.0% in the previous month, per Investing.com cited by aktiencheck."
+      },
+      {
+        "date": "2026-12-02",
+        "time": "22:00",
+        "event": "Salesforce quarterly results (after US close)",
+        "why": "A read on enterprise software demand, relevant for SAP."
+      },
+      {
+        "date": "2026-12-03",
+        "time": "22:05",
+        "event": "Deutsche Börse DAX index review; US ISM services at 16:00",
+        "why": "Index changes can move individual stocks."
+      },
+      {
+        "date": "2026-12-04",
+        "time": "14:30",
+        "event": "US jobs report (November)",
+        "why": "Forecast is about 90,000 new jobs (previous 165,000) with unemployment at 4.1%; it feeds into the Fed's December decision."
+      }
+    ],
+    "learn": {
+      "term": "Operating margin",
+      "explanation": "Operating margin shows how many cents of operating profit a company keeps from each euro of sales, before interest and taxes. Rheinmetall, for example, targets a margin of about 20% in 2030, which on sales of €33–37bn would mean an operating profit of roughly €6.6–7.4bn. A higher margin means the company turns more of its revenue into profit, but margins can swing with costs, product mix and one-off items. Comparing a company's margin with its own history and with competitors usually says more than a single figure."
+    }
+  },
+  {
     "date": "2026-11-27",
     "headline": "DAX rebounds 2.1% to 25,216 as the tech selloff pauses over the US holiday; SAP is reported to weigh 10,000 job cuts and Rheinmetall sets new targets today",
     "intro": "German stocks recovered strongly on Thursday while Wall Street was closed for Thanksgiving, and Asian shares edged higher on Friday after a rough month. Today brings Rheinmetall's new 2030 targets, German jobs data and a shortened US session that ends at 13:00 New York time, so trading may stay thin.",

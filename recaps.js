@@ -1,6 +1,136 @@
 // Market Briefing – recaps. Newest first. Weekly on Fridays, monthly on the last trading day of the month.
 window.MARKET_BRIEFING_RECAPS = [
   {
+    "type": "month",
+    "id": "2026-11",
+    "label": "November 2026",
+    "headline": "A month of sharp AI-driven swings: US tech ends lower, Europe holds up better, and rate-hike expectations dominate",
+    "summary": "November was shaped by large swings in AI-related shares, high oil prices and expectations of further rate rises. Between the 30 October and 27 November closes the Nasdaq Composite fell about 5.1% and the S&P 500 3.7%, while the DAX fell 1.5%. Figures run to Friday's close; the final trading day of the month (30 November) is not included.",
+    "performance": [
+      {
+        "name": "DAX (30 Oct–27 Nov)",
+        "weekChange": "−1.46%"
+      },
+      {
+        "name": "MDAX (30 Oct–27 Nov)",
+        "weekChange": "−2.52%"
+      },
+      {
+        "name": "Euro Stoxx 50 (30 Oct–27 Nov)",
+        "weekChange": "−0.69%"
+      },
+      {
+        "name": "S&P 500 (30 Oct–27 Nov)",
+        "weekChange": "−3.73%"
+      },
+      {
+        "name": "Dow Jones (30 Oct–27 Nov)",
+        "weekChange": "−1.92%"
+      },
+      {
+        "name": "Nasdaq Composite (30 Oct–27 Nov)",
+        "weekChange": "−5.14%"
+      },
+      {
+        "name": "Nikkei 225 (month to 27 Nov, early trade, Reuters)",
+        "weekChange": "−8.4%"
+      }
+    ],
+    "top": [
+      {
+        "title": "A sharp mid-month sell-off in US shares",
+        "text": "The S&P 500 fell 8.61% in the week to 20 November, according to 24/7 Wall St., as doubts about AI spending and high bond yields weighed on technology shares.",
+        "sources": [
+          {
+            "label": "24/7 Wall St.: Best Thanksgiving week since 2008 (26 Nov)",
+            "url": "https://247wallst.com/investing/2026/11/26/the-stock-market-is-still-on-track-for-its-best-thanksgiving-week-since-2008/"
+          }
+        ]
+      },
+      {
+        "title": "A violent rebound and Nvidia's CEO reversal",
+        "text": "US indices rebounded strongly from 23 November, helped by news that Nvidia's board reinstated Jensen Huang as CEO. The S&P 500 gained about 5.6% in the week to 27 November, its strongest week since April 2025, according to Goldesel.",
+        "sources": [
+          {
+            "label": "TheStreet: Nvidia's $270 Wall Street upgrade (25 Nov)",
+            "url": "https://www.thestreet.com/investing/nvidias-270-wall-street-upgrade-has-a-surprising-catch"
+          },
+          {
+            "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+            "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+          }
+        ]
+      },
+      {
+        "title": "Rate-hike expectations stay in focus",
+        "text": "Per political.org, the Fed raised its target range to 3.75–4.00% on 16 September and held on 28 October by a 10–2 vote, with two members preferring another increase; markets expect a further move in December. The 10-year US yield ended the month near 4.9%. In Europe, an ECB hike on 17 December is described as very likely by aktiencheck.",
+        "sources": [
+          {
+            "label": "political.org: Stocks surge in holiday-shortened session (27 Nov)",
+            "url": "https://political.org/2026/11/27/stocks-surge-in-holiday-shortened-session-dow-gains-592-points-nasdaq-jumps-2-3/"
+          },
+          {
+            "label": "aktiencheck: DAX-Analyse – Rheinmetall kappt die Ziele und führt die Rally an (27 Nov)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-rheinmetall-kappt-ziele-und-fuehrt-rally-an-commerzbank-faellt"
+          }
+        ]
+      },
+      {
+        "title": "Rheinmetall resets its 2030 targets",
+        "text": "At its capital markets day on 27 November Rheinmetall set 2030 sales of €33–37bn and an operating profit of €6.6–7.4bn. The shares rose 3.3% to €791.10 on the day, about in line with analyst expectations.",
+        "sources": [
+          {
+            "label": "aktiencheck: DAX-Analyse – Rheinmetall kappt die Ziele und führt die Rally an (27 Nov)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-rheinmetall-kappt-ziele-und-fuehrt-rally-an-commerzbank-faellt"
+          }
+        ]
+      },
+      {
+        "title": "SAP weighs a large restructuring",
+        "text": "Bloomberg reported that SAP is considering about 10,000 job cuts; a later report attributed to Süddeutsche Zeitung puts the range at 10,000–15,000 with a decision expected in early 2027. SAP did not confirm either.",
+        "sources": [
+          {
+            "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+            "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+          },
+          {
+            "label": "Reuters via MarketScreener: SAP erwägt wegen KI Abbau von 10.000 Stellen",
+            "url": "https://de.marketscreener.com/boerse-nachrichten/sap-erwaegt-wegen-ki-abbau-von-10-000-stellen-ce7851d9d981ff27"
+          }
+        ]
+      },
+      {
+        "title": "Asian shares have a rough month",
+        "text": "The Nikkei 225 was down about 8.4% for the month as of early trade on 27 November, according to Reuters, with AI-related shares swinging sharply.",
+        "sources": [
+          {
+            "label": "Reuters via MarketScreener: Shares find footing after bruising month",
+            "url": "https://www.marketscreener.com/news/shares-find-footing-after-bruising-month-dollar-set-for-third-monthly-gain-ce7851d9db88f02c"
+          }
+        ]
+      },
+      {
+        "title": "Oil eases from October's highs",
+        "text": "Brent crude traded at about $116 on 30 October according to the October recap, and was about $95 on 27 November per Goldesel, while gold rebounded to about $3,650 after touching its lowest since September 2025.",
+        "sources": [
+          {
+            "label": "Goldesel: Abendupdate 27.11. – DAX mit 2,6 % Wochenplus, Wall Street mit bester Woche seit April 2025",
+            "url": "https://goldesel.de/artikel/abendupdate-27-11-dax-mit-26-wochenplus-wall-street-mit-bester-woche-seit-april-2025-nvidia-trotz-china-bericht-im-plus"
+          },
+          {
+            "label": "Eurasia Business News: US stock market today, 27 Nov 2026",
+            "url": "https://eurasiabusinessnews.com/2026/11/27/u-s-stock-market-today-november-27-2026-tech-rebounds-in-shortened-black-friday-session/"
+          }
+        ]
+      }
+    ],
+    "outlook": [
+      "Inflation readings: German and euro-area flash inflation on 30 November and 1 December, then the US jobs report on 4 December.",
+      "Central banks: the Fed decision (9 December) and the ECB meeting (17 December), where rate rises are widely expected.",
+      "AI-related shares: Salesforce results on 2 December and the continued volatility in chip stocks."
+    ]
+  },
+  {
     "type": "week",
     "id": "2026-W48",
     "label": "Week 48 · 23–27 November 2026",
