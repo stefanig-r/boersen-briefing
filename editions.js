@@ -1,6 +1,317 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-01",
+    "headline": "Wall Street rebounds as chip stocks rally, but the DAX slips 0.3% and ends November 1.7% lower; German inflation eases to 2.6% and euro-area inflation is due today",
+    "intro": "US shares rose on Monday, led by chip and AI names, although all three major indexes still finished November lower. In Europe the DAX ended a weak month on a quiet note, with investors weighing easing German inflation against worries about weak sales and rate hikes expected from the ECB and the Fed in December.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,373.68",
+        "change": "−0.27%",
+        "asOf": "Xetra close Mon 30 Nov (dpa-AFX); about −1.7% for November",
+        "source": {
+          "label": "aktiencheck: DAX-Novemberbilanz 25.373,68 Punkte, minus 1,7 Prozent (30 Nov)",
+          "url": "https://aktiencheck.de/artikel/dax-novemberbilanz-2537368-punkte-minus-17-prozent-reichen-dezember-hoffnung-und"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "29,677.35",
+        "change": "−0.10%",
+        "asOf": "Close Mon 30 Nov (dpa-AFX)",
+        "source": {
+          "label": "finanzen.at / dpa-AFX: Aktien Frankfurt Schluss, Dax beendet November ohne Schwung",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-1036809975"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,092.09",
+        "change": "+0.05%",
+        "asOf": "Close Mon 30 Nov (dpa-AFX)",
+        "source": {
+          "label": "finanzen.at / dpa-AFX: Aktien Frankfurt Schluss, Dax beendet November ohne Schwung",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-1036809975"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,344.73",
+        "change": "+0.65%",
+        "asOf": "Close Mon 30 Nov; about −3.1% for November (secondary sources differ slightly in rounding)",
+        "source": {
+          "label": "KuCoin News (TechFlow): U.S. stocks rise on 11/30, AI and storage chip stocks surge",
+          "url": "https://www.kucoin.com/news/flash/u-s-stocks-rise-on-11-30-ai-and-storage-chip-stocks-surge"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,479.21",
+        "change": "+1.45%",
+        "asOf": "Close Mon 30 Nov; about −3.8% for November",
+        "source": {
+          "label": "KuCoin News (TechFlow): U.S. stocks rise on 11/30, AI and storage chip stocks surge",
+          "url": "https://www.kucoin.com/news/flash/u-s-stocks-rise-on-11-30-ai-and-storage-chip-stocks-surge"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,823.73",
+        "change": "+0.10%",
+        "asOf": "Close Mon 30 Nov; about −1.8% for November",
+        "source": {
+          "label": "KuCoin News (TechFlow): U.S. stocks rise on 11/30, AI and storage chip stocks surge",
+          "url": "https://www.kucoin.com/news/flash/u-s-stocks-rise-on-11-30-ai-and-storage-chip-stocks-surge"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified close for Mon 30 Nov or Tue 1 Dec found this morning",
+        "source": {
+          "label": "Last verified close was in the 30 Nov edition (AP, 26 Nov)",
+          "url": "https://www.wsls.com/business/2026/11/26/asian-shares-rebound-led-by-ai-stocks-after-wall-street-pares-sharp-losses/"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No reliably timestamped quote found this morning",
+        "source": {
+          "label": "Rock & Turner: dollar index rose 0.3% to 104.39 on Mon 30 Nov",
+          "url": "https://rockandturner.substack.com/p/mon-nov-30-2026-the-market-today"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,660 USD",
+        "change": "not available",
+        "asOf": "Mon 30 Nov, pre-market reference level (not a close)",
+        "source": {
+          "label": "Options Oracle: Premarket Briefing, Mon 30 Nov",
+          "url": "https://optionsoracle.substack.com/p/nvidia-slips-the-rest-of-the-chips"
+        }
+      },
+      {
+        "name": "WTI crude",
+        "value": "about 82.40 USD",
+        "change": "−0.8%",
+        "asOf": "Settlement Mon 30 Nov (another source says 82.70, −0.5%); Brent not verified",
+        "source": {
+          "label": "KuCoin News (TechFlow): U.S. stocks rise on 11/30",
+          "url": "https://www.kucoin.com/news/flash/u-s-stocks-rise-on-11-30-ai-and-storage-chip-stocks-surge"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "about 60,000 USD",
+        "change": "not available",
+        "asOf": "Mon 30 Nov, pre-market reference level (not a close)",
+        "source": {
+          "label": "Options Oracle: Premarket Briefing, Mon 30 Nov",
+          "url": "https://optionsoracle.substack.com/p/nvidia-slips-the-rest-of-the-chips"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified figure for 30 Nov found",
+        "source": {
+          "label": "Last verified value 3.28% on 27 Nov (see previous edition)",
+          "url": "https://aktiencheck.de/artikel/dax-analyse-rheinmetall-kappt-ziele-und-fuehrt-rally-an-commerzbank-faellt"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "4.93%–4.95%",
+        "change": "not available",
+        "asOf": "Close Mon 30 Nov; two sources differ by 2 basis points",
+        "source": {
+          "label": "Rock & Turner: Mon 30 Nov 2026, The Market Today",
+          "url": "https://rockandturner.substack.com/p/mon-nov-30-2026-the-market-today"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Wall Street rebounds on chip rally, but November still ends lower",
+        "summary": "The S&P 500 rose 0.65% to 7,344.73 and the Nasdaq Composite gained 1.45% on Monday, while the Dow added only 0.1%. Memory and storage chip makers led the move, with Micron up about 7% and Seagate and Western Digital each up more than 10%, according to market reports. Nvidia closed about 1.4% higher after falling more than 2% early in the session. For the month, the S&P 500 lost roughly 3.1% and the Nasdaq about 3.8%; reports differ on how that compares with past Novembers, with one citing Reuters for the S&P's biggest monthly drop since March.",
+        "whyItMatters": "The rally shows investors rotating within the AI theme (from Nvidia towards memory and storage names) rather than leaving it entirely, which can mean sharp swings in tech-heavy indexes and ETFs.",
+        "sources": [
+          {
+            "label": "KuCoin News (TechFlow): U.S. stocks rise on 11/30",
+            "url": "https://www.kucoin.com/news/flash/u-s-stocks-rise-on-11-30-ai-and-storage-chip-stocks-surge"
+          },
+          {
+            "label": "Que.com: Wall Street closes November on a high note",
+            "url": "https://que.com/wall-street-closes-its-worst-november-since-2008-on-a-high-note-as-ai-stocks-lead-the-rebound/"
+          }
+        ]
+      },
+      {
+        "title": "DAX ends November 1.7% lower; MTU falls 5% after its capital markets day",
+        "summary": "The DAX closed at 25,373.68, down 0.27%, after giving back early gains, and is about 6% below its mid-November record just above 27,000. MTU Aero Engines was the weakest DAX stock at −5.1%; reports say its capital markets day disappointed, and an RBC analyst said changes in some segments made the outlook look more cautious. Rheinmetall fell 2.1% after cutting its mid-term targets on Friday, while Infineon, Siemens Energy and Hochtief gained about 2% each.",
+        "whyItMatters": "Capital markets days often reset expectations for several years, so share price reactions can be large even without new quarterly numbers.",
+        "sources": [
+          {
+            "label": "finanzen.at / dpa-AFX: Dax beendet November ohne Schwung",
+            "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-1036809975"
+          },
+          {
+            "label": "aktiencheck: DAX-Novemberbilanz",
+            "url": "https://aktiencheck.de/artikel/dax-novemberbilanz-2537368-punkte-minus-17-prozent-reichen-dezember-hoffnung-und"
+          }
+        ]
+      },
+      {
+        "title": "German inflation eases to 2.6%, helped by a fuel tax discount",
+        "summary": "Germany's preliminary consumer price inflation fell to 2.6% in November from 2.8% in October, according to Destatis, and the EU-harmonised measure (HICP) was 2.7%. Energy prices were still 9.6% higher than a year ago, but that was a smaller increase than in October (12.7%), while core inflation (excluding food and energy) edged up to 2.2% from 2.1%. Commerzbank's chief economist expects inflation to climb back above 3% once the fuel discount ends after the new year. Higher-than-expected import prices and weak retail sales revived stagflation worries, according to dpa-AFX.",
+        "whyItMatters": "Part of the decline comes from a temporary tax measure, so it does not necessarily signal that underlying price pressure has eased, which matters for interest-rate expectations.",
+        "sources": [
+          {
+            "label": "Destatis: Inflation rate of +2.6% expected in November 2026",
+            "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html"
+          },
+          {
+            "label": "finanzen.at / dpa-AFX",
+            "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-1036809975"
+          }
+        ]
+      },
+      {
+        "title": "Lagarde keeps a measured stance as rate hikes are expected in December",
+        "summary": "ECB President Christine Lagarde told the European Parliament on Monday that risks to prices still point upward but that the economy has held up against higher energy costs and the latest rate rise. She described a measured approach as appropriate given high uncertainty, and the report notes this is not a firm commitment on the rate path. According to dpa-AFX, markets expect a 25 basis point ECB hike in mid-December, and US reports say a quarter-point Fed hike at its 8–9 December meeting is fully priced in. The dollar index rose 0.3% to 104.39, near a 20-month high.",
+        "whyItMatters": "Rising rates make borrowing more expensive and can weigh on valuations of growth stocks and bonds, so the December decisions are a key event for markets.",
+        "sources": [
+          {
+            "label": "aktiencheck: EZB-Chefin Lagarde, Kurs gegen die Inflation bleibt",
+            "url": "https://aktiencheck.de/artikel/ezb-chefin-lagarde-kurs-gegen-die-inflation-bleibt-wie-viel-zinserhoehung-steckt"
+          },
+          {
+            "label": "Rock & Turner: Mon 30 Nov 2026, The Market Today",
+            "url": "https://rockandturner.substack.com/p/mon-nov-30-2026-the-market-today"
+          }
+        ]
+      },
+      {
+        "title": "Alphabet jumps about 7%; Tesla and SpaceX rise on a merger report",
+        "summary": "Alphabet rose around 7% in the US on Monday, which one market commentary links to an upgrade by Morgan Stanley. Tesla gained roughly 3.3% and SpaceX about 3% after a Wall Street Journal report about a possible all-stock merger, according to several market summaries. Industrial shares led the S&P 500 sectors while consumer staples lagged.",
+        "whyItMatters": "Large single-stock moves in index heavyweights can lift the whole index, and merger reports can move share prices before anything is confirmed.",
+        "sources": [
+          {
+            "label": "Rock & Turner: Mon 30 Nov 2026, The Market Today",
+            "url": "https://rockandturner.substack.com/p/mon-nov-30-2026-the-market-today"
+          },
+          {
+            "label": "Que.com: Wall Street closes November on a high note",
+            "url": "https://que.com/wall-street-closes-its-worst-november-since-2008-on-a-high-note-as-ai-stocks-lead-the-rebound/"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "+1.4% (US close Mon 30 Nov)",
+        "note": "The shares recovered from an early drop of more than 2% as the chip sector rallied. Congressional scrutiny of the company continues to be mentioned in market reports this week.",
+        "sources": [
+          {
+            "label": "KuCoin News (TechFlow): U.S. stocks rise on 11/30",
+            "url": "https://www.kucoin.com/news/flash/u-s-stocks-rise-on-11-30-ai-and-storage-chip-stocks-surge"
+          },
+          {
+            "label": "Que.com",
+            "url": "https://que.com/wall-street-closes-its-worst-november-since-2008-on-a-high-note-as-ai-stocks-lead-the-rebound/"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "−1.15% (US close Mon 30 Nov, single source)",
+        "note": "The shares fell while chip and AI-infrastructure names rallied; no company-specific news was found.",
+        "sources": [
+          {
+            "label": "KuCoin News (TechFlow): U.S. stocks rise on 11/30",
+            "url": "https://www.kucoin.com/news/flash/u-s-stocks-rise-on-11-30-ai-and-storage-chip-stocks-surge"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "No significant news. Salesforce reports results on Wednesday after the US close, which is often read as a gauge for enterprise software demand."
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-01",
+        "time": "11:00",
+        "event": "Euro area: flash inflation (November)",
+        "why": "October was 4.0%; markets expected a slightly lower reading, per dpa-AFX."
+      },
+      {
+        "date": "2026-12-01",
+        "time": "16:00",
+        "event": "US ISM manufacturing index (November)",
+        "why": "A gauge of US factory activity."
+      },
+      {
+        "date": "2026-12-02",
+        "time": "after US close",
+        "event": "Salesforce quarterly results (Q3 fiscal 2027)",
+        "why": "A read on enterprise software demand, relevant for SAP."
+      },
+      {
+        "date": "2026-12-03",
+        "time": "16:00",
+        "event": "US ISM services; Deutsche Börse DAX index review (evening)",
+        "why": "Index changes can move individual stocks."
+      },
+      {
+        "date": "2026-12-04",
+        "time": "14:30",
+        "event": "US jobs report (November)",
+        "why": "It feeds into the Fed's December rate decision."
+      },
+      {
+        "date": "2026-12-08",
+        "time": "",
+        "event": "US Federal Reserve meeting begins (decision on 9 December)",
+        "why": "A quarter-point hike is described as fully priced in by US reports."
+      }
+    ],
+    "learn": {
+      "term": "Stagflation",
+      "explanation": "Stagflation describes a period when economic growth is weak or stagnant while prices keep rising quickly. It is awkward for central banks, because raising interest rates to fight inflation can slow the economy further. Following Monday's higher-than-expected German import prices and weak retail sales, market reports mentioned stagflation worries, although German inflation itself eased to 2.6%. Whether the term really applies depends on how growth and inflation develop over several months, not on a single data release."
+    }
+  },
+  {
     "date": "2026-11-30",
     "headline": "Wall Street ends a shortened session up 1.6% and a strong week, DAX closes at 25,441 (+0.9%); Rheinmetall trims its 2030 targets but the shares rise, and today brings German inflation",
     "intro": "Stocks ended last week on a firm note: US shares had their best week since April 2025 and the DAX gained 2.6%, although November as a whole still finished lower in Europe and the US. Today's focus is German flash inflation at 14:00 and a speech by ECB President Lagarde, with Monday's Asian session figures not yet verified at the time of writing.",

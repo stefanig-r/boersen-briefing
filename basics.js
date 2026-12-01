@@ -1,6 +1,6 @@
 // Market Briefing – basics. The daily task only adds glossary terms.
 window.MARKET_BRIEFING_BASICS = {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "principles": [
     {"title": "Not investment advice", "text": "The briefing explains what happened and why it may matter. It never tells you what to buy or sell."},
     {"title": "Prices are not live", "text": "Every number has a timestamp and may be out of date. Always check the current price with your bank or broker before deciding anything."},
@@ -159,6 +159,8 @@ window.MARKET_BRIEFING_BASICS = {
     }
   },
   "glossary": [
+    {"term":"Stagflation","def":"A situation in which economic growth is weak while prices keep rising quickly, which leaves central banks with hard trade-offs.","added":"2026-12-01"},
+    {"term":"Flash estimate","def":"An early, preliminary figure (for example for inflation) published before the full data are available; it can be revised later.","added":"2026-12-01"},
     {"term":"Operating margin","def":"The share of sales a company keeps as operating profit, before interest and taxes. It shows how profitable the core business is.","added":"2026-11-30"},
     {"term":"Month-to-date (MTD)","def":"The change in a price or index from the start of the current month up to a given day. It is a snapshot and can change quickly before the month ends.","added":"2026-11-30"},
     {"term":"Price target","def":"The share price an analyst or bank expects a stock could reach, usually within 12 months. It is an opinion that is revised often and is not a guarantee.","added":"2026-11-27"},
