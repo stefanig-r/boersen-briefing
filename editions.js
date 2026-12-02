@@ -1,6 +1,344 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-02",
+    "headline": "DAX gains 0.7% as euro-area inflation eases to 3.7%, but US 10-year yield tops 5% and oil jumps about 5% on Hormuz tanker incidents",
+    "intro": "European shares rose on Tuesday after euro-area inflation came in below forecasts and factory surveys improved, while Wall Street also finished higher led by technology. Rising bond yields in the US and a jump in oil prices after reported tanker incidents near the Strait of Hormuz are the main cautionary notes this morning.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,558.80",
+        "change": "+0.73%",
+        "asOf": "Xetra close Tue 1 Dec (dpa-AFX)",
+        "source": {
+          "label": "finanzen.ch / dpa-AFX: Aktien Frankfurt Schluss, Dax zu Monatsbeginn wieder auf Erholungskurs",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-1036813891"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "29,993.71",
+        "change": "+1.07%",
+        "asOf": "Close Tue 1 Dec (dpa-AFX)",
+        "source": {
+          "label": "finanzen.ch / dpa-AFX: Aktien Frankfurt Schluss",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-1036813891"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,137.36",
+        "change": "+0.74%",
+        "asOf": "Close Tue 1 Dec (dpa-AFX)",
+        "source": {
+          "label": "finanzen.ch / dpa-AFX: Aktien Frankfurt Schluss",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-1036813891"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,404.20",
+        "change": "+0.81%",
+        "asOf": "Close Tue 1 Dec",
+        "source": {
+          "label": "Marketcalls: Pre-Market Report 2 December 2026",
+          "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-2-december-2026.html"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,800.05",
+        "change": "+1.31%",
+        "asOf": "Close Tue 1 Dec",
+        "source": {
+          "label": "Marketcalls: Pre-Market Report 2 December 2026",
+          "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-2-december-2026.html"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,935.33",
+        "change": "+0.22%",
+        "asOf": "Close Tue 1 Dec",
+        "source": {
+          "label": "Marketcalls: Pre-Market Report 2 December 2026",
+          "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-2-december-2026.html"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "level not verified",
+        "change": "+2.25%",
+        "asOf": "Early trade Wed 2 Dec (Reuters); sources differ on Tuesday's close",
+        "source": {
+          "label": "Reuters via Business Standard: Asian stocks rally as Kospi jumps 3%",
+          "url": "https://www.business-standard.com/markets/news/asian-stocks-rally-as-kospi-jumps-3-dollar-us-yields-climb-on-fed-bets-126120200117_1.html"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0854",
+        "change": "not available",
+        "asOf": "Wed 2 Dec, Asian morning (Reuters); near a 20-month low",
+        "source": {
+          "label": "Reuters via Business Standard",
+          "url": "https://www.business-standard.com/markets/news/asian-stocks-rally-as-kospi-jumps-3-dollar-us-yields-climb-on-fed-bets-126120200117_1.html"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,580 USD",
+        "change": "−0.7%",
+        "asOf": "Spot, Wed 2 Dec, Asian morning (Reuters)",
+        "source": {
+          "label": "Reuters via Business Standard",
+          "url": "https://www.business-standard.com/markets/news/asian-stocks-rally-as-kospi-jumps-3-dollar-us-yields-climb-on-fed-bets-126120200117_1.html"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "94.79 USD",
+        "change": "+4.81%",
+        "asOf": "Settlement Tue 1 Dec (February contract); about 94.93 in Asian trade Wed",
+        "source": {
+          "label": "Nation Thailand: Oil gains nearly 5% on 1 December as Hormuz fears mount",
+          "url": "https://www.nationthailand.com/news/world/40074157"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No reliably timestamped quote found this morning",
+        "source": {
+          "label": "Last verified in the 1 Dec edition (Options Oracle, 30 Nov)",
+          "url": "https://optionsoracle.substack.com/p/nvidia-slips-the-rest-of-the-chips"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "about 3.33%",
+        "change": "about +8 bp",
+        "asOf": "Intraday Tue 1 Dec (Trading Economics via aktiencheck); not a closing value",
+        "source": {
+          "label": "aktiencheck: Bundesanleihen – Inflation fällt auf 3,7 Prozent, Rendite steigt auf 3,33",
+          "url": "https://aktiencheck.de/artikel/bundesanleihen-inflation-faellt-auf-37-prozent-rendite-steigt-auf-333-kehrt-der"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "about 5.05%–5.07%",
+        "change": "about +11–13 bp",
+        "asOf": "Tue 1 Dec; sources differ slightly",
+        "source": {
+          "label": "Marketcalls: Pre-Market Report 2 December 2026",
+          "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-2-december-2026.html"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Euro-area inflation eases to 3.7% in November; DAX rises 0.7%",
+        "summary": "Eurostat's flash estimate put euro-area inflation at 3.7% in November, down from 4.0% in October and below the 3.9% economists expected. Core inflation, which excludes energy and food, slowed to 2.4%. Better-than-expected factory surveys also helped, and the DAX closed at 25,558.80, with gains spread across cyclical sectors such as autos and chemicals. Markets still see an ECB rate rise of 0.25 percentage points on 17 December as very likely.",
+        "whyItMatters": "Lower inflation eases some worries about a stagflation scenario (weak growth with high prices), but it does not change the ECB's expected direction. For long-term investors, the path of interest rates remains a key driver of valuations.",
+        "sources": [
+          {
+            "label": "finanzen.net / Dow Jones: MÄRKTE EUROPA – Hoffnung auf Weihnachtsrally lebt",
+            "url": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-freundlich-hoffnung-auf-weihnachtsrally-lebt-16096495"
+          },
+          {
+            "label": "aktiencheck: Bundesanleihen – Inflation fällt auf 3,7 Prozent",
+            "url": "https://aktiencheck.de/artikel/bundesanleihen-inflation-faellt-auf-37-prozent-rendite-steigt-auf-333-kehrt-der"
+          }
+        ]
+      },
+      {
+        "title": "US 10-year yield moves above 5% after strong jobs and factory data",
+        "summary": "US job openings for October rose to about 7.7 million, the highest in roughly two and a half years, and the ISM manufacturing index came in at 55.4 against a consensus of 55. US 10-year Treasury yields rose by roughly 11–13 basis points to just above 5%. Futures traders assign about a 12% chance to an unusually large half-point Fed rate rise this month, according to CME FedWatch data cited by Reuters; a quarter-point move on 9 December is widely expected.",
+        "whyItMatters": "Higher yields make bonds more competitive with shares and can weigh on richly valued growth stocks. Strong data also reduce hopes that central banks will turn to lower rates soon.",
+        "sources": [
+          {
+            "label": "Reuters via Business Standard: Asian stocks rally as Kospi jumps 3%; dollar, US yields climb",
+            "url": "https://www.business-standard.com/markets/news/asian-stocks-rally-as-kospi-jumps-3-dollar-us-yields-climb-on-fed-bets-126120200117_1.html"
+          },
+          {
+            "label": "The Rio Times: Global economy briefing, 2 December 2026",
+            "url": "https://www.riotimesonline.com/global-economy-briefing-december-2-2026/"
+          }
+        ]
+      },
+      {
+        "title": "Oil jumps nearly 5% after Iran reports tankers hitting mines near Hormuz",
+        "summary": "Brent settled at 94.79 US dollars a barrel, up 4.81%, after Iran's Revolutionary Guards said three tankers hit mines while leaving the Strait of Hormuz. Reports of attacks on Saudi facilities, a drop in empty tankers heading to the Gulf, and traders closing earlier bets on falling prices added to the move. Qatar said it is in talks to revive US-Iran negotiations, while a US statement that it is not seeking a deal with Iran was also reported. Both oil benchmarks had fallen during November.",
+        "whyItMatters": "Oil prices feed into inflation expectations and transport and energy costs, so a lasting rise could complicate the interest-rate outlook for central banks. Energy shares and airlines tend to react in opposite directions.",
+        "sources": [
+          {
+            "label": "Nation Thailand: Oil gains nearly 5% on 1 December as Hormuz fears mount",
+            "url": "https://www.nationthailand.com/news/world/40074157"
+          },
+          {
+            "label": "Marketcalls: Hormuz Tensions – Mines, Drones, Talks",
+            "url": "https://www.marketcalls.in/economy/hormuz-tensions-iran-tanker-mine-claims.html"
+          }
+        ]
+      },
+      {
+        "title": "Nvidia CEO Huang testifies behind closed doors; public Senate hearing on Thursday",
+        "summary": "Jensen Huang appeared before a closed-door House committee on Tuesday about export-control compliance and his ties to a former executive of a Nvidia customer, according to FinScans; he denied sharing sensitive information. Nvidia shares rose roughly 3% (reports range from 2.7% to 3.4%), but remain about 16% below their 8 November close, before the company announced an investigation into Huang's conduct. He is due to testify publicly before the Senate Banking Committee on Thursday 3 December. Chip shares helped the Nasdaq rise 1.31%.",
+        "whyItMatters": "Nvidia is a very large weight in US tech indices, so governance and export-control news can move broad index funds as well as the stock. The outcome of the Senate session is uncertain.",
+        "sources": [
+          {
+            "label": "FinScans: Nvidia CEO Jensen Huang testifies on China ties",
+            "url": "https://finscans.com/news/2026/12/01/nvidia-ceo-jensen-huang-testifies-on-china-ties-as-shares"
+          },
+          {
+            "label": "BigGo Finance: Jensen Huang's 11-hour congressional marathon",
+            "url": "https://finance.biggo.com/news/a9a23cb8-5404-41be-ac5c-e0e7d712e4c4"
+          }
+        ]
+      },
+      {
+        "title": "Wind stocks rally after Bank of America study; Lufthansa falls on JPMorgan downgrade",
+        "summary": "Siemens Energy rose 3.9% to lead the DAX after a Bank of America study that was positive on wind power, and Nordex gained 3.3% in the MDAX; Vestas rose more than 8% after a Bank of America upgrade to Buy, per Dow Jones. Bayer gained 3.3% after the same bank's pharma outlook for 2027. Lufthansa fell about 2.1% after J.P. Morgan cut its rating to Underweight. Gerresheimer jumped 11.6% on an earlier-than-expected sale of its plastic packaging business and the naming of a permanent CEO.",
+        "whyItMatters": "Analyst changes are opinions and can move single shares in the short term. They are a reminder that sector rotation, not just index levels, drives much of the daily action.",
+        "sources": [
+          {
+            "label": "finanzen.ch / dpa-AFX: Aktien Frankfurt Schluss",
+            "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-1036813891"
+          },
+          {
+            "label": "finanzen.net / Dow Jones: MÄRKTE EUROPA",
+            "url": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-freundlich-hoffnung-auf-weihnachtsrally-lebt-16096495"
+          }
+        ]
+      },
+      {
+        "title": "SAP reportedly weighs cutting at least 10,000 jobs as software shares stay under pressure",
+        "summary": "Bloomberg and the Financial Times reported that SAP is considering cutting at least 10,000 jobs, about 9% of its workforce, as it refocuses on AI; SAP has not confirmed this and said it regularly reviews its organisation. Its shares fell about 1.5% to around 189 euros on Tuesday, roughly 14% below the 5 November high. Investor doubts about whether AI will help or hurt software makers are weighing on the whole sector. Salesforce reports after the US close today.",
+        "whyItMatters": "The report is unconfirmed. Salesforce's results are often used as a read on enterprise software demand, which can influence sentiment toward SAP.",
+        "sources": [
+          {
+            "label": "aktiencheck: SAP-Aktie – Bericht über 10.000 Stellen",
+            "url": "https://aktiencheck.de/artikel/sap-aktie-stellenabbau-bericht-ki-software-2026-12-01"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "about +3% (reports range 2.7%–3.4%), Tue 1 Dec",
+        "note": "Shares rose after Huang's closed-door congressional testimony but remain about 16% below their 8 November close. A public Senate Banking Committee hearing is scheduled for Thursday.",
+        "sources": [
+          {
+            "label": "FinScans",
+            "url": "https://finscans.com/news/2026/12/01/nvidia-ceo-jensen-huang-testifies-on-china-ties-as-shares"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "change": "−1.52% to €189.44, Tue 1 Dec (afternoon)",
+        "note": "Bloomberg and the FT report that SAP is weighing at least 10,000 job cuts; the company has not confirmed it. Salesforce results today are seen as a gauge for software demand.",
+        "sources": [
+          {
+            "label": "aktiencheck",
+            "url": "https://aktiencheck.de/artikel/sap-aktie-stellenabbau-bericht-ki-software-2026-12-01"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "about −2.4% to $475.46, Tue 1 Dec (MarketBeat)",
+        "note": "Shares fell while chip names rallied. A report that EU regulators may designate Azure a 'gatekeeper' under the Digital Markets Act was the only negative item listed; MarketBeat gave no confirmed reason for the move.",
+        "sources": [
+          {
+            "label": "MarketBeat: Microsoft stock price down 2.4%",
+            "url": "https://www.marketbeat.com/instant-alerts/price-microsoft-nasdaq-msft-stock-price-down-24-whats-next-2026-12-01/"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "change": "+1.4% to €256.40, Tue 1 Dec (late afternoon)",
+        "note": "Shares were among the DAX gainers; a headline on finanzen.ch says the group plans further acquisitions and has paused share buybacks (article text not retrieved).",
+        "sources": [
+          {
+            "label": "finanzen.ch: Siemens Aktie News",
+            "url": "https://www.finanzen.ch/nachrichten/aktien/siemens-aktie-kursbewegung-01-12-2026-1031803633"
+          }
+        ]
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-02",
+        "time": "07:00",
+        "event": "Aurubis annual results; Inditex nine-month figures (07:30)",
+        "why": "Metals and retail read-throughs for European cyclicals and consumer demand."
+      },
+      {
+        "date": "2026-12-02",
+        "time": "14:15",
+        "event": "US ADP private employment (November)",
+        "why": "An early look at the labour market before Friday's official report."
+      },
+      {
+        "date": "2026-12-02",
+        "time": "22:00",
+        "event": "Salesforce Q3 results (Snowflake also reports)",
+        "why": "A read on enterprise software and AI demand, relevant for SAP."
+      },
+      {
+        "date": "2026-12-03",
+        "time": "",
+        "event": "Jensen Huang testifies at public Senate Banking Committee hearing",
+        "why": "Governance and export-control questions around Nvidia, a heavyweight in US indices."
+      },
+      {
+        "date": "2026-12-04",
+        "time": "14:30",
+        "event": "US jobs report (November)",
+        "why": "It feeds into the Fed's rate decision the following week."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "",
+        "event": "US Federal Reserve rate decision",
+        "why": "A quarter-point rise is widely expected; a larger move is seen as a small risk by futures traders."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "",
+        "event": "ECB rate decision",
+        "why": "Markets price a 0.25-point rise from 2.50% with very high probability."
+      }
+    ],
+    "learn": {
+      "term": "Real yield",
+      "explanation": "A real yield is a bond's interest rate after subtracting inflation. Today the 10-year Bund yields about 3.33% while euro-area inflation is 3.7%, so the rough real yield is about −0.4 percentage points: the interest does not fully cover rising prices. When real yields rise, bonds become more attractive relative to shares, and growth stocks, whose profits lie further in the future, often feel it most. This is one reason investors watch inflation data and yields so closely."
+    }
+  },
+  {
     "date": "2026-12-01",
     "headline": "Wall Street rebounds as chip stocks rally, but the DAX slips 0.3% and ends November 1.7% lower; German inflation eases to 2.6% and euro-area inflation is due today",
     "intro": "US shares rose on Monday, led by chip and AI names, although all three major indexes still finished November lower. In Europe the DAX ended a weak month on a quiet note, with investors weighing easing German inflation against worries about weak sales and rate hikes expected from the ECB and the Fed in December.",
