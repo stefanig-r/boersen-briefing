@@ -1,6 +1,6 @@
 // Market Briefing – basics. The daily task only adds glossary terms.
 window.MARKET_BRIEFING_BASICS = {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "principles": [
     {"title": "Not investment advice", "text": "The briefing explains what happened and why it may matter. It never tells you what to buy or sell."},
     {"title": "Prices are not live", "text": "Every number has a timestamp and may be out of date. Always check the current price with your bank or broker before deciding anything."},
@@ -159,6 +159,8 @@ window.MARKET_BRIEFING_BASICS = {
     }
   },
   "glossary": [
+    {"term":"Sector rotation","def":"Investors moving money from one part of the market to another, for example from technology into defensive shares. The overall index can stay flat while sectors diverge.","added":"2026-12-03"},
+    {"term":"cRPO (current remaining performance obligation)","def":"Contracted revenue a software company expects to recognise over the next 12 months. Investors watch its growth rate as a sign of future sales.","added":"2026-12-03"},
     {"term":"Real yield","def":"A bond's interest rate after subtracting inflation. A negative real yield means the interest does not fully cover rising prices.","added":"2026-12-02"},
     {"term":"Short covering","def":"Buying back contracts or shares that were previously sold short, often when prices start rising. It can add to a price move.","added":"2026-12-02"},
     {"term":"Stagflation","def":"A situation in which economic growth is weak while prices keep rising quickly, which leaves central banks with hard trade-offs.","added":"2026-12-01"},

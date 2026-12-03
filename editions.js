@@ -1,6 +1,360 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-03",
+    "headline": "DAX closes up 0.95% at 25,801 as oil keeps climbing; Nvidia falls ahead of Senate hearing, Salesforce drops after hours on a softer outlook",
+    "intro": "European shares extended their rebound on Wednesday, with the DAX finishing above its 50-day average even though oil prices kept rising. Wall Street was mixed as investors rotated out of technology after three strong days, and Nvidia's public Senate hearing this afternoon is the main event to watch.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,801.24",
+        "change": "+0.95%",
+        "asOf": "Xetra close Wed 2 Dec (dpa-AFX)",
+        "source": {
+          "label": "finanzen.at / dpa-AFX: Aktien Frankfurt Schluss, Dax setzt Erholung schwungvoll fort",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-schwungvoll-fort-1036817976"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "30,311.77",
+        "change": "+1.06%",
+        "asOf": "Close Wed 2 Dec (dpa-AFX)",
+        "source": {
+          "label": "finanzen.at / dpa-AFX: Aktien Frankfurt Schluss, Dax setzt Erholung schwungvoll fort",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-schwungvoll-fort-1036817976"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,210.59",
+        "change": "+1.19%",
+        "asOf": "Close Wed 2 Dec (dpa-AFX; a ticker on the same page showed 6,213)",
+        "source": {
+          "label": "finanzen.at / dpa-AFX: Aktien Frankfurt Schluss, Dax setzt Erholung schwungvoll fort",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-schwungvoll-fort-1036817976"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,401.26",
+        "change": "−0.04%",
+        "asOf": "Close Wed 2 Dec",
+        "source": {
+          "label": "finanzen.net / dpa-AFX: Aktien New York Schluss, Rotation in den Dow",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-rotation-in-den-dow-tech-rally-unterbrochen-1036818949"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,689.01",
+        "change": "−0.45%",
+        "asOf": "Close Wed 2 Dec",
+        "source": {
+          "label": "finanzen.net / dpa-AFX: Aktien New York Schluss, Rotation in den Dow",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-rotation-in-den-dow-tech-rally-unterbrochen-1036818949"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "51,257.32",
+        "change": "+0.63%",
+        "asOf": "Close Wed 2 Dec",
+        "source": {
+          "label": "finanzen.net / dpa-AFX: Aktien New York Schluss, Rotation in den Dow",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-rotation-in-den-dow-tech-rally-unterbrochen-1036818949"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "level not verified",
+        "change": "+0.6%",
+        "asOf": "Thu 3 Dec, early Asian trading",
+        "source": {
+          "label": "aktiencheck.de: Börse heute, Asien fest, Öl steigt den dritten Tag",
+          "url": "https://aktiencheck.de/artikel/boerse-heute-asien-fest-oel-steigt-den-dritten-tag-dax-umbau-am-abend-das-morgen"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0842",
+        "change": "−0.1%",
+        "asOf": "Wed 2 Dec, Xetra close ticker (finanzen.at)",
+        "source": {
+          "label": "finanzen.at / dpa-AFX: Aktien Frankfurt Schluss, Dax setzt Erholung schwungvoll fort",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-schwungvoll-fort-1036817976"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,640 USD",
+        "change": "+0.9%",
+        "asOf": "Wed 2 Dec, Xetra close ticker (finanzen.at)",
+        "source": {
+          "label": "finanzen.at / dpa-AFX: Aktien Frankfurt Schluss, Dax setzt Erholung schwungvoll fort",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-schwungvoll-fort-1036817976"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "95.47 USD",
+        "change": "+0.2%",
+        "asOf": "Thu 3 Dec, early morning; third daily gain in a row",
+        "source": {
+          "label": "aktiencheck.de: Börse heute, Asien fest, Öl steigt den dritten Tag",
+          "url": "https://aktiencheck.de/artikel/boerse-heute-asien-fest-oel-steigt-den-dritten-tag-dax-umbau-am-abend-das-morgen"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "59,876 USD",
+        "change": "+0.42%",
+        "asOf": "Wed 2 Dec, 07:35 CET (Bitstamp, via dpa-AFX)",
+        "source": {
+          "label": "ad-hoc-news / dpa-AFX: Börsentag auf einen Blick",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dpa-afx-boersentag-auf-einen-blick-leichte-gewinne-erwartet/70574556"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified figure retrieved",
+        "source": {
+          "label": "finanzen.at / dpa-AFX: Aktien Frankfurt Schluss, Dax setzt Erholung schwungvoll fort",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-schwungvoll-fort-1036817976"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "5.06%",
+        "change": "not available",
+        "asOf": "Wed 2 Dec (dpa-AFX); the T-note future fell 0.10%, so yields edged up",
+        "source": {
+          "label": "ARIVA / dpa-AFX: US-Anleihen geben etwas nach",
+          "url": "https://www.ariva.de/news/us-anleihen-geben-etwas-nach-12228228"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "DAX rebounds 0.95% and moves back above its 50-day line despite rising oil",
+        "summary": "The DAX closed Wednesday at 25,801.24 points, adding 242 points, while the MDAX rose 1.06% and the Euro Stoxx 50 gained about 1.2%. Oil kept rising on reports of attacks on tankers in the Persian Gulf, but buyers were not deterred. Airbus jumped 6.4% on a press report that November deliveries could beat expectations, and Daimler Truck rose 3.2% after Citigroup added it to a 2027 favourites list. Munich Re and Hannover Re slipped after Goldman Sachs turned more cautious on reinsurers.",
+        "whyItMatters": "The index has recovered about 4.5% from last week's low, but it is still well below November's record near 27,000. Commentators call the 25,800 level 'won but not yet confirmed'.",
+        "sources": [
+          {
+            "label": "finanzen.at / dpa-AFX: Aktien Frankfurt Schluss, Dax setzt Erholung schwungvoll fort",
+            "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-schwungvoll-fort-1036817976"
+          },
+          {
+            "label": "aktiencheck.de: Börse heute, Asien fest, Öl steigt den dritten Tag",
+            "url": "https://aktiencheck.de/artikel/boerse-heute-asien-fest-oel-steigt-den-dritten-tag-dax-umbau-am-abend-das-morgen"
+          }
+        ]
+      },
+      {
+        "title": "Wall Street rotates out of tech: Nasdaq slips, Dow rises, Nvidia falls 3.2%",
+        "summary": "After three days of gains in technology, US investors shifted into the Dow and more defensive stocks. The Dow gained 0.63%, the S&P 500 was almost unchanged and the Nasdaq Composite lost 0.45%. Nvidia fell 3.2%, the weakest of the 'Magnificent 7', and Alphabet lost 2.8% on worries about AI spending. MongoDB dropped 19% after a Bank of America comment on its quarter, and Macy's fell 15% on a weak outlook.",
+        "whyItMatters": "A pause after a sharp rebound is common and was described by one trader as consolidation. It shows how sensitive AI-linked shares remain to any doubt about spending or regulation.",
+        "sources": [
+          {
+            "label": "finanzen.net / dpa-AFX: Aktien New York Schluss, Rotation in den Dow",
+            "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-rotation-in-den-dow-tech-rally-unterbrochen-1036818949"
+          }
+        ]
+      },
+      {
+        "title": "Salesforce falls about 10% after hours as its fourth-quarter outlook slows",
+        "summary": "Salesforce reported third-quarter revenue of $11.63bn, up 13%, and adjusted earnings of $4.14 per share, according to a report by aktiencheck.de. It guided fourth-quarter revenue to $12.14–12.29bn, below the consensus of $12.34bn cited there, and said growth in contracted revenue (cRPO) should slow to about 9% from 14%. The shares dropped roughly 10% in after-hours trading. Reports note that investors worry AI agents could reduce the number of software licences companies need.",
+        "whyItMatters": "SAP competes with Salesforce in enterprise software, so the reaction shows how closely the sector is judged on AI-related demand. Figures come from a secondary source and should be checked against the company's release.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: Salesforce Rekordquartal, 10 Prozent nachbörslich im Minus",
+            "url": "https://aktiencheck.de/artikel/salesforce-aktie-rekordquartal-10-prozent-nachboerslich-im-minus-der-ausblick"
+          },
+          {
+            "label": "aktiencheck.de: SAP-Aktie, Salesforce bricht nachbörslich ein",
+            "url": "https://aktiencheck.de/artikel/sap-aktie-salesforce-bricht-nachboerslich-ein-wird-189-euro-zur-kursprobe-fuer"
+          }
+        ]
+      },
+      {
+        "title": "Huang faces public Senate hearing at 16:00 German time after a tough closed-door session",
+        "summary": "Nvidia CEO Jensen Huang testifies publicly before a Senate committee today. Lawmakers said that in Tuesday's closed-door House session he often cited memory gaps, and that he acknowledged some Nvidia AI chips had reached China. Questions are expected on export-control circumvention and on his personal conduct. The accounts come from lawmakers rather than official transcripts.",
+        "whyItMatters": "Confirmed export-control breaches could bring penalties or stricter rules for Nvidia's China business, and Nvidia is one of the largest weights in US indices and many global ETFs.",
+        "sources": [
+          {
+            "label": "finanzen.net: Nvidia-Chef Huang zu öffentlicher Anhörung im US-Senat",
+            "url": "https://www.finanzen.net/nachricht/aktien/nvidia-chef-huang-zu-oeffentlicher-anhoerung-im-us-senat-16099280"
+          },
+          {
+            "label": "aktiencheck.de: Nvidia Aktie, Senat-Anhörung",
+            "url": "https://aktiencheck.de/artikel/nvidia-aktie-huang-senat-anhoerung-2026-12-03"
+          }
+        ]
+      },
+      {
+        "title": "Weaker US private jobs data and rising oil in focus before Friday's jobs report",
+        "summary": "ADP reported that US private employers added 76,000 jobs in November, below the 80,000 expected. The 10-year Treasury yield stood at 5.06%. Some analysts quoted by dpa-AFX said moderate cooling could reduce the need for further Fed rate rises next year. Brent crude rose for a third day to about 95.5 dollars on reports of tension in the Strait of Hormuz.",
+        "whyItMatters": "Friday's official jobs report and next week's Fed meeting (9 December) will show whether cooling labour data and higher energy prices change the rate outlook.",
+        "sources": [
+          {
+            "label": "ARIVA / dpa-AFX: US-Anleihen geben etwas nach",
+            "url": "https://www.ariva.de/news/us-anleihen-geben-etwas-nach-12228228"
+          },
+          {
+            "label": "aktiencheck.de: Börse heute, Asien fest, Öl steigt den dritten Tag",
+            "url": "https://aktiencheck.de/artikel/boerse-heute-asien-fest-oel-steigt-den-dritten-tag-dax-umbau-am-abend-das-morgen"
+          }
+        ]
+      },
+      {
+        "title": "Goldman Sachs favours primary insurers over reinsurers; Allianz target raised",
+        "summary": "Goldman Sachs raised its price target for Allianz from €465 to €503 and kept its Buy rating, saying primary insurers benefit from higher rates and firmer equity markets. The bank was more cautious on reinsurers: it recommended selling Munich Re and dropped its buy rating on Hannover Re, citing weak long-term pricing in property and casualty reinsurance. Munich Re fell 0.8% and Hannover Re 0.5%.",
+        "whyItMatters": "The call shows how analysts are separating parts of the insurance sector, which matters for investors holding broad European financials.",
+        "sources": [
+          {
+            "label": "ad-hoc-news: Allianz-Aktie, Goldman Sachs hebt Kursziel auf 503 Euro",
+            "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/allianz-aktie-goldman-sachs-hebt-kursziel-auf-503-euro/70581603"
+          },
+          {
+            "label": "finanzen.at / dpa-AFX: Aktien Frankfurt Schluss, Dax setzt Erholung schwungvoll fort",
+            "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-schwungvoll-fort-1036817976"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "−3.2% (US close Wed 2 Dec)",
+        "note": "Shares fell as lawmakers criticised Huang's testimony and he acknowledged some AI chips had reached China. His public Senate hearing is at 16:00 German time today.",
+        "sources": [
+          {
+            "label": "finanzen.net / dpa-AFX: Aktien New York Schluss, Rotation in den Dow",
+            "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-rotation-in-den-dow-tech-rally-unterbrochen-1036818949"
+          },
+          {
+            "label": "finanzen.net: Nvidia-Chef Huang zu öffentlicher Anhörung",
+            "url": "https://www.finanzen.net/nachricht/aktien/nvidia-chef-huang-zu-oeffentlicher-anhoerung-im-us-senat-16099280"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "change": "−0.37% to €189.08 (Xetra close Wed 2 Dec)",
+        "note": "Shares edged lower ahead of Salesforce's results; the reported plan to cut at least 10,000 jobs is unconfirmed by SAP. Salesforce's softer outlook after hours is a read-across for the software sector.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: SAP-Aktie, Salesforce bricht nachbörslich ein",
+            "url": "https://aktiencheck.de/artikel/sap-aktie-salesforce-bricht-nachboerslich-ein-wird-189-euro-zur-kursprobe-fuer"
+          }
+        ]
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "Goldman Sachs raised its target from €465 to €503 and kept Buy. The shares traded at €469.35 on Wednesday afternoon, 0.81% above Tuesday's Xetra close.",
+        "sources": [
+          {
+            "label": "ad-hoc-news: Goldman Sachs hebt Kursziel auf 503 Euro",
+            "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/allianz-aktie-goldman-sachs-hebt-kursziel-auf-503-euro/70581603"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "change": "about −1.3% at €1,211.40 (15:21 CET Wed 2 Dec, intraday)",
+        "note": "Shares are down about 15% over one month. Bernstein upgraded to Outperform on 1 December and JPMorgan to Overweight on 30 November, according to wallstreet-online; headlines also mention US chip-equipment legislation as a revenue risk.",
+        "sources": [
+          {
+            "label": "wallstreet-online: ASML Holding Monatsanalyse",
+            "url": "https://www.wallstreet-online.de/nachricht/21778304-monatsanalyse-asml-holding-massiven-rueckgang-einordnung-dezember-2026"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "about −0.2% at $474.50 (evening, 2 Dec, intraday)",
+        "note": "Shares were among the Dow's weaker names on Wednesday evening; no specific reason was given.",
+        "sources": [
+          {
+            "label": "finanzen.ch: Microsoft Aktie News",
+            "url": "https://www.finanzen.ch/nachrichten/aktien/microsoft-aktie-kursbewegung-02-12-2026-1035062836"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-03",
+        "time": "09:55",
+        "event": "Germany final services PMI (November)",
+        "why": "Forecast 54.0; confirms how the services sector is holding up."
+      },
+      {
+        "date": "2026-12-03",
+        "time": "11:00",
+        "event": "Euro-area producer prices (October)",
+        "why": "Forecast +12.6% year on year; an input-cost signal for later consumer inflation."
+      },
+      {
+        "date": "2026-12-03",
+        "time": "14:30",
+        "event": "US initial jobless claims",
+        "why": "Forecast about 195,000; a weekly check on the labour market."
+      },
+      {
+        "date": "2026-12-03",
+        "time": "16:00",
+        "event": "US ISM services index (November); Nvidia CEO Huang at Senate hearing",
+        "why": "ISM forecast about 54.5; the hearing could move Nvidia and AI-linked shares."
+      },
+      {
+        "date": "2026-12-03",
+        "time": "22:05",
+        "event": "Deutsche Börse index review (DAX, MDAX, SDAX, TecDAX)",
+        "why": "Changes in index membership can move individual shares after hours and at Friday's open."
+      },
+      {
+        "date": "2026-12-04",
+        "time": "14:30",
+        "event": "US jobs report (November)",
+        "why": "About 90,000 jobs and 4.1% unemployment are expected; it feeds into the Fed decision next week."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "",
+        "event": "US Federal Reserve rate decision",
+        "why": "A quarter-point rise is widely expected by markets."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "",
+        "event": "ECB rate decision",
+        "why": "The last major central bank decision of the year in the euro area."
+      }
+    ],
+    "learn": {
+      "term": "Sector rotation",
+      "explanation": "Sector rotation means investors sell shares in one part of the market and buy others, often without a change in the overall index. On Wednesday money moved out of technology and into the Dow's more defensive names, so the Nasdaq fell while the Dow rose. It can reflect profit-taking after a rally, changing views on interest rates, or worries about one theme such as AI spending. For long-term investors, broad index funds already hold all sectors, so rotation mainly shows up as shifts in which parts of the index lead or lag."
+    }
+  },
+  {
     "date": "2026-12-02",
     "headline": "DAX gains 0.7% as euro-area inflation eases to 3.7%, but US 10-year yield tops 5% and oil jumps about 5% on Hormuz tanker incidents",
     "intro": "European shares rose on Tuesday after euro-area inflation came in below forecasts and factory surveys improved, while Wall Street also finished higher led by technology. Rising bond yields in the US and a jump in oil prices after reported tanker incidents near the Strait of Hormuz are the main cautionary notes this morning.",
