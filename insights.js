@@ -3,8 +3,112 @@
 // themes: what is moving markets, with how to get exposure in general terms and the risks.
 // analysts: notable rating/target changes from named institutions, clearly attributed.
 window.MARKET_BRIEFING_INSIGHTS = {
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "smallcaps": [
+    {
+      "week": "2026-W49",
+      "name": "Befesa S.A.",
+      "ticker": "BFSA",
+      "exchange": "Frankfurt / Xetra (regulated market)",
+      "country": "Luxembourg (listed in Germany)",
+      "sector": "Industrial recycling (steel dust, aluminium)",
+      "business": "Befesa recycles steel dust into zinc products and also operates a secondary aluminium business, with operations in Europe, the US and Asia.",
+      "whyInNews": "Stoxx announced on 3 December that Befesa moves up from the SDAX into the MDAX, replacing Suss Microtec, effective at the turn of the year.",
+      "facts": [
+        "Q3 2026 revenue rose about 7% to almost €312m and adjusted EBITDA about 10% to €67.8m (dpa-AFX, 28 Oct).",
+        "2026 adjusted EBITDA guidance is €286–296m including an expected US tax credit of about €26m; excluding it, €260–270m.",
+        "Net leverage was 2.16x in September 2026, down from 2.59x a year earlier.",
+        "The shares rose nearly 9% to €36.05 on 28 October; a current market capitalisation was not verified."
+      ],
+      "risks": [
+        "Earnings depend on zinc prices and processing fees, which can swing widely.",
+        "The tax credit is still subject to US tax authority review and does not bring cash before the first half of 2027.",
+        "Energy costs, inflation and weak steel activity can squeeze margins.",
+        "Share price volatility: guidance disappointments earlier in 2026 moved the shares by several percent in a day."
+      ],
+      "sources": [
+        {
+          "label": "Matrix News: Dax unchanged as Befesa replaces Suss in the MDax",
+          "url": "https://web.matrixnews.in/news/d6mzyy6f34nnc/dax-unchanged-as-befesa-replaces-suss-in-the-mdax"
+        },
+        {
+          "label": "dealroom: Befesa lifts 2026 EBITDA view on US tax credit (28 Oct)",
+          "url": "https://dealroom.co/news/167740-befesa-lifts-2026-ebitda-view-to-296m-on-us-tax-credit/"
+        },
+        {
+          "label": "dpa-AFX via boerse-online: Befesa erhöht Ergebnisziel",
+          "url": "https://www.boerse-online.de/dpa-afx/roundup-industrie-recycler-befesa-erhoeht-ergebnisziel-ueberrascht-im-quartal-561589.html"
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "name": "Medios AG",
+      "ticker": "ISIN DE000A1MMCC8",
+      "exchange": "Frankfurt / Xetra (regulated market)",
+      "country": "Germany",
+      "sector": "Healthcare (pharmaceutical supply, individualised therapies, medical cannabis)",
+      "business": "Medios supplies pharmacies and patients with individualised therapies and pharmaceuticals in Germany and runs medical cannabis and international businesses.",
+      "whyInNews": "The 3 December index review removes Medios from the SDAX, and the shares have been weak since a buyback announced on 19 November lost its effect.",
+      "facts": [
+        "Revenue rose 6.7% to €1.633bn in the first nine months of 2026, but earnings and cash flow declined (aktiencheck, 30 Nov).",
+        "Management guides 2026 adjusted EBITDA at the lower end of €88–92m, after cutting it in July from €94–102m.",
+        "A buyback of up to €19m or 1.5m shares (about 6% of capital) runs until 19 November 2027.",
+        "The shares traded around €10.86 on 30 November, near their 52-week low of about €10; market capitalisation not verified."
+      ],
+      "risks": [
+        "Price pressure on high-margin products and changed reimbursement for medical cannabis weigh on profits.",
+        "Falling earnings and cash flow despite higher revenue.",
+        "Low trading volume can magnify price moves, and index funds will sell after the SDAX exit.",
+        "Guidance has already been cut once this year."
+      ],
+      "sources": [
+        {
+          "label": "Matrix News: Dax unchanged as Befesa replaces Suss in the MDax",
+          "url": "https://web.matrixnews.in/news/d6mzyy6f34nnc/dax-unchanged-as-befesa-replaces-suss-in-the-mdax"
+        },
+        {
+          "label": "aktiencheck.de: Medios, SDax-Verlierer am Morgen (30 Nov)",
+          "url": "https://aktiencheck.de/artikel/medios-aktie-sdax-verlierer-am-morgen-2026-11-30"
+        },
+        {
+          "label": "goldesel.de: Medios senkt 2026-EBITDA-Ziel (28 Jul)",
+          "url": "https://goldesel.de/aktien/news/medios-senkt-2026-ebitda-ziel-umsatz-steigt-aber-preisdruck-und-cannabis-gesetz-drucken-die-aktie"
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "name": "Zumtobel Group AG",
+      "ticker": "ZAG",
+      "exchange": "Vienna Stock Exchange",
+      "country": "Austria",
+      "sector": "Lighting and components",
+      "business": "Zumtobel, based in Dornbirn, makes professional lighting and lighting components for buildings.",
+      "whyInNews": "On 3 December Zumtobel reported first-half 2026/27 results with lower profit, while confirming its outlook.",
+      "facts": [
+        "Half-year revenue fell 2.0% to €527.0m; adjusted EBIT was €23.5m versus €31.6m a year earlier (margin 4.5% versus 5.9%).",
+        "Net profit was €9.3m versus €13.5m; earnings per share €0.23 versus €0.32.",
+        "Guidance for 2026/27 confirmed: revenue at prior-year level and an adjusted EBIT margin of 3–5%.",
+        "The shares closed 1.73% lower at €3.97 in Vienna on 3 December; market capitalisation not verified."
+      ],
+      "risks": [
+        "Profitability is under pressure, according to the new CEO, with a thin margin range of 3–5%.",
+        "Restructuring and plant closure costs (€5.1m special items in the half-year).",
+        "Demand depends on the construction cycle.",
+        "Small-cap liquidity: the share can move sharply on little volume."
+      ],
+      "sources": [
+        {
+          "label": "pressetext / Zumtobel: results for H1 2026/27",
+          "url": "https://www.pressetext.com/news/20261203006"
+        },
+        {
+          "label": "finanzen.at: Zumtobel-Aktie etwas tiefer",
+          "url": "https://finanzen.at/nachrichten/aktien/zumtobel-aktie-konzern-machte-im-ersten-halbjahr-2026-27-ein-drittel-weniger-gewinn-1036820000"
+        }
+      ]
+    },
     {
       "week": "2026-W48",
       "name": "Energiekontor AG",
@@ -171,6 +275,126 @@ window.MARKET_BRIEFING_INSIGHTS = {
     }
   ],
   "themes": [
+    {
+      "week": "2026-W49",
+      "title": "Chips rebound, AI doubts linger",
+      "status": "In focus",
+      "summary": "Chip shares led the recovery this week: the Philadelphia chip index rose 3.9% on Thursday and ASML gained 4.36%. At the same time, Nvidia’s CEO faced a Senate hearing and Salesforce’s soft outlook revived questions about software growth.",
+      "drivers": [
+        "Chip stocks rebounding from their lowest since April, per dpa-AFX",
+        "Regulatory scrutiny of Nvidia and chip exports to China",
+        "Salesforce guiding below consensus"
+      ],
+      "exposure": "Broad world ETFs hold large US technology and chip names, so they are affected indirectly. Semiconductor or AI-themed ETFs concentrate on the theme and can swing more. Check the index, number of holdings, fee (TER) and how much a few large names dominate.",
+      "risks": [
+        "Narrow, chip-led rallies can reverse quickly",
+        "Export restrictions and regulatory action are unresolved"
+      ],
+      "sources": [
+        {
+          "label": "Reuters via Free Malaysia Today: Wall Street ends mixed after US senators grill Nvidia CEO",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+        },
+        {
+          "label": "TradingKey: ASML up 4.36% on 3 Dec",
+          "url": "https://www.tradingkey.com/news/market-movers/262333682-market-movers-asml-20261203"
+        },
+        {
+          "label": "Yahoo Finance: Stock market today, Thursday 3 December",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "title": "Rates, the dollar and the Fed",
+      "status": "Decision this week",
+      "summary": "The 10-year US yield is near 5.1% and the dollar index is at its highest since March 2025. A quarter-point Fed hike on 9 December is widely expected, and today’s jobs report may shape the tone.",
+      "drivers": [
+        "Strong US data, with jobless claims at their lowest since 1969",
+        "Expectations of further Fed tightening",
+        "Euro-area inflation easing to 3.7% while the ECB meets on 17 December"
+      ],
+      "exposure": "Higher yields tend to weigh on long-duration assets such as growth shares and long bonds, while banks and insurers can benefit from higher rates. Broad equity ETFs, bond ETFs and sector funds react differently; check duration, sector weights and fees.",
+      "risks": [
+        "A strong jobs report could raise hike expectations",
+        "Yield jumps can hit equity valuations"
+      ],
+      "sources": [
+        {
+          "label": "Reuters via The Star: Asian shares rise on tech rally, bitcoin extends fall (4 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/04/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear"
+        },
+        {
+          "label": "Mitrade: Market News Today (4 Dec)",
+          "url": "https://mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-04"
+        },
+        {
+          "label": "finanzen.net: MÄRKTE EUROPA (2 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-freundlich-hoffnung-auf-weihnachtsrally-lebt-16096495"
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "title": "AI security, encryption and crypto",
+      "status": "New this week",
+      "summary": "The NSA urged stronger encryption and tech firms backed post-quantum cryptography, sending cybersecurity shares up more than 13% and bitcoin to a two-year low near $52,000. Observers link the crypto fall to fears about AI and encryption, though one source notes this does not show bitcoin has been broken.",
+      "drivers": [
+        "NSA call for modernised security architectures",
+        "Anthropic reporting that its AI models found security vulnerabilities",
+        "Heavy selling in crypto-linked shares such as Coinbase and Strategy"
+      ],
+      "exposure": "Cybersecurity shares are held in thematic ETFs, which are often concentrated in a few US names. Crypto-linked exposure is highly volatile; check what an ETF actually holds, its fee and how concentrated it is.",
+      "risks": [
+        "Theme-driven jumps can fully reverse",
+        "Crypto prices are extremely volatile"
+      ],
+      "sources": [
+        {
+          "label": "Reuters via Free Malaysia Today: Wall Street ends mixed after US senators grill Nvidia CEO",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+        },
+        {
+          "label": "Reuters via The Star: Asian shares rise on tech rally, bitcoin extends fall (4 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/04/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear"
+        },
+        {
+          "label": "aktiencheck.de: Tagesbilanz und Ausblick, DAX schließt bei 25.812,68",
+          "url": "https://aktiencheck.de/artikel/tagesbilanz-und-ausblick-dax-schliesst-bei-2581268-punkten-welche-termine-bis"
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "title": "Oil and Gulf tensions",
+      "status": "Volatile",
+      "summary": "Brent jumped 4.81% on Tuesday to 94.79 dollars after reports of tankers hitting mines near Hormuz, then eased to about 93 by Friday. US crude fell 3.5% on Thursday.",
+      "drivers": [
+        "Reports of tanker incidents near the Strait of Hormuz",
+        "Profit-taking and demand concerns",
+        "A stronger dollar"
+      ],
+      "exposure": "Energy-sector ETFs and broad ETFs carry oil-price sensitivity; airlines, chemicals and transport tend to suffer from high oil. Check sector weights, holdings and fees.",
+      "risks": [
+        "Geopolitical headlines can reverse prices fast",
+        "Higher energy costs feed inflation and rate worries"
+      ],
+      "sources": [
+        {
+          "label": "Nation Thailand: Hormuz tanker reports (1 Dec)",
+          "url": "https://www.nationthailand.com/news/world/40074157"
+        },
+        {
+          "label": "Reuters via The Star: Asian shares rise on tech rally, bitcoin extends fall (4 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/04/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear"
+        },
+        {
+          "label": "Mitrade: Market News Today (4 Dec)",
+          "url": "https://mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-04"
+        }
+      ]
+    },
     {
       "week": "2026-W48",
       "title": "AI shares: sharp swings and a CEO reversal",
@@ -629,6 +853,146 @@ window.MARKET_BRIEFING_INSIGHTS = {
     }
   ],
   "analysts": [
+    {
+      "week": "2026-W49",
+      "date": "2 Dec",
+      "company": "Siemens Energy",
+      "ticker": "ENR",
+      "firm": "Citi",
+      "action": "Upgrade",
+      "rating": "Neutral → Buy",
+      "target": "not stated",
+      "note": "Listed among Wednesday’s rating changes; no reason was given in the source.",
+      "sources": [
+        {
+          "label": "Daily Trade Alert: Analyst upgrades and downgrades, Wed 2 Dec",
+          "url": "https://dailytradealert.com/2026/12/02/analyst-upgrades-and-downgrades-for-wednesday-12-2/"
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "date": "2 Dec",
+      "company": "Munich Re",
+      "ticker": "MUV2",
+      "firm": "Goldman Sachs",
+      "action": "Downgrade",
+      "rating": "Neutral → Sell",
+      "target": "not stated",
+      "note": "Goldman is more cautious on reinsurers than on primary insurers, per reports.",
+      "sources": [
+        {
+          "label": "Daily Trade Alert: Analyst upgrades and downgrades, Wed 2 Dec",
+          "url": "https://dailytradealert.com/2026/12/02/analyst-upgrades-and-downgrades-for-wednesday-12-2/"
+        },
+        {
+          "label": "ad-hoc-news.de: Allianz, Goldman Sachs raises target to €503",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/allianz-aktie-goldman-sachs-hebt-kursziel-auf-503-euro/70581603"
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "date": "2 Dec",
+      "company": "Hannover Re",
+      "ticker": "HNR1",
+      "firm": "Goldman Sachs",
+      "action": "Downgrade",
+      "rating": "Buy → Neutral",
+      "target": "not stated",
+      "note": "Part of Goldman’s more cautious view on reinsurers, per reports.",
+      "sources": [
+        {
+          "label": "Daily Trade Alert: Analyst upgrades and downgrades, Wed 2 Dec",
+          "url": "https://dailytradealert.com/2026/12/02/analyst-upgrades-and-downgrades-for-wednesday-12-2/"
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "date": "2 Dec",
+      "company": "Allianz",
+      "ticker": "ALV",
+      "firm": "Goldman Sachs",
+      "action": "Target raised",
+      "rating": "Buy (unchanged)",
+      "target": "€465 → €503",
+      "note": "Goldman says primary insurers benefit from higher rates and firmer equity markets, per ad-hoc-news.",
+      "sources": [
+        {
+          "label": "ad-hoc-news.de: Allianz, Goldman Sachs raises target to €503",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/allianz-aktie-goldman-sachs-hebt-kursziel-auf-503-euro/70581603"
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "date": "2 Dec",
+      "company": "DHL Group",
+      "ticker": "DHL",
+      "firm": "Morgan Stanley",
+      "action": "Downgrade",
+      "rating": "Equal Weight → Underweight",
+      "target": "not stated",
+      "note": "Listed among Wednesday’s downgrades; no reason was given in the source.",
+      "sources": [
+        {
+          "label": "Daily Trade Alert: Analyst upgrades and downgrades, Wed 2 Dec",
+          "url": "https://dailytradealert.com/2026/12/02/analyst-upgrades-and-downgrades-for-wednesday-12-2/"
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "date": "2 Dec",
+      "company": "MTU Aero Engines",
+      "ticker": "MTX",
+      "firm": "JPMorgan",
+      "action": "Downgrade",
+      "rating": "Overweight → Neutral",
+      "target": "not stated",
+      "note": "Listed among Wednesday’s downgrades; no reason was given in the source.",
+      "sources": [
+        {
+          "label": "Daily Trade Alert: Analyst upgrades and downgrades, Wed 2 Dec",
+          "url": "https://dailytradealert.com/2026/12/02/analyst-upgrades-and-downgrades-for-wednesday-12-2/"
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "date": "1 Dec",
+      "company": "ASML",
+      "ticker": "ASML",
+      "firm": "Bernstein",
+      "action": "Upgrade",
+      "rating": "to Outperform",
+      "target": "not stated",
+      "note": "Reported by wallstreet-online as one of two recent upgrades; JPMorgan moved to Overweight on 30 November.",
+      "sources": [
+        {
+          "label": "wallstreet-online: ASML Monatsanalyse (Dec 2026)",
+          "url": "https://www.wallstreet-online.de/nachricht/21778304-monatsanalyse-asml-holding-massiven-rueckgang-einordnung-dezember-2026"
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "date": "2 Dec",
+      "company": "Broadcom",
+      "ticker": "AVGO",
+      "firm": "Mizuho",
+      "action": "Target cut",
+      "rating": "Outperform (unchanged)",
+      "target": "$530 → $475",
+      "note": "Mizuho cited shrinking sector valuation multiples, per News Minimalist.",
+      "sources": [
+        {
+          "label": "News Minimalist: Wednesday's top analyst calls",
+          "url": "https://www.newsminimalist.com/articles/wednesdays-top-analyst-calls-spacex-nvidia-broadcom-amgen-phillips-66-alphabet-7f0d9ac2"
+        }
+      ]
+    },
     {
       "week": "2026-W48",
       "date": "23 Nov",

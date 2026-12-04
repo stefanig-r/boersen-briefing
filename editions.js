@@ -1,6 +1,406 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-04",
+    "headline": "DAX ends flat at 25,813 as AI-security worries hit bitcoin and exchange shares; chip stocks rally and all eyes turn to today’s US jobs report",
+    "intro": "European shares were little changed on Thursday as cybersecurity became the theme of the day, with banks and Deutsche Börse weaker while chip stocks surged in the US. Investors now wait for the US jobs report at 14:30 German time and next week’s Fed decision, with the DAX indicated roughly unchanged before the open.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,812.68",
+        "change": "+0.04%",
+        "asOf": "Xetra close Thu 3 Dec (dpa-AFX)",
+        "source": {
+          "label": "boerse.de / dpa-AFX: Aktien Frankfurt Schluss, Dax-Erholung stockt",
+          "url": "https://boerse.de/nachrichten/Aktien-Frankfurt-Schluss-Dax-Erholung-stockt-Cybersicherheit-im-Fokus/38752644"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "30,435.73",
+        "change": "+0.41%",
+        "asOf": "Close Thu 3 Dec (dpa-AFX)",
+        "source": {
+          "label": "boerse.de / dpa-AFX: Aktien Frankfurt Schluss, Dax-Erholung stockt",
+          "url": "https://boerse.de/nachrichten/Aktien-Frankfurt-Schluss-Dax-Erholung-stockt-Cybersicherheit-im-Fokus/38752644"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,221.01",
+        "change": "+0.17%",
+        "asOf": "Close Thu 3 Dec (dpa-AFX)",
+        "source": {
+          "label": "boerse.de / dpa-AFX: Aktien Frankfurt Schluss, Dax-Erholung stockt",
+          "url": "https://boerse.de/nachrichten/Aktien-Frankfurt-Schluss-Dax-Erholung-stockt-Cybersicherheit-im-Fokus/38752644"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,405.98",
+        "change": "+0.06%",
+        "asOf": "Close Thu 3 Dec",
+        "source": {
+          "label": "Reuters via Free Malaysia Today: Wall Street ends mixed after US senators grill Nvidia CEO",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,773.02",
+        "change": "+0.34%",
+        "asOf": "Close Thu 3 Dec",
+        "source": {
+          "label": "Reuters via Free Malaysia Today: Wall Street ends mixed after US senators grill Nvidia CEO",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "51,156.87",
+        "change": "−0.20%",
+        "asOf": "Close Thu 3 Dec",
+        "source": {
+          "label": "Reuters via Free Malaysia Today: Wall Street ends mixed after US senators grill Nvidia CEO",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "level not verified",
+        "change": "+0.7%",
+        "asOf": "Fri 4 Dec, early Asian trade (Reuters). A later finanzen.ch page showed −2.64% at 59,980.78 intraday, so the day’s direction is unclear",
+        "source": {
+          "label": "Reuters via The Star: Asian shares rise on tech rally, bitcoin extends fall (4 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/04/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "about 1.081",
+        "change": "not available",
+        "asOf": "Fri 4 Dec morning, undated ticker (Mitrade); cross rates on finanzen.ch imply about the same",
+        "source": {
+          "label": "Mitrade: Market News Today (4 Dec)",
+          "url": "https://mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-04"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,734 USD",
+        "change": "+2.1%",
+        "asOf": "Spot, Thu 3 Dec (Mitrade). A later undated ticker showed about 3,647, so the price is volatile",
+        "source": {
+          "label": "Mitrade: Market News Today (4 Dec)",
+          "url": "https://mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-04"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "93.13 USD",
+        "change": "+0.2%",
+        "asOf": "Fri 4 Dec, Asian session (Reuters)",
+        "source": {
+          "label": "Reuters via The Star: Asian shares rise on tech rally, bitcoin extends fall (4 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/04/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "52,358 USD",
+        "change": "−2.5%",
+        "asOf": "Fri 4 Dec, Asian session (Reuters); after a roughly 9% fall overnight to a two-year low",
+        "source": {
+          "label": "Reuters via The Star: Asian shares rise on tech rally, bitcoin extends fall (4 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/04/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified figure retrieved",
+        "source": {
+          "label": "boerse.de / dpa-AFX: Aktien Frankfurt Schluss, Dax-Erholung stockt",
+          "url": "https://boerse.de/nachrichten/Aktien-Frankfurt-Schluss-Dax-Erholung-stockt-Cybersicherheit-im-Fokus/38752644"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "5.10%",
+        "change": "+2 bp",
+        "asOf": "Fri 4 Dec, Asian session (Reuters; 5.0987%)",
+        "source": {
+          "label": "Reuters via The Star: Asian shares rise on tech rally, bitcoin extends fall (4 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/04/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Cybersecurity worries hit bitcoin, banks and Deutsche Börse; security stocks surge",
+        "summary": "The US intelligence agency NSA urged stronger data encryption, and a group of tech firms backed faster adoption of post-quantum cryptography. Separately, Anthropic said its AI models had found weaknesses in security systems. Cybersecurity shares such as CrowdStrike, Palo Alto Networks and Zscaler rose more than 13%, while bitcoin fell to its lowest in two years, around $52,000. In Frankfurt, Deutsche Börse fell 3.5%, Deutsche Bank 2.5% and Commerzbank 1.5%, which one report links to AI security concerns.",
+        "whyItMatters": "Observers link the crypto drop to fears that AI could undermine the cryptography behind digital assets; one source stresses this does not show bitcoin’s encryption has been broken. The day shows how quickly a theme can move very different assets at once.",
+        "sources": [
+          {
+            "label": "Reuters via Free Malaysia Today: Wall Street ends mixed after US senators grill Nvidia CEO",
+            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+          },
+          {
+            "label": "boerse.de / dpa-AFX: Aktien Frankfurt Schluss, Dax-Erholung stockt",
+            "url": "https://boerse.de/nachrichten/Aktien-Frankfurt-Schluss-Dax-Erholung-stockt-Cybersicherheit-im-Fokus/38752644"
+          },
+          {
+            "label": "aktiencheck.de: Tagesbilanz und Ausblick, DAX schließt bei 25.812,68",
+            "url": "https://aktiencheck.de/artikel/tagesbilanz-und-ausblick-dax-schliesst-bei-2581268-punkten-welche-termine-bis"
+          },
+          {
+            "label": "Mitrade: Market News Today (4 Dec)",
+            "url": "https://mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-04"
+          }
+        ]
+      },
+      {
+        "title": "Chip stocks rally in the US while the DAX stalls above its 21-day average",
+        "summary": "The DAX closed 0.04% higher at 25,812.68 after giving up early gains. On Wall Street the S&P 500 rose 0.06% and the Nasdaq Composite 0.34%, while the Dow fell 0.20%, ending a seven-day winning streak. The Philadelphia chip index jumped 3.9%, with AMD and Micron up more than 5%. ASML rose 4.36% in Europe, which one report ties to optimism about chip equipment spending.",
+        "whyItMatters": "A narrow, chip-led rally can lift indices while many other shares lag. For long-term investors in broad funds, it is a reminder how much weight a few technology names carry.",
+        "sources": [
+          {
+            "label": "Reuters via Free Malaysia Today: Wall Street ends mixed after US senators grill Nvidia CEO",
+            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+          },
+          {
+            "label": "boerse.de / dpa-AFX: Aktien Frankfurt Schluss, Dax-Erholung stockt",
+            "url": "https://boerse.de/nachrichten/Aktien-Frankfurt-Schluss-Dax-Erholung-stockt-Cybersicherheit-im-Fokus/38752644"
+          },
+          {
+            "label": "TradingKey: ASML up 4.36% on 3 Dec",
+            "url": "https://www.tradingkey.com/news/market-movers/262333682-market-movers-asml-20261203"
+          }
+        ]
+      },
+      {
+        "title": "Nvidia’s CEO testifies in the Senate; Salesforce falls on a soft outlook",
+        "summary": "Nvidia chief Jensen Huang faced a public Senate Banking Committee hearing on chip shipments to China and personal matters. According to Yahoo Finance he acknowledged that computers with Nvidia chips are being smuggled and said the company would work to stop it. Nvidia closed 0.76% lower at $150.57 after falling about 3% earlier. Salesforce dropped about 5% after guiding fourth-quarter revenue to $12.14–12.29bn, below the $12.34bn consensus, even though third-quarter revenue of $11.63bn beat forecasts.",
+        "whyItMatters": "Regulatory and leadership questions add uncertainty to a heavily weighted AI share, while Salesforce’s guidance feeds doubts about software growth that also touch SAP and Microsoft.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: Stock market today, Thursday 3 December",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+          },
+          {
+            "label": "finanzen.at / dpa-AFX: Aktien New York Schluss, KI-Sicherheit prägt Nasdaq",
+            "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-ki-sicherheit-pragt-nasdaq-dow-im-minus-1036823109"
+          },
+          {
+            "label": "Reuters via Free Malaysia Today: Wall Street ends mixed after US senators grill Nvidia CEO",
+            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+          }
+        ]
+      },
+      {
+        "title": "US jobs report today; Fed hike next week is widely expected",
+        "summary": "Economists expect the US to have added about 90,000 jobs in November with unemployment at 4.1%. Weekly jobless claims fell to 181,000, the lowest since 1969, and the ISM services index rose to 55.8, per Mitrade. The 10-year Treasury yield is near 5.1% and the US dollar index is at its highest since March 2025. Futures price a quarter-point Fed rate rise on 9 December as nearly certain, with about a 10% chance of a half-point move, according to Reuters.",
+        "whyItMatters": "A strong report could strengthen bets on further hikes, which tends to push yields and the dollar up and can weigh on growth shares. A weak one could do the opposite.",
+        "sources": [
+          {
+            "label": "Reuters via The Star: Asian shares rise on tech rally, bitcoin extends fall (4 Dec)",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/04/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear"
+          },
+          {
+            "label": "Mitrade: Market News Today (4 Dec)",
+            "url": "https://mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-04"
+          },
+          {
+            "label": "dpa-AFX via finanzen.at: Tagesvorschau 4 Dec 2026",
+            "url": "https://www.finanzen.at/nachrichten/aktien/tagesvorschau-termine-am-4-dezember-2026-1036821856"
+          }
+        ]
+      },
+      {
+        "title": "Index review: DAX unchanged, Befesa promoted to the MDAX",
+        "summary": "Stoxx announced its December index review on Thursday evening. No change was made to the DAX, and Lufthansa’s next chance of a return is in March, according to a report. Befesa moves from the SDAX into the MDAX and replaces Suss Microtec, while Energiekontor and Medios leave the SDAX and Gerresheimer and Adesso join. The changes take effect at the turn of the year.",
+        "whyItMatters": "Index funds must adjust their holdings when membership changes, which can affect trading in the shares involved around the effective date.",
+        "sources": [
+          {
+            "label": "Matrix News: Dax unchanged as Befesa replaces Suss in the MDax",
+            "url": "https://web.matrixnews.in/news/d6mzyy6f34nnc/dax-unchanged-as-befesa-replaces-suss-in-the-mdax"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "−0.76% (Thu 3 Dec close, $150.57)",
+        "note": "Closed lower after Huang’s Senate hearing on chip shipments to China, trimming an earlier drop of about 3%. Chip peers such as AMD and Micron rose sharply that day.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: Stock market today, Thursday 3 December",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+          },
+          {
+            "label": "Reuters via Free Malaysia Today: Wall Street ends mixed after US senators grill Nvidia CEO",
+            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "change": "+4.36% (Thu 3 Dec)",
+        "note": "Rose with other chip-related shares; one report cites optimism about advanced chip spending and easing worries about order timing. The same report lists possible US export restrictions to China as a risk.",
+        "sources": [
+          {
+            "label": "TradingKey: ASML up 4.36% on 3 Dec",
+            "url": "https://www.tradingkey.com/news/market-movers/262333682-market-movers-asml-20261203"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "about −2% (Thu 3 Dec)",
+        "note": "Fell with other large US software names after Salesforce’s soft outlook; sources give no company-specific reason. Microsoft also signed a joint statement backing NSA encryption guidance.",
+        "sources": [
+          {
+            "label": "finanzen.at / dpa-AFX: Aktien New York Schluss, KI-Sicherheit prägt Nasdaq",
+            "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-ki-sicherheit-pragt-nasdaq-dow-im-minus-1036823109"
+          },
+          {
+            "label": "Yahoo Finance: Stock market today, Thursday 3 December",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "A market report headline on Thursday said Salesforce’s outlook weighed on SAP. The earlier media reports of at least 10,000 job cuts remain unconfirmed by SAP.",
+        "sources": [
+          {
+            "label": "finanzen.at: MÄRKTE EUROPA, Salesforce-Ausblick drückt auf SAP (headline)",
+            "url": "https://www.finanzen.at/nachrichten/aktien/maerkte-europa-etwas-fester-salesforce-ausblick-drueckt-auf-sap-1036820372"
+          },
+          {
+            "label": "aktiencheck.de: SAP-Aktie, Stellenabbau-Bericht (1 Dec)",
+            "url": "https://aktiencheck.de/artikel/sap-aktie-stellenabbau-bericht-ki-software-2026-12-01"
+          }
+        ]
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No new company news found. Goldman Sachs cut Munich Re to Sell and Hannover Re to Neutral on Wednesday, while its Allianz target of €503 (Buy) was reported earlier this week; Munich Re fell 2.5% on Thursday.",
+        "sources": [
+          {
+            "label": "Daily Trade Alert: Analyst upgrades and downgrades, Wed 2 Dec",
+            "url": "https://dailytradealert.com/2026/12/02/analyst-upgrades-and-downgrades-for-wednesday-12-2/"
+          },
+          {
+            "label": "boerse-social.com: Gesprächsstoff im DAX (4 Dec)",
+            "url": "https://boerse-social.com/2026/12/04/wie_infineon_siemens_energy_daimler_truck_hld_deutsche_boerse_munchener_ruck_und_mercedes-benz_group_fur_gesprachsstoff_im_dax_sorgten"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-04",
+        "time": "11:00",
+        "event": "Euro-area retail sales (October)",
+        "why": "A gauge of how consumers are coping with high prices."
+      },
+      {
+        "date": "2026-12-04",
+        "time": "14:30",
+        "event": "US jobs report (November)",
+        "why": "About 90,000 jobs and 4.1% unemployment are expected; it shapes bets on the Fed decision."
+      },
+      {
+        "date": "2026-12-04",
+        "time": "16:00",
+        "event": "University of Michigan consumer sentiment (December, preliminary)",
+        "why": "Shows how US households feel, including their inflation expectations."
+      },
+      {
+        "date": "2026-12-07",
+        "time": "07:00",
+        "event": "TKMS annual results",
+        "why": "Results from a recently listed German naval shipbuilder."
+      },
+      {
+        "date": "2026-12-07",
+        "time": "08:00",
+        "event": "German industrial orders (October)",
+        "why": "An early read on industrial demand."
+      },
+      {
+        "date": "2026-12-07",
+        "time": "10:30",
+        "event": "Sentix investor confidence (December)",
+        "why": "A survey of investor mood in the euro area."
+      },
+      {
+        "date": "2026-12-08",
+        "time": "07:00",
+        "event": "Thyssenkrupp annual results",
+        "why": "A major German steel and industrial group reports its year."
+      },
+      {
+        "date": "2026-12-08",
+        "time": "17:30",
+        "event": "Microsoft annual general meeting",
+        "why": "Shareholder meeting of a watchlist company."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "20:00",
+        "event": "US Federal Reserve rate decision (press conference 20:15)",
+        "why": "A quarter-point rise is widely expected by markets."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "after US close",
+        "event": "Adobe (22:05) and Broadcom (22:15) quarterly results",
+        "why": "Read-across for software and AI chip demand."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "09:30",
+        "event": "Swiss National Bank rate decision",
+        "why": "Another central bank decision in a busy week."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "14:30",
+        "event": "US consumer prices (November)",
+        "why": "The latest inflation reading, a day after the Fed decision."
+      },
+      {
+        "date": "2026-12-11",
+        "time": "08:00",
+        "event": "UK GDP (October)",
+        "why": "Shows how the UK economy is faring."
+      }
+    ],
+    "learn": {
+      "term": "Nonfarm payrolls (the US jobs report)",
+      "explanation": "Nonfarm payrolls is the monthly count of jobs added in the US economy, excluding farm workers, and it is published on the first Friday of most months. Today’s forecast is about 90,000 new jobs with unemployment at 4.1%. Markets care because a stronger-than-expected number can raise bets on more Fed rate rises, which tends to lift yields and the dollar, while a weak one can have the opposite effect. The first estimate is often revised later, so one report rarely tells the whole story."
+    }
+  },
+  {
     "date": "2026-12-03",
     "headline": "DAX closes up 0.95% at 25,801 as oil keeps climbing; Nvidia falls ahead of Senate hearing, Salesforce drops after hours on a softer outlook",
     "intro": "European shares extended their rebound on Wednesday, with the DAX finishing above its 50-day average even though oil prices kept rising. Wall Street was mixed as investors rotated out of technology after three strong days, and Nvidia's public Senate hearing this afternoon is the main event to watch.",
