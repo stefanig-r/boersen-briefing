@@ -1,6 +1,380 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-07",
+    "headline": "DAX ends the week 0.4% higher at 25,917, but an AI-revenue scare hits Nvidia and bitcoin; futures point lower ahead of Wednesday’s Fed decision",
+    "intro": "German shares closed Friday higher after a surprisingly weak US jobs report eased rate worries, even as US tech shares fell sharply on doubts about AI spending. Futures point to a softer start on Monday, and investors now look to Nvidia’s delayed quarterly filing and the Federal Reserve’s decision on Wednesday.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,917.05",
+        "change": "+0.40%",
+        "asOf": "Xetra close Fri 4 Dec (dpa-AFX); up almost 2% on the week",
+        "source": {
+          "label": "cash.ch / dpa-AFX: Aktien Frankfurt Schluss, Dax trotzt KI-Sorgen",
+          "url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "30,545.04",
+        "change": "+0.36%",
+        "asOf": "Close Fri 4 Dec (dpa-AFX)",
+        "source": {
+          "label": "cash.ch / dpa-AFX: Aktien Frankfurt Schluss, Dax trotzt KI-Sorgen",
+          "url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,201.54",
+        "change": "−0.31%",
+        "asOf": "Close Fri 4 Dec (dpa-AFX)",
+        "source": {
+          "label": "cash.ch / dpa-AFX: Aktien Frankfurt Schluss, Dax trotzt KI-Sorgen",
+          "url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,297.07",
+        "change": "−1.47%",
+        "asOf": "Close Fri 4 Dec",
+        "source": {
+          "label": "Yahoo Finance: Stock market today, Friday 4 December",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,186.78",
+        "change": "−2.37%",
+        "asOf": "Close Fri 4 Dec",
+        "source": {
+          "label": "Yahoo Finance: Stock market today, Friday 4 December",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,760.79",
+        "change": "−0.77%",
+        "asOf": "Close Fri 4 Dec",
+        "source": {
+          "label": "Yahoo Finance: Stock market today, Friday 4 December",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "level not verified",
+        "change": "−0.3%",
+        "asOf": "Mon 7 Dec, Asian session (Reuters); up 2.1% last week",
+        "source": {
+          "label": "Reuters via The Star: Asia shares edge down, with wary eye on Nvidia (7 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+        }
+      },
+      {
+        "name": "DAX futures",
+        "value": "not a level",
+        "change": "−0.5%",
+        "asOf": "Indication Mon 7 Dec, Asian session (Reuters); S&P 500 futures −0.2%, Nasdaq futures −0.5%",
+        "source": {
+          "label": "Reuters via The Star: Asia shares edge down, with wary eye on Nvidia (7 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0821",
+        "change": "not available",
+        "asOf": "Mon 7 Dec, Asian session (Reuters); near a 19-month low of 1.0789",
+        "source": {
+          "label": "Reuters via The Star: Asia shares edge down, with wary eye on Nvidia (7 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "3,788 USD",
+        "change": "flat",
+        "asOf": "Spot, Mon 7 Dec, Asian session (Reuters)",
+        "source": {
+          "label": "Reuters via The Star: Asia shares edge down, with wary eye on Nvidia (7 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "91.95 USD",
+        "change": "+0.3%",
+        "asOf": "Mon 7 Dec, Asian session (Reuters)",
+        "source": {
+          "label": "Reuters via The Star: Asia shares edge down, with wary eye on Nvidia (7 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "46,070 USD",
+        "change": "not available",
+        "asOf": "Mon 7 Dec, Asian session (Reuters); down almost 22% last week",
+        "source": {
+          "label": "Reuters via The Star: Asia shares edge down, with wary eye on Nvidia (7 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified figure retrieved",
+        "source": {
+          "label": "cash.ch / dpa-AFX: Aktien Frankfurt Schluss, Dax trotzt KI-Sorgen",
+          "url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "5.016%",
+        "change": "−5 bp",
+        "asOf": "Fri 4 Dec (Reuters, reported Mon 7 Dec)",
+        "source": {
+          "label": "Reuters via The Star: Asia shares edge down, with wary eye on Nvidia (7 Dec)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Report of an OpenAI revenue shortfall sparks a tech sell-off; Nasdaq falls 2.4%",
+        "summary": "The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, roughly flat over two months and about 20% below its own internal target. Shares linked to AI spending fell sharply on Friday: the Nasdaq Composite lost 2.37%, the S&P 500 1.47%, and Nvidia and AMD fell by roughly 7–8%. Microsoft, a major OpenAI partner and shareholder, dropped about 3% at midday. Reuters said S&P 500 AI-infrastructure stocks are down about 22% from their October peak.",
+        "whyItMatters": "The AI build-out has supported US earnings and stock indexes this year, so any sign that customer spending is slowing makes investors question how much of it is already priced in. The report is a single press account of a private company, and the figures have not been confirmed by OpenAI in the sources I found.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: Stock market today, Friday 4 December",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+          },
+          {
+            "label": "IBTimes: Microsoft shares slide as OpenAI revenue report revives AI-spending doubts",
+            "url": "https://www.ibtimes.com.au/microsoft-shares-fall-openai-revenue-target-1879817"
+          }
+        ]
+      },
+      {
+        "title": "Nvidia delays its quarterly filing and flags weaknesses in internal controls",
+        "summary": "After the US close on Friday, Nvidia said it could not file its third-quarter report (Form 10-Q) on time. It disclosed material weaknesses in its financial-reporting controls, saying senior management did not report certain relationships as its conflict-of-interest policy requires. A board investigation, started on 8 November, covers CEO Jensen Huang’s relationships and possible export-control breaches. Nvidia says already-published financial statements were not affected and plans to file by Wednesday 9 December; the shares fell 7.8% on Friday and a further 2.7% after hours.",
+        "whyItMatters": "Nvidia is the largest weight in many global tech indexes and the bellwether of the AI trade, so governance questions at the company can move sentiment well beyond one share. The key near-term facts are whether the filing arrives on time and what it says.",
+        "sources": [
+          {
+            "label": "StockAnalysis: Nvidia delays 10-Q, reports material weaknesses",
+            "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+          },
+          {
+            "label": "Reuters via The Star: Asia shares edge down, with wary eye on Nvidia (7 Dec)",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+          }
+        ]
+      },
+      {
+        "title": "US jobs unexpectedly fall in November, easing pressure on the Fed ahead of Wednesday",
+        "summary": "The US economy lost 6,000 jobs in November against expectations of a gain of about 90,000, and earlier months were revised down by 78,000. The unemployment rate dipped to 4.0% as people left the workforce, and hourly wages grew just 3% from a year earlier. Treasury yields fell, with the 10-year at about 5.0%. The Fed is still widely expected to raise rates by a quarter point on Wednesday, and futures price a hike this week at 100%; the Helaba analyst quoted by dpa-AFX said further hikes in 2027 now look less likely.",
+        "whyItMatters": "The data suggest that higher rates and prices are cooling hiring, which shapes how long the Fed keeps tightening. Wednesday’s statement and press conference, and Thursday’s US inflation report, will show how much weight the Fed puts on it.",
+        "sources": [
+          {
+            "label": "NBC Miami / AP: November jobs report",
+            "url": "https://www.nbcmiami.com/news/national-international/jobs-report-november-2026-hiring-unemployment-rate/3896116/"
+          },
+          {
+            "label": "cash.ch / Reuters: Börsenvorschau, SNB und Fed entscheiden über Zinsen",
+            "url": "https://www.cash.ch/news/top-news/borsenvorschau-snb-und-fed-entscheiden-uber-zinsen-stimmung-an-den-markten-bleibt-angespannt-990476"
+          },
+          {
+            "label": "Reuters via The Star: Asia shares edge down, with wary eye on Nvidia (7 Dec)",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+          }
+        ]
+      },
+      {
+        "title": "DAX gains again on Friday as defence shares rise and tech is sold",
+        "summary": "The DAX closed up 0.40% at 25,917.05 points, a second weekly gain of almost 2%, as the jobs data eased rate fears. Rheinmetall led with a 4.6% rise after a Bundeswehr order for training ammunition, while Hochtief, Siemens Energy and Infineon fell. Deutsche Bank cut Zalando from buy, and JPMorgan named Ströer, CTS Eventim and Auto1 among its 2027 internet favourites. Futures point to a DAX opening about 0.5% lower on Monday.",
+        "whyItMatters": "Money moved from AI-linked tech into defence and other sectors, which is a typical pattern when investors reassess a crowded theme. One analyst called the rebound a technical recovery, so the market looks fragile ahead of the Fed.",
+        "sources": [
+          {
+            "label": "cash.ch / dpa-AFX: Aktien Frankfurt Schluss, Dax trotzt KI-Sorgen",
+            "url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
+          },
+          {
+            "label": "Reuters via The Star: Asia shares edge down, with wary eye on Nvidia (7 Dec)",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+          }
+        ]
+      },
+      {
+        "title": "Bitcoin falls below $50,000 for the first time in two years",
+        "summary": "Bitcoin dropped below $50,000 on Friday, touching about $48,000, and traded near $46,070 on Monday in Asia, almost 22% lower on the week. It is roughly 60% below its October 2025 record. Analysts disagree on whether the move signals a deeper crisis or a speculative unwind that is spreading from the same worries about AI and rates.",
+        "whyItMatters": "Crypto prices are often seen as a gauge of speculative appetite. A sharp fall can show risk aversion in markets generally, though it has little direct link to the earnings of listed companies.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: Stock market today, Friday 4 December",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+          },
+          {
+            "label": "Reuters via The Star: Asia shares edge down, with wary eye on Nvidia (7 Dec)",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "−7.8% (Fri 4 Dec close); a further −2.7% after hours",
+        "note": "Fell with other AI-linked shares and then announced it would miss the 10-Q deadline, citing material weaknesses in internal controls and a board investigation tied to CEO Jensen Huang. It plans to file by 9 December; Huang is due to testify to a House committee on Thursday.",
+        "sources": [
+          {
+            "label": "StockAnalysis: Nvidia delays 10-Q, reports material weaknesses",
+            "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+          },
+          {
+            "label": "Reuters via The Star: Asia shares edge down, with wary eye on Nvidia (7 Dec)",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "−3.1% at midday Fri 4 Dec, $452.54 (not a close)",
+        "note": "Fell after the report that OpenAI, its key AI partner and shareholder, is missing revenue targets. Its annual general meeting is on 8 December.",
+        "sources": [
+          {
+            "label": "IBTimes: Microsoft shares slide as OpenAI revenue report revives AI-spending doubts",
+            "url": "https://www.ibtimes.com.au/microsoft-shares-fall-openai-revenue-target-1879817"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "change": "−3.28% (Fri 4 Dec close)",
+        "note": "Fell with chip-equipment peers on tech weakness and worries about US efforts to restrict sales of older chip tools to China; one report says the Dutch government rejected Washington’s licensing compromises on 4 December.",
+        "sources": [
+          {
+            "label": "TradingKey: Market movers, ASML (4 Dec)",
+            "url": "https://www.tradingkey.com/news/market-movers/262335815-market-movers-asml-20261204"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "No new Friday news found. Earlier this week a report said SAP had completed its TechWolf acquisition and had bought back about 11.6 million shares through 20 November; its CFO said last month that the 2026 outlook is roughly on track.",
+        "sources": [
+          {
+            "label": "Aktiencheck: SAP Aktie, Rückkauf, TechWolf, Ausblick (3 Dec)",
+            "url": "https://aktiencheck.de/artikel/sap-aktie-rueckkauf-techwolf-ausblick-2026-12-03"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-07",
+        "time": "07:00",
+        "event": "TKMS annual results",
+        "why": "The recently listed naval shipbuilder updates investors on its large order backlog."
+      },
+      {
+        "date": "2026-12-07",
+        "time": "08:00",
+        "event": "German industrial orders (October)",
+        "why": "An early read on industrial demand."
+      },
+      {
+        "date": "2026-12-07",
+        "time": "10:30",
+        "event": "Sentix investor confidence (December)",
+        "why": "A survey of investor mood in the euro area."
+      },
+      {
+        "date": "2026-12-08",
+        "time": "07:00",
+        "event": "Thyssenkrupp annual results",
+        "why": "A major German steel and industrial group reports its year."
+      },
+      {
+        "date": "2026-12-08",
+        "time": "17:30",
+        "event": "Microsoft annual general meeting",
+        "why": "Shareholder meeting of a watchlist company."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "20:00",
+        "event": "US Federal Reserve rate decision (press conference 20:15)",
+        "why": "A quarter-point rise is widely expected; the guidance on further steps matters most."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "",
+        "event": "Nvidia deadline to file its delayed 10-Q",
+        "why": "Shows whether the internal-controls issue widens."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "after US close",
+        "event": "Adobe and Broadcom quarterly results",
+        "why": "Read-across for software and AI chip demand."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "09:30",
+        "event": "Swiss National Bank rate decision",
+        "why": "Expected to hold at 0%, though markets see a small chance of a hike."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "14:30",
+        "event": "US consumer prices (November)",
+        "why": "The latest inflation reading, a day after the Fed decision."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "",
+        "event": "Nvidia CEO Jensen Huang due to testify in a closed House Intelligence Committee session",
+        "why": "Adds to the scrutiny around the company."
+      },
+      {
+        "date": "2026-12-11",
+        "time": "08:00",
+        "event": "UK GDP (October)",
+        "why": "Shows how the UK economy is faring."
+      }
+    ],
+    "learn": {
+      "term": "Annualized revenue (run rate)",
+      "explanation": "Annualized revenue, or run rate, takes a recent period’s sales, such as one month, and multiplies it up to a full year. Friday’s OpenAI report used it: about $50 billion of annualized revenue by the end of November, roughly flat over two months. It is a quick way to show momentum, but it is not audited revenue and can mislead if sales are seasonal or one-off. Investors therefore watch whether the run rate keeps growing, not just its level."
+    }
+  },
+  {
     "date": "2026-12-04",
     "headline": "DAX ends flat at 25,813 as AI-security worries hit bitcoin and exchange shares; chip stocks rally and all eyes turn to today’s US jobs report",
     "intro": "European shares were little changed on Thursday as cybersecurity became the theme of the day, with banks and Deutsche Börse weaker while chip stocks surged in the US. Investors now wait for the US jobs report at 14:30 German time and next week’s Fed decision, with the DAX indicated roughly unchanged before the open.",

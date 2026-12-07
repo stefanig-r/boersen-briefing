@@ -1,6 +1,6 @@
 // Market Briefing – basics. The daily task only adds glossary terms.
 window.MARKET_BRIEFING_BASICS = {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "principles": [
     {"title": "Not investment advice", "text": "The briefing explains what happened and why it may matter. It never tells you what to buy or sell."},
     {"title": "Prices are not live", "text": "Every number has a timestamp and may be out of date. Always check the current price with your bank or broker before deciding anything."},
@@ -159,6 +159,8 @@ window.MARKET_BRIEFING_BASICS = {
     }
   },
   "glossary": [
+    {"term":"Material weakness","def":"A serious gap in a company's internal controls over financial reporting, meaning a significant error could go unnoticed. Companies must disclose it, and it can reduce investor trust.","added":"2026-12-07"},
+    {"term":"Annualized revenue (run rate)","def":"A recent period's sales, such as one month, multiplied up to a full year. It shows momentum quickly but is not audited revenue.","added":"2026-12-07"},
     {"term":"Jobless claims","def":"The weekly count of Americans filing for unemployment benefits for the first time. It is a quick, if noisy, signal of how the US labour market is doing.","added":"2026-12-04"},
     {"term":"Index review","def":"A scheduled check in which an index provider decides which companies enter or leave an index. Funds that track the index then have to adjust their holdings.","added":"2026-12-04"},
     {"term":"Sector rotation","def":"Investors moving money from one part of the market to another, for example from technology into defensive shares. The overall index can stay flat while sectors diverge.","added":"2026-12-03"},
