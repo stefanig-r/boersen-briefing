@@ -1,6 +1,6 @@
 // Market Briefing – basics. The daily task only adds glossary terms.
 window.MARKET_BRIEFING_BASICS = {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "principles": [
     {"title": "Not investment advice", "text": "The briefing explains what happened and why it may matter. It never tells you what to buy or sell."},
     {"title": "Prices are not live", "text": "Every number has a timestamp and may be out of date. Always check the current price with your bank or broker before deciding anything."},
@@ -159,6 +159,7 @@ window.MARKET_BRIEFING_BASICS = {
     }
   },
   "glossary": [
+    {"term":"Adjusted EBIT","def":"Operating profit before interest and tax, with one-off items such as restructuring costs or sale-related charges removed. It shows the underlying business more clearly but depends on what the company chooses to exclude.","added":"2026-12-08"},
     {"term":"Material weakness","def":"A serious gap in a company's internal controls over financial reporting, meaning a significant error could go unnoticed. Companies must disclose it, and it can reduce investor trust.","added":"2026-12-07"},
     {"term":"Annualized revenue (run rate)","def":"A recent period's sales, such as one month, multiplied up to a full year. It shows momentum quickly but is not audited revenue.","added":"2026-12-07"},
     {"term":"Jobless claims","def":"The weekly count of Americans filing for unemployment benefits for the first time. It is a quick, if noisy, signal of how the US labour market is doing.","added":"2026-12-04"},

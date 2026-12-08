@@ -1,6 +1,365 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-08",
+    "headline": "DAX slips 0.45% to 25,799 as Nvidia’s slide and the Tesla–SpaceX split weigh on tech; Wednesday’s Fed decision is the next test",
+    "intro": "German shares ended Monday lower and Wall Street fell for a second day, with Nvidia down for a fourth session and Tesla dropping about 10% after merger talks with SpaceX ended. Asian markets were mixed overnight, and investors now wait for Wednesday’s Federal Reserve decision, where a quarter-point rate rise is widely expected.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,799.36",
+        "change": "−0.45%",
+        "asOf": "Xetra close Mon 7 Dec",
+        "source": {
+          "label": "Goldesel: Abendupdate 07.12. (DAX-Schluss, dpa-AFX-Daten)",
+          "url": "https://goldesel.de/artikel/abendupdate-07-12-tesla-spacex-fusion-geplatzt-nvidia-zieht-ki-werte-nach-unten-dax-schliesst-im-minus"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "30,393.63",
+        "change": "−0.50%",
+        "asOf": "Xetra close Mon 7 Dec",
+        "source": {
+          "label": "Goldesel: Abendupdate 07.12. (DAX-Schluss, dpa-AFX-Daten)",
+          "url": "https://goldesel.de/artikel/abendupdate-07-12-tesla-spacex-fusion-geplatzt-nvidia-zieht-ki-werte-nach-unten-dax-schliesst-im-minus"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,188.39",
+        "change": "−0.21%",
+        "asOf": "Close Mon 7 Dec",
+        "source": {
+          "label": "Goldesel: Abendupdate 07.12. (DAX-Schluss, dpa-AFX-Daten)",
+          "url": "https://goldesel.de/artikel/abendupdate-07-12-tesla-spacex-fusion-geplatzt-nvidia-zieht-ki-werte-nach-unten-dax-schliesst-im-minus"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,222.54",
+        "change": "−1.02%",
+        "asOf": "Close Mon 7 Dec",
+        "source": {
+          "label": "TradingKey: Marktbericht 7 Dec (Tesla/SpaceX, Nvidia, Nasdaq)",
+          "url": "https://www.tradingkey.com/de/analysis/stocks/us-stocks/262338640-market-recap-tesla-spacex-call-off-merger-nvidia-slides-nasdaq-tradingkey"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "23,826.04",
+        "change": "−1.49%",
+        "asOf": "Close Mon 7 Dec",
+        "source": {
+          "label": "TradingKey: Marktbericht 7 Dec (Tesla/SpaceX, Nvidia, Nasdaq)",
+          "url": "https://www.tradingkey.com/de/analysis/stocks/us-stocks/262338640-market-recap-tesla-spacex-call-off-merger-nvidia-slides-nasdaq-tradingkey"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,420.61",
+        "change": "−0.67%",
+        "asOf": "Close Mon 7 Dec",
+        "source": {
+          "label": "TradingKey: Marktbericht 7 Dec (Tesla/SpaceX, Nvidia, Nasdaq)",
+          "url": "https://www.tradingkey.com/de/analysis/stocks/us-stocks/262338640-market-recap-tesla-spacex-call-off-merger-nvidia-slides-nasdaq-tradingkey"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "59,746.23",
+        "change": "+0.2%",
+        "asOf": "Tue 8 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP: Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower (8 Dec)",
+          "url": "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+        }
+      },
+      {
+        "name": "DAX futures / US futures",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified Tuesday-morning figure retrieved",
+        "source": {
+          "label": "AP: Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower (8 Dec)",
+          "url": "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0865",
+        "change": "from 1.0871",
+        "asOf": "Tue 8 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP: Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower (8 Dec)",
+          "url": "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "3,780.18 USD",
+        "change": "not available",
+        "asOf": "Spot, about Mon 7 Dec close (TradingKey)",
+        "source": {
+          "label": "TradingKey: Marktbericht 7 Dec (Tesla/SpaceX, Nvidia, Nasdaq)",
+          "url": "https://www.tradingkey.com/de/analysis/stocks/us-stocks/262338640-market-recap-tesla-spacex-call-off-merger-nvidia-slides-nasdaq-tradingkey"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "89.51 USD",
+        "change": "−0.4%",
+        "asOf": "Tue 8 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP: Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower (8 Dec)",
+          "url": "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "47,479 USD",
+        "change": "+2%",
+        "asOf": "Mon 7 Dec, around 15:00 CET (Reuters via Kitco); fell almost 22% the week before",
+        "source": {
+          "label": "Reuters via Kitco: Stocks fall before Nvidia earnings, Fed meeting (7 Dec)",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/stocks-fall-nvidia-earnings-fed-meeting"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified figure retrieved",
+        "source": {
+          "label": "Goldesel: Abendupdate 07.12. (DAX-Schluss, dpa-AFX-Daten)",
+          "url": "https://goldesel.de/artikel/abendupdate-07-12-tesla-spacex-fusion-geplatzt-nvidia-zieht-ki-werte-nach-unten-dax-schliesst-im-minus"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "5.00%",
+        "change": "from 5.01%",
+        "asOf": "Tue 8 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP: Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower (8 Dec)",
+          "url": "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Nvidia falls for a fourth day and drags chip stocks lower",
+        "summary": "Nvidia closed down 5.72% at $130.87 on Monday, after a 7.8% drop on Friday, following its disclosure that it will file its quarterly report late and has material weaknesses in internal controls. Other chip shares fell too: Micron lost over 6% and AMD and Intel nearly 5% each, while the Nasdaq Composite closed down 1.49%. Citi cut its Nvidia price target to $190 and Baird to $154, according to a dpa-AFX-based report. Vice President Vance said CEO Jensen Huang is not the target of a federal investigation, and Huang is due at a closed House Intelligence Committee hearing on 10 December.",
+        "whyItMatters": "Nvidia is one of the largest weights in global stock indexes and a bellwether for AI spending, so the governance questions are spilling over into the whole chip sector. The next clear data point is whether the delayed filing arrives by Wednesday and what it says.",
+        "sources": [
+          {
+            "label": "TradingKey: Marktbericht 7 Dec (Tesla/SpaceX, Nvidia, Nasdaq)",
+            "url": "https://www.tradingkey.com/de/analysis/stocks/us-stocks/262338640-market-recap-tesla-spacex-call-off-merger-nvidia-slides-nasdaq-tradingkey"
+          },
+          {
+            "label": "Stockanalysis: Nasdaq 100 falls as Tesla sinks and Nvidia extends slide",
+            "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"
+          },
+          {
+            "label": "Goldesel: Abendupdate 07.12. (DAX-Schluss, dpa-AFX-Daten)",
+            "url": "https://goldesel.de/artikel/abendupdate-07-12-tesla-spacex-fusion-geplatzt-nvidia-zieht-ki-werte-nach-unten-dax-schliesst-im-minus"
+          }
+        ]
+      },
+      {
+        "title": "Tesla drops about 10% after merger talks with SpaceX end",
+        "summary": "Tesla fell 10.36% on Monday after it said talks to combine with SpaceX had ended because the two sides could not agree on key terms such as valuation. Its special committee for the talks was dissolved. SpaceX shares fell about 3%. JPMorgan lowered its Tesla price target to $380 from $430, according to a dpa-AFX-based report.",
+        "whyItMatters": "The move shows how much of Tesla’s recent price rested on the prospect of a deal. For index investors, Tesla is a large US stock, so a drop of this size also pulled on broad US indexes.",
+        "sources": [
+          {
+            "label": "TradingKey: Marktbericht 7 Dec (Tesla/SpaceX, Nvidia, Nasdaq)",
+            "url": "https://www.tradingkey.com/de/analysis/stocks/us-stocks/262338640-market-recap-tesla-spacex-call-off-merger-nvidia-slides-nasdaq-tradingkey"
+          },
+          {
+            "label": "Goldesel: Abendupdate 07.12. (DAX-Schluss, dpa-AFX-Daten)",
+            "url": "https://goldesel.de/artikel/abendupdate-07-12-tesla-spacex-fusion-geplatzt-nvidia-zieht-ki-werte-nach-unten-dax-schliesst-im-minus"
+          }
+        ]
+      },
+      {
+        "title": "Fed decision on Wednesday: a quarter-point rate rise is widely expected",
+        "summary": "The Federal Reserve announces its decision on Wednesday at 20:00 German time, after the Xetra close. All 93 economists in one survey expect a rise of 0.25 percentage points, and more than half expect another step by the end of March. The 10-year US Treasury yield was about 5.00% in Asian trading on Tuesday. US consumer price data follows on Thursday.",
+        "whyItMatters": "Higher US interest rates make borrowing costlier and can weigh on high-valued shares, so the tone of the Fed’s guidance can matter more than the rise itself. German shares will react only on Thursday because the decision comes after the Xetra close.",
+        "sources": [
+          {
+            "label": "Aktiencheck: DAX vor dem Fed-Entscheid (7 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-vor-fed-zinsentscheid-9-dezember-2026"
+          },
+          {
+            "label": "AP: Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower (8 Dec)",
+            "url": "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+          }
+        ]
+      },
+      {
+        "title": "DAX eases; Vestas plunges after another blade failure, Stabilus jumps",
+        "summary": "The DAX closed down 0.45% at 25,799.36 points, with chip shares such as Infineon (−3.5%) under pressure. Vestas fell about 18.5% in Copenhagen after part of a blade broke on one of its V236 offshore turbines at the Hollandse Kust West wind farm in the Netherlands; the company has started an investigation and the cause is unknown. Stabilus rose by more than 14%, and naval shipbuilder TKMS fell 5.2% despite reporting a 35% profit increase and a planned dividend. Separately, UniCredit said it directly holds 46.3% of Commerzbank.",
+        "whyItMatters": "Single-company news such as a product failure can move a share sharply, while the index barely changes. UniCredit’s stake keeps the question of a possible takeover of Commerzbank in view.",
+        "sources": [
+          {
+            "label": "Goldesel: Abendupdate 07.12. (DAX-Schluss, dpa-AFX-Daten)",
+            "url": "https://goldesel.de/artikel/abendupdate-07-12-tesla-spacex-fusion-geplatzt-nvidia-zieht-ki-werte-nach-unten-dax-schliesst-im-minus"
+          },
+          {
+            "label": "Copenhagen Post: Vestas shares plunge after turbine accident in Holland",
+            "url": "https://cphpost.dk/2026-12-07/news/round-up/vestas-shares-plunge-after-turbine-accident-in-holland/"
+          },
+          {
+            "label": "finanzen.at: TKMS-Aktie dennoch tiefer: Gewinn steigt um 35 Prozent",
+            "url": "https://finanzen.at/nachrichten/aktien/tkms-aktie-dennoch-tiefer-gewinn-steigt-um-35-prozent-dividende-geplant-bernstein-belasst-tkms-auf-outperform-1036827593"
+          }
+        ]
+      },
+      {
+        "title": "Thyssenkrupp reports a higher adjusted profit but guides below analyst expectations",
+        "summary": "Thyssenkrupp said adjusted EBIT for the 2025/26 year was €804 million, up by a little over a quarter, on revenue of roughly €32.8 billion. Net income fell significantly because of restructuring costs and about €400 million of charges linked to the sale of HKM. For 2026/27 it expects adjusted EBIT of €0.6–1.0 billion, against analyst expectations of about €1.1 billion according to the report, and plans an unchanged dividend of 15 cents per share.",
+        "whyItMatters": "The outlook shows how long the weak steel market and restructuring are expected to hold back Germany’s industrial groups. The share reaction on Tuesday will show whether investors had expected more.",
+        "sources": [
+          {
+            "label": "onvista: Thyssenkrupp erwartet anhaltend schwierige Bedingungen (8 Dec)",
+            "url": "https://onvista.de/news/2026/12-08-thyssenkrupp-erwartet-anhaltend-schwierige-bedingungen-0-10-26588422"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "−5.72% to $130.87 (close Mon 7 Dec)",
+        "note": "Fell for a fourth straight session over the delayed quarterly filing and internal-control weaknesses. Citi and Baird cut price targets, and the filing deadline is Wednesday.",
+        "sources": [
+          {
+            "label": "TradingKey: Marktbericht 7 Dec (Tesla/SpaceX, Nvidia, Nasdaq)",
+            "url": "https://www.tradingkey.com/de/analysis/stocks/us-stocks/262338640-market-recap-tesla-spacex-call-off-merger-nvidia-slides-nasdaq-tradingkey"
+          },
+          {
+            "label": "Goldesel: Abendupdate 07.12. (DAX-Schluss, dpa-AFX-Daten)",
+            "url": "https://goldesel.de/artikel/abendupdate-07-12-tesla-spacex-fusion-geplatzt-nvidia-zieht-ki-werte-nach-unten-dax-schliesst-im-minus"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "+1.9% at $458.57 around 11:30 ET Mon 7 Dec (intraday, not a close)",
+        "note": "Rose while other AI-linked shares fell; no company-specific reason was found. It also joined Nvidia, OpenAI and Notion in an initiative on interoperability between AI agents.",
+        "sources": [
+          {
+            "label": "Motley Fool: Stock Market Today, Dec. 7",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+          },
+          {
+            "label": "TradingKey: Marktbericht 7 Dec (Tesla/SpaceX, Nvidia, Nasdaq)",
+            "url": "https://www.tradingkey.com/de/analysis/stocks/us-stocks/262338640-market-recap-tesla-spacex-call-off-merger-nvidia-slides-nasdaq-tradingkey"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "No ASML-specific news or verified price move found. European chip peers fell on Monday, with Infineon down 3.5% and STMicroelectronics down 4.9%.",
+        "sources": [
+          {
+            "label": "Goldesel: Abendupdate 07.12. (DAX-Schluss, dpa-AFX-Daten)",
+            "url": "https://goldesel.de/artikel/abendupdate-07-12-tesla-spacex-fusion-geplatzt-nvidia-zieht-ki-werte-nach-unten-dax-schliesst-im-minus"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "No significant news"
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-08",
+        "time": "07:00",
+        "event": "Thyssenkrupp annual results (conference call 12:30)",
+        "why": "Results and 2026/27 outlook are out; the share reaction shows how they were received."
+      },
+      {
+        "date": "2026-12-08",
+        "time": "08:00",
+        "event": "German industrial production (October)",
+        "why": "An early read on the strength of German industry; the survey expectation is roughly −0.1% to +0.2% after +0.7% in September."
+      },
+      {
+        "date": "2026-12-08",
+        "time": "17:30",
+        "event": "Microsoft annual general meeting",
+        "why": "Shareholder meeting of a watchlist company."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "20:00",
+        "event": "US Federal Reserve rate decision (press conference 20:15)",
+        "why": "A quarter-point rise is widely expected; the guidance on further steps matters most."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "",
+        "event": "Nvidia deadline to file its delayed 10-Q",
+        "why": "Shows whether the internal-controls issue widens."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "after US close",
+        "event": "Broadcom fiscal fourth-quarter results",
+        "why": "A read-across for AI chip demand."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "09:30",
+        "event": "Swiss National Bank rate decision",
+        "why": "Expected to hold at 0%, though markets see a small chance of a hike."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "14:30",
+        "event": "US consumer prices (November)",
+        "why": "The latest inflation reading, a day after the Fed decision."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "",
+        "event": "Nvidia CEO Jensen Huang due before a closed House Intelligence Committee hearing",
+        "why": "Adds to the scrutiny around the company."
+      },
+      {
+        "date": "2026-12-11",
+        "time": "08:00",
+        "event": "UK GDP (October)",
+        "why": "Shows how the UK economy is faring."
+      }
+    ],
+    "learn": {
+      "term": "Price target",
+      "explanation": "A price target is the share price an analyst at a bank or research firm expects a stock to reach over roughly the next 12 months. It is an opinion, not a fact, and analysts often change it after news. On Monday, Citi cut its Nvidia target to $190 and JPMorgan cut its Tesla target to $380, according to a dpa-AFX-based report. Targets can show how professional opinion is shifting, but they are often wrong and should not be read as a forecast."
+    }
+  },
+  {
     "date": "2026-12-07",
     "headline": "DAX ends the week 0.4% higher at 25,917, but an AI-revenue scare hits Nvidia and bitcoin; futures point lower ahead of Wednesday’s Fed decision",
     "intro": "German shares closed Friday higher after a surprisingly weak US jobs report eased rate worries, even as US tech shares fell sharply on doubts about AI spending. Futures point to a softer start on Monday, and investors now look to Nvidia’s delayed quarterly filing and the Federal Reserve’s decision on Wednesday.",
