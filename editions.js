@@ -1,6 +1,422 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-09",
+    "headline": "DAX edges 0.16% lower to 25,759 before today’s Fed decision; Wall Street rebounds on software, but Asian chip shares slide and Nvidia’s filing deadline looms",
+    "intro": "German shares ended a quiet Tuesday slightly lower, while US stocks rose after European trading closed, helped by software companies. Today everything points to the Federal Reserve, where a quarter-point rate rise is widely expected, and to Nvidia’s delayed quarterly filing and Broadcom’s results.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,758.99",
+        "change": "−0.16%",
+        "asOf": "Xetra close Tue 8 Dec",
+        "source": {
+          "label": "dpa-AFX via finanzen.at: Aktien Frankfurt Schluss (8 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-schwachelt-vor-zinsentscheidung-in-den-usa-1036833538"
+        }
+      },
+      {
+        "name": "DAX pre-market indication",
+        "value": "about 25,867",
+        "change": "about +0.4% vs. Tuesday’s close",
+        "asOf": "Indication around 06:40 CET Wed 9 Dec (not an official price)",
+        "source": {
+          "label": "aktiencheck.de: DAX Analyse am Morgen, 9 Dec",
+          "url": "https://aktiencheck.de/artikel/dax-analyse-am-morgen-10-punkte-9-dezember-2026"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "30,131.96",
+        "change": "−0.86%",
+        "asOf": "Xetra close Tue 8 Dec",
+        "source": {
+          "label": "dpa-AFX via finanzen.at: Aktien Frankfurt Schluss (8 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-schwachelt-vor-zinsentscheidung-in-den-usa-1036833538"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "not available",
+        "change": "−0.23%",
+        "asOf": "Close Tue 8 Dec (level not retrieved)",
+        "source": {
+          "label": "dpa-AFX via finanzen.at: Aktien Frankfurt Schluss (8 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-schwachelt-vor-zinsentscheidung-in-den-usa-1036833538"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,257.08",
+        "change": "+0.48%",
+        "asOf": "Close Tue 8 Dec",
+        "source": {
+          "label": "Vista Global: Daily Market Summary, Tuesday 8 Dec 2026",
+          "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,026.11",
+        "change": "+0.84%",
+        "asOf": "Close Tue 8 Dec",
+        "source": {
+          "label": "Vista Global: Daily Market Summary, Tuesday 8 Dec 2026",
+          "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,738.80",
+        "change": "+0.63%",
+        "asOf": "Close Tue 8 Dec",
+        "source": {
+          "label": "Vista Global: Daily Market Summary, Tuesday 8 Dec 2026",
+          "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "59,313.58",
+        "change": "−1.1%",
+        "asOf": "Wed 9 Dec, early Asian trade (AP)",
+        "source": {
+          "label": "AP: Asian stocks fall despite a rebound in technology shares on Wall Street (9 Dec)",
+          "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+        }
+      },
+      {
+        "name": "US index indications (S&P 500 / Nasdaq 100)",
+        "value": "−0.61% / −1.05%",
+        "change": "vs. Tuesday’s close",
+        "asOf": "Around 06:40 CET Wed 9 Dec (indications, not futures)",
+        "source": {
+          "label": "aktiencheck.de: DAX Analyse am Morgen, 9 Dec",
+          "url": "https://aktiencheck.de/artikel/dax-analyse-am-morgen-10-punkte-9-dezember-2026"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0865",
+        "change": "unchanged",
+        "asOf": "Wed 9 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP: Asian stocks fall despite a rebound in technology shares on Wall Street (9 Dec)",
+          "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "3,758.60 USD",
+        "change": "−0.57%",
+        "asOf": "Spot, Tue 8 Dec (Mitrade)",
+        "source": {
+          "label": "Mitrade: Market News Today, 9 Dec 2026",
+          "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-09"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "90.80 USD",
+        "change": "+0.1%",
+        "asOf": "Wed 9 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP: Asian stocks fall despite a rebound in technology shares on Wall Street (9 Dec)",
+          "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "about 47,254 USD",
+        "change": "not available",
+        "asOf": "Around Tue 8 Dec close (Mitrade)",
+        "source": {
+          "label": "Mitrade: Market News Today, 9 Dec 2026",
+          "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-09"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified figure retrieved",
+        "source": {
+          "label": "dpa-AFX via finanzen.at: Aktien Frankfurt Schluss (8 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-schwachelt-vor-zinsentscheidung-in-den-usa-1036833538"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "5.02%",
+        "change": "from 5.01%",
+        "asOf": "Wed 9 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP: Asian stocks fall despite a rebound in technology shares on Wall Street (9 Dec)",
+          "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Fed decision tonight: a quarter-point rate rise is widely expected",
+        "summary": "The Federal Reserve ends its two-day meeting this evening, with the announcement at 20:00 German time. Markets expect a quarter-point increase in the key rate to a range of 4.00–4.25% from 3.75–4.00%, and one report says a further rise in January is priced at about 72%. Mizuho’s Michael Hanson said, according to AP, that strong data make several more increases likely in 2027. US 10-year yields were about 5.02% and 2-year yields 4.83% in Asian trading.",
+        "whyItMatters": "The decision itself is largely priced in, so the new rate projections and Chair Kevin Warsh’s comments on further steps are what could move shares and bonds. Higher rates tend to weigh on growth stocks and on bond prices.",
+        "sources": [
+          {
+            "label": "AP: Asian stocks fall despite a rebound in technology shares on Wall Street (9 Dec)",
+            "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+          },
+          {
+            "label": "aktiencheck.de: DAX Prognose, 10 Punkte, 9 Dec",
+            "url": "https://aktiencheck.de/artikel/dax-prognose-10-punkte-9-dezember-2026-fed-tui-handelsbilanz"
+          }
+        ]
+      },
+      {
+        "title": "Wall Street rebounds on software shares, but Asian chip stocks slide",
+        "summary": "The S&P 500 rose 0.48%, the Nasdaq 0.84% and the Dow 0.63% on Tuesday, with software and cybersecurity shares leading; the gains came after Xetra had closed. Microsoft rose 4%, according to AP. In Asian trading on Wednesday, Tokyo Electron fell 8.3%, Kioxia 6.3%, SK Hynix 3% and Samsung Electronics 2.6%, and the Nikkei lost 1.1%. US index indications this morning point lower, with the Nasdaq 100 about 1% down.",
+        "whyItMatters": "Money seems to be moving between parts of the technology sector rather than leaving it altogether, which keeps swings large. Chip equipment and memory makers, and European peers such as ASML and Infineon, are sensitive to this mood.",
+        "sources": [
+          {
+            "label": "Vista Global: Daily Market Summary, Tuesday 8 Dec 2026",
+            "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+          },
+          {
+            "label": "AP: Asian stocks fall despite a rebound in technology shares on Wall Street (9 Dec)",
+            "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+          },
+          {
+            "label": "aktiencheck.de: DAX Analyse am Morgen, 9 Dec",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-am-morgen-10-punkte-9-dezember-2026"
+          }
+        ]
+      },
+      {
+        "title": "Nvidia’s delayed quarterly filing is due today",
+        "summary": "Nvidia missed its earlier deadline for its October-quarter 10-Q report, citing material weaknesses in internal controls, including matters linked to CEO Jensen Huang. The company says it expects to file within the extension, by Wednesday, and does not expect the weaknesses to require restating past results, MarketWatch reported. The shares fell about 0.8% on Tuesday after a 5.7% drop on Monday, their fifth straight daily loss. AP also reported that a US Justice Department indictment linked to Megaspeed, a cloud company that was a Nvidia customer, was unsealed.",
+        "whyItMatters": "Nvidia is one of the largest companies in the major US indices, so doubts about its reporting can affect AI-related shares and index funds broadly. Whether the filing arrives on time and what it says is the next test.",
+        "sources": [
+          {
+            "label": "MarketWatch via Morningstar: Nvidia's stock drops as 10-Q delay raises fresh questions",
+            "url": "https://www.morningstar.com/news/marketwatch/20261207102/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors"
+          },
+          {
+            "label": "AP: Asian stocks fall despite a rebound in technology shares on Wall Street (9 Dec)",
+            "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+          }
+        ]
+      },
+      {
+        "title": "German industrial output falls sharply; several industrial shares drop",
+        "summary": "German industrial production fell 2.8% in October from the previous month, against an expected decline of 0.2%, according to the figures cited by aktiencheck.de. The DAX still closed only 0.16% lower, but the MDAX lost 0.86%. Thyssenkrupp fell almost 11% after a cautious outlook for 2026/27, Dürr dropped more than 10% after trimming targets and Schott Pharma lost over 13% on cautious 2027 goals. HSBC said, according to dpa-AFX, that the DAX has lost upward momentum.",
+        "whyItMatters": "Weak output data plus cautious company outlooks add to doubts about the German industrial recovery. Index-level moves were small, so the pressure is so far concentrated in individual industrial stocks.",
+        "sources": [
+          {
+            "label": "dpa-AFX via finanzen.at: Aktien Frankfurt Schluss (8 Dec)",
+            "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-schwachelt-vor-zinsentscheidung-in-den-usa-1036833538"
+          },
+          {
+            "label": "aktiencheck.de: DAX Analyse am Morgen, 9 Dec",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-am-morgen-10-punkte-9-dezember-2026"
+          }
+        ]
+      },
+      {
+        "title": "Volkswagen lowers its 2026 outlook again; Porsche SE raises its range",
+        "summary": "After the Xetra close on Tuesday, Volkswagen said it now expects 2026 revenue of about €310 billion, down from about €315 billion, and an operating margin of about 1%. It booked €3.5 billion for severance and early-retirement schemes, partly offset by an expected multi-billion-euro gain from the sale of Everllence. Porsche SE, which holds about 31.9% of VW, now expects an adjusted result after tax of €0.4–2.4 billion (previously −€0.5 to +€1.5 billion), including a roughly €5 billion pro-rata effect from the Everllence deal. The VW preferred share was down 1.2% on Tradegate.",
+        "whyItMatters": "The figures show how much of VW’s 2026 result depends on one-off items rather than the underlying car business. The reaction in Xetra trading today will show how investors see it.",
+        "sources": [
+          {
+            "label": "ARIVA: VW-Konzern erwartet weniger Umsatz und mehr Marge (8 Dec)",
+            "url": "https://www.ariva.de/news/vw-konzern-erwartet-weniger-umsatz-und-mehr-marge-12234882"
+          },
+          {
+            "label": "EQS-Adhoc via finanzen.net: Porsche SE adjusts 2026 forecast (8 Dec)",
+            "url": "https://www.finanzen.net/nachricht/aktien/eqs-adhoc-porsche-automobil-holding-se-anpassung-der-prognose-f-r-das-angepasste-konzernergebnis-nach-steuern-2026-16108431"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "about −0.8% on Tue 8 Dec (fifth straight daily loss)",
+        "note": "Delayed 10-Q is due today. The company says the control weaknesses should not require a restatement; a Megaspeed-related indictment was also unsealed.",
+        "sources": [
+          {
+            "label": "MarketWatch via Morningstar: Nvidia's stock drops as 10-Q delay raises fresh questions",
+            "url": "https://www.morningstar.com/news/marketwatch/20261207102/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors"
+          },
+          {
+            "label": "AP: Asian stocks fall despite a rebound in technology shares on Wall Street (9 Dec)",
+            "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "+4% on Tue 8 Dec (AP)",
+        "note": "Rose with the broad software rally. It also urged Congress to let regulators block dangerous AI models, according to a market summary.",
+        "sources": [
+          {
+            "label": "AP: Asian stocks fall despite a rebound in technology shares on Wall Street (9 Dec)",
+            "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+          },
+          {
+            "label": "Vista Global: Daily Market Summary, Tuesday 8 Dec 2026",
+            "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "change": "€1,244.60, +1.35% at 12:30 CET Tue 8 Dec (intraday quote)",
+        "note": "Deutsche Bank cut its target from €2,150 to €1,750 and kept “Buy”. The Dutch trade minister is lobbying US lawmakers against the proposed MATCH Act, which could tighten export controls on ASML’s China business. Asian chip equipment shares fell sharply this morning.",
+        "sources": [
+          {
+            "label": "Börse Express: ASML Aktie, Sjoerdsma will gegen MATCH kämpfen",
+            "url": "https://www.boerse-express.com/news/articles/asml-aktie-sjoerdsma-will-gegen-match-kaempfen-969810"
+          },
+          {
+            "label": "AP: Asian stocks fall despite a rebound in technology shares on Wall Street (9 Dec)",
+            "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "According to Börsen-Zeitung via aktiencheck.de, SAP’s DAX weighting is due to be cut from 16.2% to 15% on 23 December. The shares closed at €191.06 on 4 Dec; no verified Tuesday move was found.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: SAP Aktie, TecDAX-Verlierer der Woche KW49",
+            "url": "https://aktiencheck.de/artikel/sap-aktie-tecdax-verlierer-der-woche-kw49-2026"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-09",
+        "time": "08:00",
+        "event": "TUI annual results; German trade balance (October)",
+        "why": "UBS cut its TUI target to €8.50 and kept “Neutral”; the trade data show how exports are holding up."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "10:10",
+        "event": "ECB President Lagarde speaks",
+        "why": "Her comments can influence euro-area rate expectations ahead of the ECB meeting on 17 December."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "15:45",
+        "event": "Bank of Canada rate decision",
+        "why": "Another central bank decision on the same day as the Fed."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "20:00",
+        "event": "US Federal Reserve rate decision with projections (press conference about 20:30)",
+        "why": "A quarter-point rise is expected; guidance on further steps matters most."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "",
+        "event": "Deadline for Nvidia’s delayed 10-Q filing",
+        "why": "Shows whether the internal-controls issue widens."
+      },
+      {
+        "date": "2026-12-09",
+        "time": "after US close (about 22:05 / 22:15)",
+        "event": "Adobe and Broadcom results",
+        "why": "Read-across for software demand and AI chip spending."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "08:00",
+        "event": "German final inflation (November)",
+        "why": "Expected at 2.6% after 2.8%."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "09:30",
+        "event": "Swiss National Bank rate decision",
+        "why": "One of several central banks deciding this week."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "14:30",
+        "event": "US consumer prices (November)",
+        "why": "The first inflation reading after the Fed decision; core expected at +0.2% month on month."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "after US close",
+        "event": "Costco results",
+        "why": "A look at US consumer spending."
+      },
+      {
+        "date": "2026-12-11",
+        "time": "10:00",
+        "event": "IEA oil market report",
+        "why": "Oil prices have been a driver of inflation worries."
+      },
+      {
+        "date": "2026-12-14",
+        "time": "",
+        "event": "G20 summit under US presidency (per weekly preview)",
+        "why": "Trade and export-control topics could affect chip and industrial shares."
+      },
+      {
+        "date": "2026-12-15",
+        "time": "11:00",
+        "event": "ZEW economic sentiment (December)",
+        "why": "Shows how German analysts view the economy."
+      },
+      {
+        "date": "2026-12-15",
+        "time": "14:30",
+        "event": "US producer prices",
+        "why": "Another inflation gauge."
+      },
+      {
+        "date": "2026-12-16",
+        "time": "09:30",
+        "event": "Flash PMIs for Germany and the euro area",
+        "why": "An early read on business activity in December."
+      },
+      {
+        "date": "2026-12-16",
+        "time": "14:30",
+        "event": "US retail sales",
+        "why": "Shows the strength of US consumer spending."
+      }
+    ],
+    "learn": {
+      "term": "Dot plot",
+      "explanation": "At some meetings the Fed publishes a “dot plot”, a chart in which each policymaker marks where they expect the key interest rate to be at the end of the coming years. The dots are individual opinions, not a promise, and they often change as data change. Tonight’s meeting includes new projections, so investors will look at whether the dots point to more rate rises in 2027, as some analysts quoted by AP expect. Markets can move more on these hints than on the rate decision itself."
+    }
+  },
+  {
     "date": "2026-12-08",
     "headline": "DAX slips 0.45% to 25,799 as Nvidia’s slide and the Tesla–SpaceX split weigh on tech; Wednesday’s Fed decision is the next test",
     "intro": "German shares ended Monday lower and Wall Street fell for a second day, with Nvidia down for a fourth session and Tesla dropping about 10% after merger talks with SpaceX ended. Asian markets were mixed overnight, and investors now wait for Wednesday’s Federal Reserve decision, where a quarter-point rate rise is widely expected.",
