@@ -1,6 +1,410 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-10",
+    "headline": "DAX rises 0.84% to 25,975 as the Fed hikes and signals more; Broadcom’s AI sales more than triple, Adobe’s outlook disappoints",
+    "intro": "German shares ended Wednesday firmly higher, and Wall Street finished flat after recovering from a drop that followed the Federal Reserve’s quarter-point rate rise. Asian markets rallied this morning, helped by chip shares, while US index futures point lower ahead of today’s US inflation report.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,975.26",
+        "change": "+0.84%",
+        "asOf": "Xetra close Wed 9 Dec",
+        "source": {
+          "label": "dpa-AFX via finanzen.net: Aktien Frankfurt Schluss (9 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-vor-us-zinsentscheid-nah-an-26-000-punkten-16110558"
+        }
+      },
+      {
+        "name": "DAX pre-market indication",
+        "value": "about 25,993",
+        "change": "about +0.1% vs. Wednesday’s close",
+        "asOf": "Late-evening indication, 22:51 CET Wed 9 Dec (not an official price)",
+        "source": {
+          "label": "aktiencheck.de: Was macht der DAX morgen nach dem Fed-Zinsentscheid (late indication 25,993)",
+          "url": "https://aktiencheck.de/artikel/was-macht-der-dax-morgen-nach-dem-fed-zinsentscheid-10-dezember-2026"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "30,622.29",
+        "change": "+1.63%",
+        "asOf": "Xetra close Wed 9 Dec",
+        "source": {
+          "label": "dpa-AFX via finanzen.net: Aktien Frankfurt Schluss (9 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-vor-us-zinsentscheid-nah-an-26-000-punkten-16110558"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,210.30",
+        "change": "+0.59%",
+        "asOf": "Close Wed 9 Dec",
+        "source": {
+          "label": "dpa-AFX via finanzen.net: Aktien Frankfurt Schluss (9 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-vor-us-zinsentscheid-nah-an-26-000-punkten-16110558"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,257.45",
+        "change": "+0.01%",
+        "asOf": "Close Wed 9 Dec (preliminary)",
+        "source": {
+          "label": "Reuters via The Standard: S&P 500 finishes about flat after Fed raises rates (9 Dec)",
+          "url": "https://www.thestandard.com.hk/finance/article/350944/SP-500-finishes-about-flat-after-Fed-raises-rates-flags-more-hikes"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,063.58",
+        "change": "+0.16%",
+        "asOf": "Close Wed 9 Dec (preliminary)",
+        "source": {
+          "label": "Reuters via The Standard: S&P 500 finishes about flat after Fed raises rates (9 Dec)",
+          "url": "https://www.thestandard.com.hk/finance/article/350944/SP-500-finishes-about-flat-after-Fed-raises-rates-flags-more-hikes"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,737.17",
+        "change": "0.00%",
+        "asOf": "Close Wed 9 Dec (preliminary)",
+        "source": {
+          "label": "Reuters via The Standard: S&P 500 finishes about flat after Fed raises rates (9 Dec)",
+          "url": "https://www.thestandard.com.hk/finance/article/350944/SP-500-finishes-about-flat-after-Fed-raises-rates-flags-more-hikes"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "59,874.40",
+        "change": "+0.9%",
+        "asOf": "Thu 10 Dec, Asian trade (AP)",
+        "source": {
+          "label": "AP: Asian stocks climb and US futures fall after the Fed hikes rates (10 Dec)",
+          "url": "https://www.clickorlando.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+        }
+      },
+      {
+        "name": "Kospi",
+        "value": "5,365.20",
+        "change": "+2.0%",
+        "asOf": "Thu 10 Dec, Asian trade (AP)",
+        "source": {
+          "label": "AP: Asian stocks climb and US futures fall after the Fed hikes rates (10 Dec)",
+          "url": "https://www.clickorlando.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+        }
+      },
+      {
+        "name": "US index futures (S&P 500 e-mini)",
+        "value": "not available",
+        "change": "−0.6%",
+        "asOf": "Thu 10 Dec, Asian trading (Reuters)",
+        "source": {
+          "label": "Reuters via Investing.com: Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q (10 Dec)",
+          "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0880",
+        "change": "from 1.0893",
+        "asOf": "Thu 10 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP: Asian stocks climb and US futures fall after the Fed hikes rates (10 Dec)",
+          "url": "https://www.clickorlando.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,843 USD",
+        "change": "about +2.3%",
+        "asOf": "Wed 9 Dec, approximate New York close (Babypips)",
+        "source": {
+          "label": "Babypips: Financial & Forex Market Recap, 9 Dec 2026",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "89.73 USD",
+        "change": "nearly unchanged",
+        "asOf": "Thu 10 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP: Asian stocks climb and US futures fall after the Fed hikes rates (10 Dec)",
+          "url": "https://www.clickorlando.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "48,940.87 USD",
+        "change": "−2.1%",
+        "asOf": "Thu 10 Dec, Asian trading (Reuters)",
+        "source": {
+          "label": "Reuters via Investing.com: Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q (10 Dec)",
+          "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified figure retrieved",
+        "source": {
+          "label": "dpa-AFX via finanzen.net: Aktien Frankfurt Schluss (9 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-vor-us-zinsentscheid-nah-an-26-000-punkten-16110558"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "about 4.96%",
+        "change": "about −5.5 basis points",
+        "asOf": "Wed 9 Dec, approximate close (Babypips)",
+        "source": {
+          "label": "Babypips: Financial & Forex Market Recap, 9 Dec 2026",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Fed raises rates to 4.00–4.25% and signals two more rises in 2027",
+        "summary": "The Federal Reserve raised its key rate by a quarter point to a range of 4.00–4.25% on Wednesday evening, its second increase this year, in a 12–0 vote. Officials’ median projection points to a rate of 4.6% at the end of 2027, which implies about two further quarter-point rises, and the projection for 2027 core PCE inflation was lifted to 2.7% from 2.3%. US stocks fell by up to roughly 1.4% after the statement but recovered once Chair Kevin Warsh said inflation was too high yet not worsening and that he would be “hard-pressed” to call financial conditions tight. According to Reuters, futures imply about a 75% chance of another hike at the late-January meeting.",
+        "whyItMatters": "A higher-for-longer rate path tends to weigh on growth stocks and bond prices, while banks and insurers often benefit from higher rates. The rapid recovery shows that much of the news was already expected by investors.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: Fed raises rates by 25 basis points – live updates (9 Dec)",
+            "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html"
+          },
+          {
+            "label": "Babypips: Financial & Forex Market Recap, 9 Dec 2026",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"
+          },
+          {
+            "label": "Reuters via Investing.com: Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q (10 Dec)",
+            "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+          }
+        ]
+      },
+      {
+        "title": "Broadcom’s AI chip sales more than triple; Adobe falls on a weak 2027 outlook",
+        "summary": "Broadcom reported fiscal fourth-quarter revenue of $35.4bn, up 97%, with AI chip revenue of $22.3bn, up 245%, according to Quartz. It guided to first-quarter revenue of $38.7bn and authorised up to $20bn of share buybacks, and its shares rose about 1.6% in extended trading. Adobe beat quarterly estimates (revenue $6.87bn, adjusted EPS $6.38) but guided fiscal 2027 revenue to $27.9–28.1bn, about $1bn below the consensus of $29.05bn, and its shares fell around 5.6% after hours.",
+        "whyItMatters": "The two reports show a split in the AI story: spending on AI hardware keeps growing, while investors question how AI will affect established software subscription businesses. That matters for chip and software shares alike, including SAP in Europe.",
+        "sources": [
+          {
+            "label": "Quartz: Broadcom posts Q4 2026 earnings beat as AI chip revenue more than triples",
+            "url": "https://qz.com/broadcom-ai-chip-revenue-tripled-earnings-outlook-120926"
+          },
+          {
+            "label": "StockAnalysis: Adobe falls after hours as its fiscal 2027 forecast misses by $1B",
+            "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/"
+          },
+          {
+            "label": "Reuters via Investing.com: Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q (10 Dec)",
+            "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+          }
+        ]
+      },
+      {
+        "title": "Nvidia files its delayed quarterly report; Huang-related probes have widened",
+        "summary": "Nvidia filed its overdue 10-Q on Wednesday before the deadline. According to Reuters, the document shows that the issues around CEO Jensen Huang have widened, with federal and state investigations, a grand jury subpoena, shareholder lawsuits and possible export-control penalties. The shares rose about 2% in regular trading on Wednesday, according to a market report, and were about 0.5% lower in extended trading, per Reuters.",
+        "whyItMatters": "Nvidia is a major weight in US indices and the central name in AI spending, so legal and governance uncertainty can affect sentiment well beyond one share. Investors will look at whether the investigations lead to financial penalties or operational limits.",
+        "sources": [
+          {
+            "label": "Reuters via Investing.com: Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q (10 Dec)",
+            "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+          },
+          {
+            "label": "aktiencheck.de: DAX Prognose, 10 Punkte, nach Fed-Zinsentscheid (10 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-prognose-10-punkte-donnerstag-10-dezember-2026-nach-fed-zinsentscheid"
+          }
+        ]
+      },
+      {
+        "title": "Takeover offer, results and a CEO exit move German mid-caps",
+        "summary": "TUI rose 9.3% to lead the MDAX after a higher-than-expected dividend proposal, even though earnings and outlook were seen as muted. Ströer gained 7% after two financial investors offered €44.75 per share, valuing it at almost €2.5bn, while Douglas fell 8.9% on a disappointing outlook citing weak consumer sentiment and price competition. ElringKlinger dropped 15.6% after it separated immediately from its CEO, and Volkswagen rose 1.6% after another forecast adjustment.",
+        "whyItMatters": "The day shows how company-specific news such as dividends, bids and management changes can dominate share moves even when the broader index is driven by central banks. Takeover offers usually lift a share price toward the bid, but outcomes depend on shareholders’ acceptance.",
+        "sources": [
+          {
+            "label": "dpa-AFX via finanzen.net: Aktien Frankfurt Schluss (9 Dec)",
+            "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-vor-us-zinsentscheid-nah-an-26-000-punkten-16110558"
+          }
+        ]
+      },
+      {
+        "title": "Asian shares rally after the Fed; US inflation and Munich Re are today’s focus",
+        "summary": "Asian markets rose on Thursday: the Nikkei gained 0.9%, the Kospi 2.0% and Shanghai 1.1%, with Samsung Electronics up 3.3% and SK Hynix up 4.4%, according to AP. US futures are lower, with S&P 500 e-mini futures down about 0.6% per Reuters. At 14:30 German time the US November consumer price report is due, with forecasts of about 3.7% year on year and core inflation of 2.9%, and Munich Re (07:30) will give its profit target for 2027.",
+        "whyItMatters": "After a Fed that is openly worried about inflation, today’s US price data can quickly change expectations for the January meeting. A surprise in either direction would likely move bond yields and rate-sensitive shares.",
+        "sources": [
+          {
+            "label": "AP: Asian stocks climb and US futures fall after the Fed hikes rates (10 Dec)",
+            "url": "https://www.clickorlando.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+          },
+          {
+            "label": "aktiencheck.de: Börsentermine heute, 10 Dec 2026",
+            "url": "https://aktiencheck.de/artikel/boersentermine-heute-2026-12-10"
+          },
+          {
+            "label": "finanzen.net: Tagesvorschau, Termine am 10 Dec 2026",
+            "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-termine-am-10-dezember-2026-16111076"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "Nvidia",
+        "ticker": "NVDA",
+        "change": "about +2% Wed regular session; about −0.5% extended (Reuters)",
+        "note": "Filed its delayed 10-Q, which according to Reuters shows widening investigations around CEO Jensen Huang. Canaccord’s earlier Buy initiation with a $180 target was already covered.",
+        "sources": [
+          {
+            "label": "Reuters via Investing.com: Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q (10 Dec)",
+            "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+          },
+          {
+            "label": "aktiencheck.de: DAX Prognose, 10 Punkte, nach Fed-Zinsentscheid (10 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-prognose-10-punkte-donnerstag-10-dezember-2026-nach-fed-zinsentscheid"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "change": "−3.39% to €1,181.60 at 13:06 CET Wed 9 Dec",
+        "note": "New Street Research (Pierre Ferragu) upgraded ASML to Buy from Neutral with a €1,899 target, while Deutsche Bank kept Buy but cut its target to €1,750. The shares nevertheless fell on Wednesday.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: ASML – New Street upgrades to Buy, Deutsche Bank cuts target (9 Dec)",
+            "url": "https://aktiencheck.de/artikel/asml-aktie-prognose-new-street-hebt-auf-kaufen-deutsche-bank-kappt-das-ziel-auf"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "down about 3–4% on Wed 9 Dec (reports)",
+        "note": "Shares fell after Tuesday’s 4% gain; two market reports (Yahoo Finance, aktiencheck.de) did not give a reason.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: Stock market today, Wednesday 9 Dec",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+          },
+          {
+            "label": "aktiencheck.de: DAX Prognose, 10 Punkte, nach Fed-Zinsentscheid (10 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-prognose-10-punkte-donnerstag-10-dezember-2026-nach-fed-zinsentscheid"
+          }
+        ]
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "change": "+0.7% to €473.20 at 15:48 Wed 9 Dec",
+        "note": "RBC Capital Markets (Ben Cohen) kept Sector Perform with a €450 target after an investor event in London, citing a rise of about 13 percentage points in the Solvency II ratio.",
+        "sources": [
+          {
+            "label": "finanzen.at: RBC Capital Markets on Allianz, Sector Perform (9 Dec)",
+            "url": "https://www.finanzen.at/nachrichten/aktien/sector-perform-note-fuer-allianz-aktie-neue-analyse-von-rbc-capital-markets-1036834986"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "change": "−0.52% to about €265.70 at 14:20 Wed 9 Dec",
+        "note": "A market analysis recalls fiscal-2026 orders of €108.2bn and the plan to pass on its Healthineers stake to shareholders in 2027 at one Healthineers share per two Siemens shares.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: Siemens Aktienanalyse – €108bn orders, Healthineers spin-off",
+            "url": "https://aktiencheck.de/artikel/siemens-aktienanalyse-108-milliarden-euro-auftraege-healthineers-abspaltung-2026"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "No verified price move found. Adobe’s weak fiscal 2027 outlook is a read-across for software shares generally; the DAX weighting cut due on 23 December was covered earlier.",
+        "sources": [
+          {
+            "label": "StockAnalysis: Adobe falls after hours as its fiscal 2027 forecast misses by $1B",
+            "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/"
+          }
+        ]
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-10",
+        "time": "07:30",
+        "event": "Munich Re: profit target for 2027",
+        "why": "Shows what a large reinsurer expects after strong 2026 targets."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "08:00",
+        "event": "German final inflation (November)",
+        "why": "The preliminary reading was 2.6% year on year; a confirmation is expected."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "09:30",
+        "event": "Swiss National Bank rate decision",
+        "why": "The policy rate is expected to stay at 0.00%."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "14:30",
+        "event": "US consumer prices (November) and weekly jobless claims",
+        "why": "The first inflation reading after the Fed hike; about 3.7% year on year is expected."
+      },
+      {
+        "date": "2026-12-10",
+        "time": "after US close (about 22:15)",
+        "event": "Costco quarterly results",
+        "why": "A look at US consumer spending."
+      },
+      {
+        "date": "2026-12-11",
+        "time": "",
+        "event": "US federal agency funding expires after midnight (Reuters)",
+        "why": "A budget impasse in Washington could raise shutdown worries."
+      },
+      {
+        "date": "2026-12-14",
+        "time": "22:00",
+        "event": "Oracle quarterly results; G20 summit under US presidency",
+        "why": "Oracle is another gauge of AI-related cloud demand."
+      },
+      {
+        "date": "2026-12-15",
+        "time": "11:00",
+        "event": "German ZEW economic expectations (December); US producer prices at 14:30",
+        "why": "Early reads on German sentiment and US inflation pressure."
+      },
+      {
+        "date": "2026-12-16",
+        "time": "09:30",
+        "event": "Flash PMIs for Germany and the euro area (December); US retail sales at 14:30",
+        "why": "Early read on business activity and US consumer strength."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "14:15",
+        "event": "ECB rate decision (press conference 14:45)",
+        "why": "The last ECB meeting of the year, following the Fed’s hike."
+      }
+    ],
+    "learn": {
+      "term": "Neutral rate",
+      "explanation": "The neutral rate is the interest rate at which monetary policy neither speeds up nor slows down the economy. Economists cannot observe it directly, so it is an estimate. In its new projections the Fed lifted its estimate of the long-run neutral rate to 3.4% from 3.2%, according to Reuters. A higher estimate suggests that rates may not fall as far as some investors had hoped, which is one reason shares and bonds react to these projections."
+    }
+  },
+  {
     "date": "2026-12-09",
     "headline": "DAX edges 0.16% lower to 25,759 before today’s Fed decision; Wall Street rebounds on software, but Asian chip shares slide and Nvidia’s filing deadline looms",
     "intro": "German shares ended a quiet Tuesday slightly lower, while US stocks rose after European trading closed, helped by software companies. Today everything points to the Federal Reserve, where a quarter-point rate rise is widely expected, and to Nvidia’s delayed quarterly filing and Broadcom’s results.",
