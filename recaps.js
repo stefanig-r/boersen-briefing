@@ -2,6 +2,116 @@
 window.MARKET_BRIEFING_RECAPS = [
   {
     "type": "week",
+    "id": "2026-W50",
+    "label": "Week 50 · 7–11 December 2026",
+    "headline": "A rate hike, firm inflation and AI-financing doubts turn a calm start into a sharp sell-off on Wall Street",
+    "summary": "The DAX held up until Wednesday but lost 1.43% on Thursday, while the S&P 500 fell about 3.4% over the week and ended nearly 10% below its record. The Fed raised rates a quarter point and signalled two more rises in 2027. Figures run from Friday 4 December’s close to Thursday’s close; Friday’s trading is not included.",
+    "performance": [
+      {
+        "name": "DAX (Fri 4 Dec to Thu 10 Dec)",
+        "weekChange": "−1.20%"
+      },
+      {
+        "name": "MDAX (Fri 4 Dec to Thu 10 Dec)",
+        "weekChange": "−0.74%"
+      },
+      {
+        "name": "Euro Stoxx 50 (Fri 4 Dec to Thu 10 Dec)",
+        "weekChange": "−1.30%"
+      },
+      {
+        "name": "S&P 500 (Fri 4 Dec to Thu 10 Dec)",
+        "weekChange": "−3.43%"
+      },
+      {
+        "name": "Nasdaq Composite (Fri 4 Dec to Thu 10 Dec)",
+        "weekChange": "−3.52%"
+      },
+      {
+        "name": "Dow Jones (Fri 4 Dec to Thu 10 Dec)",
+        "weekChange": "−3.18%"
+      }
+    ],
+    "top": [
+      {
+        "title": "Fed raises rates and signals more",
+        "text": "The Federal Reserve lifted its key rate by a quarter point to 4.00–4.25% on Wednesday, and officials pointed to roughly two more rises in 2027. November US inflation then came in at 3.7%, with core at 2.9%. The dollar index reached its highest level since March 2025.",
+        "sources": [
+          {
+            "label": "etf.net: Dow drops 1,587 points on AI fears (10 Dec)",
+            "url": "https://etf.net/news/dow-drops-1587-points-ai-fears-2026-12-10"
+          },
+          {
+            "label": "Amillex: Daily Market Commentary (11 Dec)",
+            "url": "https://www.amillex.com/2026/12/11/amillex-daily-market-commentary-mild-us-cpi-fails-to-ease-rate-hike-fears-gold-slumps-as-the-dollar-surges/"
+          }
+        ]
+      },
+      {
+        "title": "AI-financing doubts hit tech",
+        "text": "Nscale’s pause of a data-centre project and Nvidia’s warning about partners’ funding triggered Thursday’s roughly 3% fall in US indices. Nvidia fell 5.5% on the day, and Caterpillar, CoreWeave and Nebius dropped. Earlier in the week, Broadcom’s AI chip sales more than tripled, a rare positive.",
+        "sources": [
+          {
+            "label": "Reuters via MarketScreener: Wall St tumbles as AI fears jolt tech, more rate hikes seen (10 Dec)",
+            "url": "https://www.marketscreener.com/news/wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen-ce7850d8da88ff23"
+          },
+          {
+            "label": "Reuters via Free Malaysia Today: Stocks slide on AI financing worries (11 Dec)",
+            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/stocks-slide-on-ai-financing-worries"
+          }
+        ]
+      },
+      {
+        "title": "Software under pressure after Adobe’s outlook",
+        "text": "Adobe’s cautious 2027 revenue guidance weighed on software shares. In Frankfurt, SAP fell 3.4% on Thursday and Nemetschek 5.5%.",
+        "sources": [
+          {
+            "label": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer (10 Dec)",
+            "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-1036837061"
+          },
+          {
+            "label": "aktiencheck.de: DAX Check am Abend (10 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-commerzbank-munich-re-sap-brenntag-fresenius-2026"
+          }
+        ]
+      },
+      {
+        "title": "German industry cuts targets",
+        "text": "Dürr cut its 2026 margin guidance and its 2030 sales target, Thyssenkrupp guided below analyst expectations and Volkswagen lowered its 2026 outlook. German industrial output fell 2.8% in October. Defence and insurance names such as Rheinmetall and Munich Re held up better.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: Dürr – capital markets day cancelled, margin guidance cut",
+            "url": "https://aktiencheck.de/artikel/duerr-aktienanalyse-kapitalmarkttag-9-dezember-2026"
+          },
+          {
+            "label": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer (10 Dec)",
+            "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-1036837061"
+          }
+        ]
+      },
+      {
+        "title": "Gold and bitcoin sell off too",
+        "text": "Bitcoin slid from about $50,000 to near $47,000, and gold fell sharply on Thursday as the dollar rose. Asian markets sank again on Friday morning, led by Korea and Taiwan.",
+        "sources": [
+          {
+            "label": "Amillex: Daily Market Commentary (11 Dec)",
+            "url": "https://www.amillex.com/2026/12/11/amillex-daily-market-commentary-mild-us-cpi-fails-to-ease-rate-hike-fears-gold-slumps-as-the-dollar-surges/"
+          },
+          {
+            "label": "AP via Business Standard: Asian stocks tumble as US inflation data, AI concerns trigger selloff (11 Dec)",
+            "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html"
+          }
+        ]
+      }
+    ],
+    "outlook": [
+      "ECB decision on 17 December: the last meeting of the year, following the Fed’s hike.",
+      "Oracle results on 14 December, a gauge of AI cloud demand and financing, plus flash PMIs on 16 December.",
+      "US government funding deadline on 11 December, and the quarterly expiry of futures and options on 18 December."
+    ]
+  },
+  {
+    "type": "week",
     "id": "2026-W49",
     "label": "Week 49 · 30 November–4 December 2026",
     "headline": "A second week of recovery, led by chips, while higher yields, a stronger dollar and a likely Fed hike keep investors cautious",

@@ -3,8 +3,69 @@
 // themes: what is moving markets, with how to get exposure in general terms and the risks.
 // analysts: notable rating/target changes from named institutions, clearly attributed.
 window.MARKET_BRIEFING_INSIGHTS = {
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "smallcaps": [
+    {
+      "week": "2026-W50",
+      "name": "Dürr AG",
+      "ticker": "DUE",
+      "exchange": "Frankfurt / Xetra (regulated market, SDAX)",
+      "country": "Germany",
+      "sector": "Mechanical engineering (paint-shop and automation systems)",
+      "marketCap": "approx. €0.95bn (8 Dec; aktiencheck.de calculation)",
+      "business": "Dürr builds production systems, such as paint shops and assembly and automation technology, mainly for the car industry and also for other industries.",
+      "whyInNews": "On 8 December the company cut its 2026 margin guidance and its 2030 sales target; the shares fell about 16% that day and, per dpa-AFX, reached their lowest since 2012.",
+      "facts": [
+        "2025 revenue was about €4.2bn, with adjusted EBIT of €232m (5.6% margin).",
+        "The 2026 adjusted EBIT margin guidance was cut to 4.0–5.0% from 5.0–6.5%; revenue guidance of €3.9–4.3bn is unchanged.",
+        "The Xetra close on 8 December was €13.76, down 16.3% on the day, about 39% below the year-start base (aktiencheck.de).",
+        "The planned 9 December capital markets day was cancelled; a new date is due in 2027."
+      ],
+      "risks": [
+        "Earnings depend on car makers’ investment decisions, which can be delayed.",
+        "Project business can bring one-off charges and timing shifts.",
+        "Share price volatility: a 16% one-day fall shows how fast sentiment can change.",
+        "Most analyst targets predate the guidance cut and may be revised."
+      ],
+      "sources": [
+        {
+          "label": "aktiencheck.de: Dürr – capital markets day cancelled, margin guidance cut",
+          "url": "https://aktiencheck.de/artikel/duerr-aktienanalyse-kapitalmarkttag-9-dezember-2026"
+        },
+        {
+          "label": "dpa-AFX via boerse-online: Dürr nach Senkung der Geschäftsziele auf Kurstief seit 2012",
+          "url": "https://www.boerse-online.de/dpa-afx/aktie-im-fokus-2-duerr-nach-senkung-der-geschaeftsziele-auf-kurstief-seit-2012-571451.html"
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "name": "Stabilus SE",
+      "ticker": "ISIN DE000STAB1L8",
+      "exchange": "Frankfurt / Xetra (regulated market, SDAX)",
+      "country": "Germany (listed in Germany)",
+      "sector": "Automotive and industrial components (gas springs, motion control)",
+      "business": "Stabilus makes gas springs, dampers and electromechanical drives for car tailgates and industrial applications.",
+      "whyInNews": "On 7 December it reported fiscal 2026 results and gave a cautious 2027 outlook; the shares rose about 7% after hitting a record low the week before.",
+      "facts": [
+        "Fiscal 2026 (year to September) revenue was just under €1.2bn with an adjusted EBIT margin of 10.4%, both below the prior year (cash.ch).",
+        "Fiscal 2027 guidance: revenue €1.1–1.3bn, adjusted EBIT margin 10–11%, adjusted free cash flow €80–115m.",
+        "The planned dividend was cut significantly versus the prior year.",
+        "The shares rose about 7% to €13.40 on 7 December, after a record low near €12 the week before."
+      ],
+      "risks": [
+        "Dependence on the car industry, with weak demand and price pressure in Asia and America.",
+        "Medium-term targets were cut in November on weaker prospects in China and North America.",
+        "Share price volatility and a record-low share price.",
+        "A smaller company with lower trading volumes than index heavyweights."
+      ],
+      "sources": [
+        {
+          "label": "cash.ch (dpa-AFX): Stabilus mit vorsichtigem Ausblick – Anleger aber erleichtert",
+          "url": "https://www.cash.ch/news/stabilus-mit-vorsichtigem-ausblick-anleger-aber-erleichtert-990880"
+        }
+      ]
+    },
     {
       "week": "2026-W49",
       "name": "Befesa S.A.",
@@ -275,6 +336,122 @@ window.MARKET_BRIEFING_INSIGHTS = {
     }
   ],
   "themes": [
+    {
+      "week": "2026-W50",
+      "title": "AI financing doubts",
+      "status": "In focus",
+      "summary": "Thursday’s sell-off began with Nscale pausing a West Virginia data-centre project while it seeks financing. Nvidia’s filing also warns that partners struggle to get financing, land and power. Neocloud shares such as CoreWeave and Nebius fell sharply.",
+      "drivers": [
+        "Nscale’s project pause and Caterpillar’s 7.8% fall as a planned supplier",
+        "Nvidia’s warning on partners’ financing, plus its probes",
+        "Higher rates making debt-funded data centres costlier"
+      ],
+      "exposure": "Investors typically get AI exposure through broad world or US index funds, where a few large tech companies carry big weights, or through semiconductor and technology sector ETFs. Before choosing, check the index, number of holdings, TER and how concentrated the top ten positions are.",
+      "risks": [
+        "Concentration: a few companies drive index results",
+        "Funding stress can slow data-centre orders",
+        "Valuations can fall quickly when expectations change"
+      ],
+      "sources": [
+        {
+          "label": "etf.net: Dow drops 1,587 points on AI fears (10 Dec)",
+          "url": "https://etf.net/news/dow-drops-1587-points-ai-fears-2026-12-10"
+        },
+        {
+          "label": "Reuters via MarketScreener: Wall St tumbles as AI fears jolt tech, more rate hikes seen (10 Dec)",
+          "url": "https://www.marketscreener.com/news/wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen-ce7850d8da88ff23"
+        },
+        {
+          "label": "Reuters via Free Malaysia Today: Stocks slide on AI financing worries (11 Dec)",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/stocks-slide-on-ai-financing-worries"
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "title": "Fed hikes and sticky inflation",
+      "status": "Decision made",
+      "summary": "The Fed raised rates to 4.00–4.25% and projects two more rises in 2027; November inflation was 3.7%, core 2.9%. CME FedWatch put a January hike at about 73.5%.",
+      "drivers": [
+        "Median Fed projection of 4.6% for end-2027",
+        "Core inflation up from 2.6% to 2.9%",
+        "Dollar index at its highest since March 2025"
+      ],
+      "exposure": "Rates affect everything: higher yields can weigh on growth shares and long-term bonds, while banks and insurers can benefit. Broad equity funds, short-duration bond funds and sector funds react differently; check duration, sector weights and costs.",
+      "risks": [
+        "More hikes than expected could hurt valuations",
+        "A stronger dollar changes returns for euro investors",
+        "ECB policy on 17 December may diverge"
+      ],
+      "sources": [
+        {
+          "label": "etf.net: Dow drops 1,587 points on AI fears (10 Dec)",
+          "url": "https://etf.net/news/dow-drops-1587-points-ai-fears-2026-12-10"
+        },
+        {
+          "label": "Reuters via MarketScreener: Wall St tumbles as AI fears jolt tech, more rate hikes seen (10 Dec)",
+          "url": "https://www.marketscreener.com/news/wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen-ce7850d8da88ff23"
+        },
+        {
+          "label": "Amillex: Daily Market Commentary (11 Dec)",
+          "url": "https://www.amillex.com/2026/12/11/amillex-daily-market-commentary-mild-us-cpi-fails-to-ease-rate-hike-fears-gold-slumps-as-the-dollar-surges/"
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "title": "Software under pressure",
+      "status": "Cooling",
+      "summary": "Adobe’s cautious 2027 outlook sent software shares lower: SAP fell 3.4% and Nemetschek 5.5% on Thursday. Investors are weighing whether AI helps or competes with established software firms.",
+      "drivers": [
+        "Adobe’s revenue outlook below Street estimates",
+        "Rate worries hitting long-duration growth shares",
+        "Doubts on enterprise IT budgets"
+      ],
+      "exposure": "Exposure usually comes through technology or software sector ETFs or broad index funds with a large tech weight. Check the index, holdings count, top-position weights and TER, and note that US-heavy products differ from European ones.",
+      "risks": [
+        "AI disruption could pressure business models",
+        "Share prices are sensitive to guidance",
+        "Sector funds are concentrated"
+      ],
+      "sources": [
+        {
+          "label": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer (10 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-1036837061"
+        },
+        {
+          "label": "aktiencheck.de: DAX Check am Abend (10 Dec)",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-commerzbank-munich-re-sap-brenntag-fresenius-2026"
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "title": "German industry cuts targets",
+      "status": "Weak signals",
+      "summary": "Dürr cut 2026 margin guidance and its 2030 sales target, Thyssenkrupp guided below expectations and Volkswagen lowered its 2026 outlook. German industrial output fell 2.8% in October.",
+      "drivers": [
+        "Weak car-industry investment",
+        "Restructuring charges",
+        "Soft German industrial data"
+      ],
+      "exposure": "Exposure to German industry is typically via Germany or Europe index funds or industrial sector ETFs, where defence and energy names can behave differently. Check the sector weights, holdings and costs.",
+      "risks": [
+        "Further guidance cuts",
+        "Dependence on global car demand",
+        "Rising rates add pressure on investment"
+      ],
+      "sources": [
+        {
+          "label": "aktiencheck.de: Dürr – margin guidance cut",
+          "url": "https://aktiencheck.de/artikel/duerr-aktienanalyse-kapitalmarkttag-9-dezember-2026"
+        },
+        {
+          "label": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer (10 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-1036837061"
+        }
+      ]
+    },
     {
       "week": "2026-W49",
       "title": "Chips rebound, AI doubts linger",
@@ -853,6 +1030,142 @@ window.MARKET_BRIEFING_INSIGHTS = {
     }
   ],
   "analysts": [
+    {
+      "week": "2026-W50",
+      "date": "9 Dec",
+      "company": "ASML",
+      "ticker": "ASML",
+      "firm": "New Street Research",
+      "action": "Upgrade",
+      "rating": "Neutral → Buy",
+      "target": "€1,899",
+      "note": "Analyst Pierre Ferragu upgraded the shares, according to aktiencheck.de.",
+      "sources": [
+        {
+          "label": "aktiencheck.de: ASML – New Street upgrades to Buy, Deutsche Bank cuts target (9 Dec)",
+          "url": "https://aktiencheck.de/artikel/asml-aktie-prognose-new-street-hebt-auf-kaufen-deutsche-bank-kappt-das-ziel-auf"
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "date": "9 Dec",
+      "company": "ASML",
+      "ticker": "ASML",
+      "firm": "Deutsche Bank",
+      "action": "Target cut",
+      "rating": "Buy (kept)",
+      "target": "€1,750 (cut)",
+      "note": "Deutsche Bank kept its Buy rating but lowered the target, per aktiencheck.de.",
+      "sources": [
+        {
+          "label": "aktiencheck.de: ASML – New Street upgrades to Buy, Deutsche Bank cuts target (9 Dec)",
+          "url": "https://aktiencheck.de/artikel/asml-aktie-prognose-new-street-hebt-auf-kaufen-deutsche-bank-kappt-das-ziel-auf"
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "date": "9 Dec",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "firm": "Canaccord",
+      "action": "Initiated",
+      "rating": "Buy",
+      "target": "not stated",
+      "note": "Listed among Wednesday’s rating changes; no reason was given in the source.",
+      "sources": [
+        {
+          "label": "Daily Trade Alert: Analyst upgrades and downgrades, Wed 9 Dec",
+          "url": "https://dailytradealert.com/2026/12/09/analyst-upgrades-and-downgrades-for-wednesday-12-9/"
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "date": "9 Dec",
+      "company": "Tenaris",
+      "ticker": "TS",
+      "firm": "Rothschild & Co Redburn",
+      "action": "Upgrade",
+      "rating": "Neutral → Buy",
+      "target": "not stated",
+      "note": "Listed among Wednesday’s rating changes; no reason was given in the source.",
+      "sources": [
+        {
+          "label": "Daily Trade Alert: Analyst upgrades and downgrades, Wed 9 Dec",
+          "url": "https://dailytradealert.com/2026/12/09/analyst-upgrades-and-downgrades-for-wednesday-12-9/"
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "date": "10 Dec",
+      "company": "Adobe",
+      "ticker": "ADBE",
+      "firm": "Bernstein",
+      "action": "Downgrade",
+      "rating": "Outperform → Market Perform",
+      "target": "not stated",
+      "note": "Listed among Thursday’s rating changes, a day after Adobe’s 2027 outlook; no reason was given in the source.",
+      "sources": [
+        {
+          "label": "Daily Trade Alert: Analyst upgrades and downgrades, Thu 10 Dec",
+          "url": "https://dailytradealert.com/2026/12/10/analyst-upgrades-and-downgrades-for-thursday-12-10/"
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "date": "10 Dec",
+      "company": "AstraZeneca",
+      "ticker": "AZN",
+      "firm": "HSBC",
+      "action": "Upgrade",
+      "rating": "Hold → Buy",
+      "target": "not stated",
+      "note": "Listed among Thursday’s rating changes; no reason was given in the source.",
+      "sources": [
+        {
+          "label": "Daily Trade Alert: Analyst upgrades and downgrades, Thu 10 Dec",
+          "url": "https://dailytradealert.com/2026/12/10/analyst-upgrades-and-downgrades-for-thursday-12-10/"
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "date": "10 Dec",
+      "company": "Air France-KLM",
+      "ticker": "AF",
+      "firm": "Bank of America",
+      "action": "Upgrade",
+      "rating": "Underperform → Buy",
+      "target": "not stated",
+      "note": "Listed among Thursday’s rating changes; no reason was given in the source.",
+      "sources": [
+        {
+          "label": "Daily Trade Alert: Analyst upgrades and downgrades, Thu 10 Dec",
+          "url": "https://dailytradealert.com/2026/12/10/analyst-upgrades-and-downgrades-for-thursday-12-10/"
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "date": "10 Dec",
+      "company": "A.P. Moller-Maersk",
+      "ticker": "MAERSK-B",
+      "firm": "Bank of America",
+      "action": "Downgrade",
+      "rating": "Neutral → Underperform",
+      "target": "not stated",
+      "note": "Listed among Thursday’s rating changes; no reason was given in the source.",
+      "sources": [
+        {
+          "label": "Daily Trade Alert: Analyst upgrades and downgrades, Thu 10 Dec",
+          "url": "https://dailytradealert.com/2026/12/10/analyst-upgrades-and-downgrades-for-thursday-12-10/"
+        }
+      ]
+    },
     {
       "week": "2026-W49",
       "date": "2 Dec",

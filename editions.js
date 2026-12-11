@@ -1,6 +1,422 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-11",
+    "headline": "Wall Street falls about 3% on AI-financing doubts and Fed worries, the DAX closes 1.43% lower at 25,605, and Asian shares slide further this morning",
+    "intro": "Thursday was a broad sell-off: the S&P 500 ended nearly 10% below its October record and every sector fell. Asian markets dropped again this morning, led by chip-heavy Korea and Taiwan, and European futures point about 1% lower ahead of the Xetra open.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,605.05",
+        "change": "−1.43%",
+        "asOf": "Xetra close Thu 10 Dec",
+        "source": {
+          "label": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer (10 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-1036837061"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "30,319.86",
+        "change": "−0.99%",
+        "asOf": "Xetra close Thu 10 Dec",
+        "source": {
+          "label": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer (10 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-1036837061"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,120.96",
+        "change": "−1.44%",
+        "asOf": "Close Thu 10 Dec",
+        "source": {
+          "label": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer (10 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-1036837061"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,046.57",
+        "change": "−2.91%",
+        "asOf": "Close Thu 10 Dec (Reuters preliminary: 7,048.73, −2.88%)",
+        "source": {
+          "label": "etf.net: Dow drops 1,587 points on AI fears (10 Dec)",
+          "url": "https://etf.net/news/dow-drops-1587-points-ai-fears-2026-12-10"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "23,334.34",
+        "change": "−3.03%",
+        "asOf": "Close Thu 10 Dec",
+        "source": {
+          "label": "etf.net: Dow drops 1,587 points on AI fears (10 Dec)",
+          "url": "https://etf.net/news/dow-drops-1587-points-ai-fears-2026-12-10"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,148.59",
+        "change": "−3.13%",
+        "asOf": "Close Thu 10 Dec",
+        "source": {
+          "label": "etf.net: Dow drops 1,587 points on AI fears (10 Dec)",
+          "url": "https://etf.net/news/dow-drops-1587-points-ai-fears-2026-12-10"
+        }
+      },
+      {
+        "name": "Cboe VIX (US volatility index)",
+        "value": "26.23",
+        "change": "+26.5%",
+        "asOf": "Close Thu 10 Dec",
+        "source": {
+          "label": "etf.net: Dow drops 1,587 points on AI fears (10 Dec)",
+          "url": "https://etf.net/news/dow-drops-1587-points-ai-fears-2026-12-10"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "58,020.32",
+        "change": "−3.0%",
+        "asOf": "Fri 11 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP via Business Standard: Asian stocks tumble as US inflation data, AI concerns trigger selloff (11 Dec)",
+          "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html"
+        }
+      },
+      {
+        "name": "Kospi",
+        "value": "5,120.72",
+        "change": "−4.3%",
+        "asOf": "Fri 11 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP via Business Standard: Asian stocks tumble as US inflation data, AI concerns trigger selloff (11 Dec)",
+          "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html"
+        }
+      },
+      {
+        "name": "Taiex (Taiwan)",
+        "value": "not available",
+        "change": "−5.1%",
+        "asOf": "Fri 11 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP via Business Standard: Asian stocks tumble as US inflation data, AI concerns trigger selloff (11 Dec)",
+          "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html"
+        }
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,162.98",
+        "change": "−1.2%",
+        "asOf": "Fri 11 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP via Business Standard: Asian stocks tumble as US inflation data, AI concerns trigger selloff (11 Dec)",
+          "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html"
+        }
+      },
+      {
+        "name": "US and European index futures",
+        "value": "not available",
+        "change": "Nasdaq futures −0.6%; European stock futures about −1%",
+        "asOf": "Fri 11 Dec, Asian hours (Reuters)",
+        "source": {
+          "label": "Reuters via Free Malaysia Today: Stocks slide on AI financing worries (11 Dec)",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/stocks-slide-on-ai-financing-worries"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0769",
+        "change": "after a 1.2% fall on Thursday",
+        "asOf": "Fri 11 Dec, Asian hours (Reuters)",
+        "source": {
+          "label": "Reuters via Free Malaysia Today: Stocks slide on AI financing worries (11 Dec)",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/stocks-slide-on-ai-financing-worries"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,661 USD",
+        "change": "−0.6% intraday",
+        "asOf": "Fri 11 Dec, intraday spot; Thursday close about 3,683 after a sharp drop (Amillex)",
+        "source": {
+          "label": "Amillex: Daily Market Commentary (11 Dec)",
+          "url": "https://www.amillex.com/2026/12/11/amillex-daily-market-commentary-mild-us-cpi-fails-to-ease-rate-hike-fears-gold-slumps-as-the-dollar-surges/"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "88.33 USD",
+        "change": "−2.1%",
+        "asOf": "Fri 11 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP via Business Standard: Asian stocks tumble as US inflation data, AI concerns trigger selloff (11 Dec)",
+          "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "below 47,000 USD",
+        "change": "−1.6%",
+        "asOf": "Fri 11 Dec, Asian session (AP)",
+        "source": {
+          "label": "AP via Business Standard: Asian stocks tumble as US inflation data, AI concerns trigger selloff (11 Dec)",
+          "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "no verified figure retrieved",
+        "source": {
+          "label": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer (10 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-1036837061"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "4.907%",
+        "change": "−2.1 basis points",
+        "asOf": "Fri 11 Dec, Asian hours (Reuters)",
+        "source": {
+          "label": "Reuters via Free Malaysia Today: Stocks slide on AI financing worries (11 Dec)",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/stocks-slide-on-ai-financing-worries"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Wall Street falls about 3% as AI-financing doubts meet a hawkish Fed",
+        "summary": "The S&P 500 fell 2.91%, the Nasdaq 3.03% and the Dow 3.13% on Thursday, and all 11 S&P sectors closed lower, with technology down most (−4.1%). The trigger most reports cite is Nscale, an Nvidia-backed AI cloud firm, pausing construction of a West Virginia data centre while it seeks financing; Caterpillar, a planned power supplier, fell 7.8%, and CoreWeave and Nebius also dropped. The S&P 500 ended 9.9% below its 6 October record, and the VIX volatility index rose 26.5% to 26.23. Broadcom was a rare gainer after raising its AI chip revenue forecast.",
+        "whyItMatters": "Doubts about how AI infrastructure is paid for hit the shares that have driven much of this year’s gains, and they arrive just as higher rates make funding costlier. Broad index funds hold these same companies in large weights.",
+        "sources": [
+          {
+            "label": "etf.net: Dow drops 1,587 points on AI fears (10 Dec)",
+            "url": "https://etf.net/news/dow-drops-1587-points-ai-fears-2026-12-10"
+          },
+          {
+            "label": "Reuters via MarketScreener: Wall St tumbles as AI fears jolt tech, more rate hikes seen (10 Dec)",
+            "url": "https://www.marketscreener.com/news/wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen-ce7850d8da88ff23"
+          }
+        ]
+      },
+      {
+        "title": "US inflation stays high, and the Fed is seen raising rates further",
+        "summary": "US consumer prices rose 3.7% in November from a year earlier, in line with forecasts, while core inflation (excluding food and energy) was 2.9%, up from 2.6% according to FXStreet. Reuters says Morgan Stanley and Barclays now expect at least two Fed hikes in 2027, and CME FedWatch put the chance of a January hike at about 73.5%. The dollar index closed at 105.68, its highest since March 2025, and the euro fell to about 1.077 dollars.",
+        "whyItMatters": "Expectations of higher-for-longer rates tend to weigh on richly valued growth shares and strengthen the dollar, which can change returns of US assets for euro-based investors.",
+        "sources": [
+          {
+            "label": "etf.net: Dow drops 1,587 points on AI fears (10 Dec)",
+            "url": "https://etf.net/news/dow-drops-1587-points-ai-fears-2026-12-10"
+          },
+          {
+            "label": "Reuters via MarketScreener: Wall St tumbles as AI fears jolt tech, more rate hikes seen (10 Dec)",
+            "url": "https://www.marketscreener.com/news/wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen-ce7850d8da88ff23"
+          },
+          {
+            "label": "Amillex: Daily Market Commentary (11 Dec)",
+            "url": "https://www.amillex.com/2026/12/11/amillex-daily-market-commentary-mild-us-cpi-fails-to-ease-rate-hike-fears-gold-slumps-as-the-dollar-surges/"
+          }
+        ]
+      },
+      {
+        "title": "Asian shares slide again: Kospi −4.3%, Taiwan −5.1%, Nikkei −3.0%",
+        "summary": "Asian markets followed Wall Street lower on Friday. In Korea the Kospi triggered a sell-side sidecar, a five-minute pause on program selling, with SK Hynix down more than 7% and Samsung about 5%, according to investingLive. Hong Kong fell 1.2% and Australia 2.3%. AP says Brent crude dropped 2.1% to $88.33, and bitcoin slipped below $47,000.",
+        "whyItMatters": "Korea and Taiwan are home to major chip makers, so the moves show how exposed those markets are to the AI-spending story. Europe’s chip and equipment makers often follow them at the open.",
+        "sources": [
+          {
+            "label": "AP via Business Standard: Asian stocks tumble as US inflation data, AI concerns trigger selloff (11 Dec)",
+            "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html"
+          },
+          {
+            "label": "investingLive: Asia catches Wall Street’s perfect storm (11 Dec)",
+            "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+          }
+        ]
+      },
+      {
+        "title": "DAX loses 1.43%: SAP is the weakest share as software is sold, Munich Re holds up",
+        "summary": "The DAX closed at 25,605.05, slipping further below 26,000. SAP fell 3.4% to about €186.60 and was the index’s weakest stock after Adobe’s cautious 2027 revenue outlook hit software shares; Nemetschek lost 5.5% in the MDAX. Munich Re rose 0.4% after saying 2027 profit should fall by less than analysts feared, and Rheinmetall gained about 3.1%. Siemens Energy fell 2.6% while a JPMorgan analyst, quoted by dpa-AFX, called the sell-off overdone.",
+        "whyItMatters": "The day shows how far US software and AI sentiment spills over into German shares, while defence and insurance names behaved differently from tech.",
+        "sources": [
+          {
+            "label": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer (10 Dec)",
+            "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-1036837061"
+          },
+          {
+            "label": "aktiencheck.de: DAX Check am Abend (10 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-commerzbank-munich-re-sap-brenntag-fresenius-2026"
+          }
+        ]
+      },
+      {
+        "title": "Nvidia falls 5.5% on financing warnings and chip-smuggling probes",
+        "summary": "Nvidia closed at $125.57, down 5.5%, its sixth drop in seven sessions, according to Reuters. Its delayed quarterly filing warns that data-centre partners are struggling to secure financing, land and power, and it shows CEO Jensen Huang’s salary cut to $1 a year. Reuters also reports US lawmaker pressure over a probe into former customer Megaspeed, and the shares slipped a further 1.5% after hours.",
+        "whyItMatters": "Nvidia is among the largest shares in global indices, so company-specific worries can move broad funds. Its customers’ funding problems are a direct test of the AI-spending story.",
+        "sources": [
+          {
+            "label": "Reuters via MarketScreener: Wall St tumbles as AI fears jolt tech, more rate hikes seen (10 Dec)",
+            "url": "https://www.marketscreener.com/news/wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen-ce7850d8da88ff23"
+          },
+          {
+            "label": "Reuters via Free Malaysia Today: Stocks slide on AI financing worries (11 Dec)",
+            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/stocks-slide-on-ai-financing-worries"
+          }
+        ]
+      },
+      {
+        "title": "Gold and bitcoin fall too, as the dollar surges",
+        "summary": "Assets that investors often turn to in stress did not help on Thursday: gold dropped sharply (reports differ, from about 2% to nearly 4%, depending on the measure) and closed near $3,683, according to Amillex, while bitcoin fell below $50,000 and traded near $47,000. The Motley Fool also lists high-yield bond funds at a 52-week low. Today, Washington’s federal funding deadline expires at midnight unless the Senate passes a stopgap bill.",
+        "whyItMatters": "When the dollar and yields rise together, many asset classes fall at once, which reduces the cushion that diversification usually offers in the short term.",
+        "sources": [
+          {
+            "label": "Amillex: Daily Market Commentary (11 Dec)",
+            "url": "https://www.amillex.com/2026/12/11/amillex-daily-market-commentary-mild-us-cpi-fails-to-ease-rate-hike-fears-gold-slumps-as-the-dollar-surges/"
+          },
+          {
+            "label": "Motley Fool: Stock Market Today, 10 Dec",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "change": "−3.43% to €186.60 (Xetra close Thu 10 Dec)",
+        "note": "The weakest DAX share after Adobe’s cautious revenue outlook weighed on software. aktiencheck.de notes that the analyst targets it cites (JPMorgan €275 Overweight, Bank of America €247) were set before the Adobe news.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: DAX Check am Abend (10 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-commerzbank-munich-re-sap-brenntag-fresenius-2026"
+          },
+          {
+            "label": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer (10 Dec)",
+            "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-1036837061"
+          }
+        ]
+      },
+      {
+        "name": "Nvidia",
+        "ticker": "NVDA",
+        "change": "−5.5% to $125.57 (close Thu 10 Dec); about −1.5% after hours (Reuters)",
+        "note": "Fell on warnings about customers’ financing and on the Megaspeed chip-smuggling probe, according to Reuters.",
+        "sources": [
+          {
+            "label": "Reuters via Free Malaysia Today: Stocks slide on AI financing worries (11 Dec)",
+            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/stocks-slide-on-ai-financing-worries"
+          },
+          {
+            "label": "Reuters via MarketScreener: Wall St tumbles as AI fears jolt tech, more rate hikes seen (10 Dec)",
+            "url": "https://www.marketscreener.com/news/wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen-ce7850d8da88ff23"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "The joint spin-off report for the planned distribution of Healthineers shares (one Healthineers share per two Siemens shares) was due on 10 December; comparable figures follow on 18 December. No verified Siemens price move for Thursday.",
+        "sources": [
+          {
+            "label": "Börsen-Zeitung: Aktionäre erhalten eine Healthineers-Aktie pro zwei Siemens-Anteilsscheinen",
+            "url": "https://www.boersen-zeitung.de/unternehmen-branchen/siemens-uebereignet-aktionaeren-xx-healthineers-aktien"
+          },
+          {
+            "label": "aktiencheck.de: DAX-Wochenausblick KW 50",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-wochenausblick-kw-50-fed-munich-re-airbus-broadcom-dax-aktien"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "note": "No verified Thursday move. On Wednesday it fell 3.46%, and TradingKey named no single trigger; software and AI-spending worries were broad on Thursday.",
+        "sources": [
+          {
+            "label": "TradingKey: Market movers MSFT (9 Dec)",
+            "url": "https://www.tradingkey.com/news/market-movers/262342140-market-movers-msft-20261209"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "No verified Thursday price. Korean chip makers fell sharply this morning, and ASML’s earlier upgrade by New Street (Buy, €1,899) was covered on Thursday.",
+        "sources": [
+          {
+            "label": "AP via Business Standard: Asian stocks tumble as US inflation data, AI concerns trigger selloff (11 Dec)",
+            "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html"
+          },
+          {
+            "label": "aktiencheck.de: ASML – New Street upgrades to Buy, Deutsche Bank cuts target (9 Dec)",
+            "url": "https://aktiencheck.de/artikel/asml-aktie-prognose-new-street-hebt-auf-kaufen-deutsche-bank-kappt-das-ziel-auf"
+          }
+        ]
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-11",
+        "time": "",
+        "event": "US federal funding deadline (midnight Washington time); IEA oil market report",
+        "why": "A budget impasse could delay US government data releases and raise shutdown worries."
+      },
+      {
+        "date": "2026-12-11",
+        "time": "evening",
+        "event": "Speeches by Fed officials Barkin and Goolsbee; UK monthly GDP",
+        "why": "Any comments on further hikes may move rate expectations."
+      },
+      {
+        "date": "2026-12-14",
+        "time": "after US close",
+        "event": "Oracle quarterly results; G20 summit in Florida (14–15 Dec)",
+        "why": "Oracle is a gauge of AI cloud demand and data-centre financing."
+      },
+      {
+        "date": "2026-12-15",
+        "time": "11:00",
+        "event": "German ZEW economic expectations (December); US producer prices at 14:30",
+        "why": "Early reads on German sentiment and US price pressure."
+      },
+      {
+        "date": "2026-12-16",
+        "time": "09:30",
+        "event": "Flash PMIs for Germany and the euro area (December); US retail sales at 14:30",
+        "why": "Early read on business activity and US consumer strength."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "14:15",
+        "event": "ECB rate decision (press conference 14:45); ifo business climate (December); EU summit 17–18 Dec",
+        "why": "The last ECB meeting of the year, after the Fed’s hike."
+      },
+      {
+        "date": "2026-12-18",
+        "time": "",
+        "event": "Quarterly futures and options expiry on German exchanges; Siemens publishes comparable figures after the Healthineers deconsolidation",
+        "why": "Expiry days can bring larger index swings; Siemens’ figures show earnings without Healthineers."
+      }
+    ],
+    "learn": {
+      "term": "Risk-off",
+      "explanation": "“Risk-off” describes days when investors sell shares and other riskier assets together and move toward safer ones, such as government bonds, cash or sometimes the dollar. Thursday looked like that: all 11 S&P 500 sectors fell, the VIX volatility index jumped 26.5%, and the dollar index hit its highest level since March 2025. Not every safe haven works every time, though, since gold also fell sharply. The opposite mood is called “risk-on”."
+    }
+  },
+  {
     "date": "2026-12-10",
     "headline": "DAX rises 0.84% to 25,975 as the Fed hikes and signals more; Broadcom’s AI sales more than triple, Adobe’s outlook disappoints",
     "intro": "German shares ended Wednesday firmly higher, and Wall Street finished flat after recovering from a drop that followed the Federal Reserve’s quarter-point rate rise. Asian markets rallied this morning, helped by chip shares, while US index futures point lower ahead of today’s US inflation report.",

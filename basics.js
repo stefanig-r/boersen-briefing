@@ -1,6 +1,6 @@
 // Market Briefing – basics. The daily task only adds glossary terms.
 window.MARKET_BRIEFING_BASICS = {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "principles": [
     {"title": "Not investment advice", "text": "The briefing explains what happened and why it may matter. It never tells you what to buy or sell."},
     {"title": "Prices are not live", "text": "Every number has a timestamp and may be out of date. Always check the current price with your bank or broker before deciding anything."},
@@ -159,6 +159,8 @@ window.MARKET_BRIEFING_BASICS = {
     }
   },
   "glossary": [
+    {"term": "Risk-off", "def": "A market mood in which investors sell shares and other riskier assets and move toward safer ones, such as government bonds or cash. The opposite is called risk-on.", "added": "2026-12-11"},
+    {"term": "Sidecar (trading pause)", "def": "A short pause on automated program trading that some exchanges, such as Korea's, trigger when an index moves sharply. It slows selling without closing the whole market.", "added": "2026-12-11"},
     {"term": "Neutral rate", "def": "The interest rate that neither stimulates nor slows the economy. It cannot be observed directly, so central banks and economists only estimate it.", "added": "2026-12-10"},
     {"term": "Solvency II ratio", "def": "A measure of how much capital an EU insurer holds compared with the capital regulators require. A higher ratio means a larger safety cushion.", "added": "2026-12-10"},
     {"term":"Dot plot","def":"A Fed chart in which each policymaker marks where they expect the key interest rate to be in future years. The dots are individual opinions, not commitments.","added":"2026-12-09"},
