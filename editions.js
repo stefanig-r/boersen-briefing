@@ -1,6 +1,395 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-14",
+    "headline": "Asian shares rebound and US futures point up after a hard week; the DAX closed last week 2.3% lower at 25,316, with Oracle results and the ECB decision ahead",
+    "intro": "Markets look calmer this morning after the AI-financing sell-off: Tokyo and Seoul gained about 2%, and US futures are up about 0.5%. The mood is still cautious, because investors are waiting for Oracle's results tonight and for the ECB, which is expected to raise rates on Thursday.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,315.60",
+        "change": "−1.13%",
+        "asOf": "Xetra close Fri 11 Dec (week: −2.32%)",
+        "source": {
+          "label": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Dax bremst die Talfahrt, miese Wochenbilanz (11 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-1036838698"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "30,329.56",
+        "change": "+0.03%",
+        "asOf": "Xetra close Fri 11 Dec",
+        "source": {
+          "label": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Dax bremst die Talfahrt, miese Wochenbilanz (11 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-1036838698"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,075.43",
+        "change": "−0.74%",
+        "asOf": "Close Fri 11 Dec",
+        "source": {
+          "label": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Dax bremst die Talfahrt, miese Wochenbilanz (11 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-1036838698"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,066.17",
+        "change": "+0.28%",
+        "asOf": "Close Fri 11 Dec (week: −3.16%)",
+        "source": {
+          "label": "STL.news: Stock market closing report, 11 December 2026",
+          "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "23,587.96",
+        "change": "+1.09%",
+        "asOf": "Close Fri 11 Dec (week: −2.48%)",
+        "source": {
+          "label": "STL.news: Stock market closing report, 11 December 2026",
+          "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "48,993.88",
+        "change": "−0.31%",
+        "asOf": "Close Fri 11 Dec (week: −3.48%)",
+        "source": {
+          "label": "STL.news: Stock market closing report, 11 December 2026",
+          "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "58,771.65",
+        "change": "+2.1%",
+        "asOf": "Mon 14 Dec, early Asian trading (AP)",
+        "source": {
+          "label": "AP via WSLS: Asian shares mostly gain after Wall Street halts a global sell-off (14 Dec)",
+          "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+        }
+      },
+      {
+        "name": "Kospi",
+        "value": "5,160.50",
+        "change": "+1.9%",
+        "asOf": "Mon 14 Dec, early Asian trading (AP)",
+        "source": {
+          "label": "AP via WSLS: Asian shares mostly gain after Wall Street halts a global sell-off (14 Dec)",
+          "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+        }
+      },
+      {
+        "name": "Taiex (Taiwan)",
+        "value": "not available",
+        "change": "+1.2%",
+        "asOf": "Mon 14 Dec, early Asian trading (AP)",
+        "source": {
+          "label": "AP via WSLS: Asian shares mostly gain after Wall Street halts a global sell-off (14 Dec)",
+          "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+        }
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,312.22",
+        "change": "+0.4%",
+        "asOf": "Mon 14 Dec, early Asian trading (AP)",
+        "source": {
+          "label": "AP via WSLS: Asian shares mostly gain after Wall Street halts a global sell-off (14 Dec)",
+          "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+        }
+      },
+      {
+        "name": "US index futures",
+        "value": "not available",
+        "change": "S&P 500 and Dow +0.5% (AP); S&P 500 +0.4%, Nasdaq 100 +0.3% (Saxo)",
+        "asOf": "Mon 14 Dec, early Asian hours",
+        "source": {
+          "label": "AP via WSLS: Asian shares mostly gain after Wall Street halts a global sell-off (14 Dec)",
+          "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0780",
+        "change": "vs 1.0782 before",
+        "asOf": "Mon 14 Dec, early Asian trading (AP)",
+        "source": {
+          "label": "AP via WSLS: Asian shares mostly gain after Wall Street halts a global sell-off (14 Dec)",
+          "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,743 USD",
+        "change": "+1.3% on Friday",
+        "asOf": "Mon 14 Dec, Asian morning spot (Saxo)",
+        "source": {
+          "label": "Saxo Bank: Asia Market Quick Take (14 Dec)",
+          "url": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "83.62 USD",
+        "change": "+0.7% (Friday close 84.77, −6%)",
+        "asOf": "Mon 14 Dec, early Asian trading (AP)",
+        "source": {
+          "label": "AP via WSLS: Asian shares mostly gain after Wall Street halts a global sell-off (14 Dec)",
+          "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "below 47,000 USD",
+        "change": "not available",
+        "asOf": "Fri 11 Dec (HNGN); no later verified figure",
+        "source": {
+          "label": "HNGN: AI funding fears sink stocks from Wall Street to Seoul (12 Dec)",
+          "url": "https://hngn.com/articles/274114/20261212/stocks-log-weekly-loss-ai-funding-fears-hit-asia.htm"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "about 3.12%",
+        "change": "from 3.24% a week earlier",
+        "asOf": "Fri 11 Dec, midday (dpa-AFX)",
+        "source": {
+          "label": "Deutsche Börse / dpa-AFX: Anleihen – Aktienmarktschwäche stützt (11 Dec)",
+          "url": "https://live.deutsche-boerse.com/nachrichten/anleihen-aktienmarktschwaeche-stuetzt"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "4.903%",
+        "change": "not available",
+        "asOf": "Mon 14 Dec, Asian morning (Saxo)",
+        "source": {
+          "label": "Saxo Bank: Asia Market Quick Take (14 Dec)",
+          "url": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Stocks steady after a week of AI-financing worries: Wall Street mixed on Friday, Asia rebounds",
+        "summary": "The S&P 500 rose 0.3% and the Nasdaq 1.1% on Friday, while the Dow slipped 0.3%, but all main US indexes still lost 2.5–3.5% over the week. The sell-off was linked to doubts about how AI data centres are financed, the Fed's quarter-point rate rise to 4.00–4.25% and US inflation of 3.7% in November. This morning Tokyo rose about 2%, Seoul about 1.9% and Hong Kong 0.4%, after sharp falls in Asia on Friday. Observers credit lower oil prices and a better Japanese business survey.",
+        "whyItMatters": "The rebound is small compared with last week's losses, so markets are still sensitive to news on AI financing and interest rates.",
+        "sources": [
+          {
+            "label": "STL.news: Stock market closing report, 11 December 2026",
+            "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/"
+          },
+          {
+            "label": "AP via WSLS: Asian shares mostly gain after Wall Street halts a global sell-off (14 Dec)",
+            "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+          }
+        ]
+      },
+      {
+        "title": "Oracle reports after the US close, seen as a test of AI-cloud financing",
+        "summary": "Oracle publishes fiscal second-quarter results today after US markets close. Morningstar notes that the company says it needs about $20 billion in new funding (half debt, half equity) for its data-centre build-out and expects cloud infrastructure revenue to grow strongly. It also points to heavy dependence on OpenAI contracts and high debt as risks. Micron follows on Thursday.",
+        "whyItMatters": "Oracle's numbers and comments on funding may shape sentiment towards AI-related shares, including chip and software names in Europe, in the coming days.",
+        "sources": [
+          {
+            "label": "Morningstar: What to watch in Oracle earnings amid AI financing worries",
+            "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries"
+          },
+          {
+            "label": "Saxo Bank: Asia Market Quick Take (14 Dec)",
+            "url": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+          }
+        ]
+      },
+      {
+        "title": "Oil falls about 6% on Friday to a four-month low",
+        "summary": "Brent settled at $84.77 on Friday, its lowest level in four months, and edged up 0.7% to about $83.62 early today, according to AP. Saxo cites oversupply worries and an IEA cut to its supply estimate. Energy shares such as Chevron fell 5.5% on Friday, while airlines gained; United Airlines rose 10.8%.",
+        "whyItMatters": "Cheaper oil can ease inflation pressure and help airlines and transport, but it weighs on energy producers and can reflect concern about demand.",
+        "sources": [
+          {
+            "label": "AP via WSLS: Asian shares mostly gain after Wall Street halts a global sell-off (14 Dec)",
+            "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+          },
+          {
+            "label": "HNGN: AI funding fears sink stocks from Wall Street to Seoul (12 Dec)",
+            "url": "https://hngn.com/articles/274114/20261212/stocks-log-weekly-loss-ai-funding-fears-hit-asia.htm"
+          }
+        ]
+      },
+      {
+        "title": "ECB expected to raise rates on Thursday; Bund yields fell on safe-haven buying last week",
+        "summary": "Economists polled by German media expect the ECB to lift its deposit rate by 0.25 points to 2.75% on 17 December, and dpa-AFX reports that ECB officials Lane and Nagel have signalled such a step. Some economists, such as Merck Finck's Robert Greil, see it as likely the last hike, while Raiffeisen's Gunter Deuber considers another in March possible. The 10-year Bund yield was about 3.12% on Friday midday, down from 3.24% a week before.",
+        "whyItMatters": "The wording on future rate steps can move bank, real-estate and growth shares, and German bond yields.",
+        "sources": [
+          {
+            "label": "Aktiencheck: DAX-Prognose nächste Woche (KW 51)",
+            "url": "https://aktiencheck.de/artikel/dax-prognose-naechste-woche-kw-51-2026"
+          },
+          {
+            "label": "Deutsche Börse / dpa-AFX: Anleihen (11 Dec)",
+            "url": "https://live.deutsche-boerse.com/nachrichten/anleihen-aktienmarktschwaeche-stuetzt"
+          }
+        ]
+      },
+      {
+        "title": "Chip shares rebound: Broadcom +8.7%, ASML +5.3% in the US; Deutsche Börse cut by Kepler",
+        "summary": "Broadcom rose 8.7% on Friday after an upbeat AI chip outlook, while Dell fell 8.9%. ASML closed 5.3% higher at $1,313.11 on the Nasdaq with no company news, as chip stocks recovered from Thursday's sell-off. In Frankfurt, BMW (+2.8%) and Lufthansa (+4.5% in the MDAX) gained, and Deutsche Börse fell 2.8% after Kepler Cheuvreux removed its buy recommendation (target 330 euros), preferring LSE and Euronext.",
+        "whyItMatters": "The split between winners and losers shows investors still sort AI-linked companies by financing risk rather than selling everything.",
+        "sources": [
+          {
+            "label": "HNGN: AI funding fears sink stocks from Wall Street to Seoul (12 Dec)",
+            "url": "https://hngn.com/articles/274114/20261212/stocks-log-weekly-loss-ai-funding-fears-hit-asia.htm"
+          },
+          {
+            "label": "Aktiencheck: ASML Nasdaq-100 winner (11 Dec)",
+            "url": "https://aktiencheck.de/artikel/asml-aktie-nasdaq100-gewinner-am-abend-2026-12-11"
+          },
+          {
+            "label": "Deutsche Börse / dpa-AFX: Deutsche Börse tiefrot, Kepler favorisiert LSE und Euronext (11 Dec)",
+            "url": "https://live.deutsche-boerse.com/nachrichten/AKTIEN-IM-FOKUS-Deutsche-Boerse-tiefrot---Kepler-favorisiert-LSE-und-Euronext-bab09c15-bc1e-4851-8848-a21204161cd1"
+          }
+        ]
+      },
+      {
+        "title": "Japan's business survey improves; Bank of Japan decision due on Friday",
+        "summary": "Japan's Tankan business confidence index rose to 27 in the fourth quarter from 24 in the third, according to Saxo. AP reports the survey helped lift Tokyo stocks this morning. Saxo says the Bank of Japan is expected to raise rates at its meeting on Friday 18 December.",
+        "whyItMatters": "Changes in Japanese interest rates can affect currency and global bond markets, which matters for internationally invested funds.",
+        "sources": [
+          {
+            "label": "Saxo Bank: Asia Market Quick Take (14 Dec)",
+            "url": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+          },
+          {
+            "label": "AP via WSLS: Asian shares mostly gain after Wall Street halts a global sell-off (14 Dec)",
+            "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "change": "−1.86% to €183.12 (Xetra close Fri 11 Dec)",
+        "note": "Among the larger losers in the TecDAX. Aktiencheck links the fall to investor worry that AI tools could slow growth at established software companies; it names no company-specific news.",
+        "sources": [
+          {
+            "label": "Aktiencheck: SAP – TecDAX-Verlierer des Tages (11 Dec)",
+            "url": "https://aktiencheck.de/artikel/sap-aktie-tecdax-verlierer-des-tages-2026-12-11"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "change": "+5.3% to $1,313.11 (Nasdaq close Fri 11 Dec)",
+        "note": "Rose with other chip-equipment makers after Thursday's sell-off; no company news. In Amsterdam the stock was down about 3% in the morning, before the US rebound.",
+        "sources": [
+          {
+            "label": "Aktiencheck: ASML Nasdaq-100 winner (11 Dec)",
+            "url": "https://aktiencheck.de/artikel/asml-aktie-nasdaq100-gewinner-am-abend-2026-12-11"
+          }
+        ]
+      },
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "closed $125.57 on Thu 10 Dec; about $126 on Fri (Boston Globe)",
+        "note": "Still near its 2026 low. Boston Globe lists congressional scrutiny over chip smuggling and a delayed quarterly filing among the concerns. Oracle's results tonight may influence AI sentiment.",
+        "sources": [
+          {
+            "label": "Boston Globe: Nvidia stock, Jensen Huang (11 Dec)",
+            "url": "https://www.bostonglobe.com/2026/12/11/business/nvidia-stock-boost-jensen-huang-over/"
+          },
+          {
+            "label": "FourWeekMBA: AI morning brief (11 Dec)",
+            "url": "https://fourweekmba.com/ai-morning-brief-asia-chips-shed-167b-oracle-due-monday/"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "Plans to hand shareholders one Siemens Healthineers share for every two Siemens shares (a 34.1% stake), with an effective date planned for 30 April 2027 after approval at both annual meetings in February 2027, according to stock3. No verified price move for Friday.",
+        "sources": [
+          {
+            "label": "stock3: Siemens-Healthineers-Abspaltung rückt näher",
+            "url": "https://stock3.com/news/siemens-healthineers-abspaltung-rueckt-naeher-17440664"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-14",
+        "time": "08:00",
+        "event": "Rio Tinto capital markets day; G20 summit in the US",
+        "why": "Update on strategy for a major miner; G20 may touch trade and economic topics."
+      },
+      {
+        "date": "2026-12-14",
+        "time": "after US close",
+        "event": "Oracle fiscal Q2 results",
+        "why": "Gauge of AI-cloud demand and how data-centre spending is funded."
+      },
+      {
+        "date": "2026-12-15",
+        "time": "11:00",
+        "event": "German ZEW economic expectations (December)",
+        "why": "Early read on German investor sentiment."
+      },
+      {
+        "date": "2026-12-16",
+        "time": "09:30",
+        "event": "Flash PMIs for Germany and the euro area (December); US retail sales at 14:30",
+        "why": "Early view of business activity and US consumer spending."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "10:00",
+        "event": "ifo business climate; ECB rate decision at 14:15 (press conference 14:45); Bank of England decision",
+        "why": "A 0.25-point ECB hike to 2.75% is widely expected; the tone on next steps matters."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "after US close",
+        "event": "Micron results; Nike at 22:15; EU summit 17–18 Dec",
+        "why": "Micron is another gauge of AI-related chip demand."
+      },
+      {
+        "date": "2026-12-18",
+        "time": "",
+        "event": "Quarterly futures and options expiry; Bank of Japan decision; Siemens comparable figures after the Healthineers deconsolidation",
+        "why": "Expiry days can bring larger index swings; the BoJ is expected to raise rates (Saxo)."
+      }
+    ],
+    "learn": {
+      "term": "Quarterly expiry (witching day)",
+      "explanation": "Four times a year, on the third Friday of March, June, September and December, futures and options on indices and single shares expire on the same day. This Friday, 18 December, is such a day in Germany. Traders close or roll over large positions, so trading volume can jump and prices can swing more than usual, often without any new news. The moves usually say little about the longer-term direction of a company or market."
+    }
+  },
+  {
     "date": "2026-12-11",
     "headline": "Wall Street falls about 3% on AI-financing doubts and Fed worries, the DAX closes 1.43% lower at 25,605, and Asian shares slide further this morning",
     "intro": "Thursday was a broad sell-off: the S&P 500 ended nearly 10% below its October record and every sector fell. Asian markets dropped again this morning, led by chip-heavy Korea and Taiwan, and European futures point about 1% lower ahead of the Xetra open.",

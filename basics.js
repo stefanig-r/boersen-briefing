@@ -1,6 +1,6 @@
 // Market Briefing – basics. The daily task only adds glossary terms.
 window.MARKET_BRIEFING_BASICS = {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "principles": [
     {"title": "Not investment advice", "text": "The briefing explains what happened and why it may matter. It never tells you what to buy or sell."},
     {"title": "Prices are not live", "text": "Every number has a timestamp and may be out of date. Always check the current price with your bank or broker before deciding anything."},
@@ -159,6 +159,8 @@ window.MARKET_BRIEFING_BASICS = {
     }
   },
   "glossary": [
+    {"term": "Quarterly expiry (witching day)", "def": "The day, four times a year, when futures and options on indices and single shares expire together. Trading can be busier and prices more jumpy than usual.", "added": "2026-12-14"},
+    {"term": "Deposit rate", "def": "The interest rate the ECB pays banks for leaving spare money with it overnight. It is the main rate the ECB moves to steer borrowing costs in the euro area.", "added": "2026-12-14"},
     {"term": "Risk-off", "def": "A market mood in which investors sell shares and other riskier assets and move toward safer ones, such as government bonds or cash. The opposite is called risk-on.", "added": "2026-12-11"},
     {"term": "Sidecar (trading pause)", "def": "A short pause on automated program trading that some exchanges, such as Korea's, trigger when an index moves sharply. It slows selling without closing the whole market.", "added": "2026-12-11"},
     {"term": "Neutral rate", "def": "The interest rate that neither stimulates nor slows the economy. It cannot be observed directly, so central banks and economists only estimate it.", "added": "2026-12-10"},
