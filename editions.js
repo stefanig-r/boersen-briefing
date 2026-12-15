@@ -1,6 +1,387 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-15",
+    "headline": "Wall Street fell about 1% on Monday and Asian chip stocks slid again this morning; Oracle's results and the ECB decision on Thursday are the next tests",
+    "intro": "Markets are cautious this morning: US indices lost about 1% on Monday, and Asian shares are mostly lower, with South Korea's Kospi down more than 3%. Oracle reported solid results after the US close, but investors are focused on how its AI spending is financed, and the ECB is expected to raise rates on Thursday.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,358.32",
+        "change": "+0.17%",
+        "asOf": "Xetra close Mon 14 Dec",
+        "source": {
+          "label": "ad-hoc-news (dpa-AFX data): DAX schließt am Montag 0,17 Prozent höher",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-montag-0-17-prozent-hoeher-vor-zinsentscheidungen/70671976"
+        }
+      },
+      {
+        "name": "TecDAX",
+        "value": "3,915.46",
+        "change": "+0.24%",
+        "asOf": "Close Mon 14 Dec",
+        "source": {
+          "label": "finanzen.net: Heute im Fokus 15.12.2026",
+          "url": "https://www.finanzen.net/nachricht/aktien/heute-im-fokus-15-12-2026-16117739"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,088.80",
+        "change": "+0.22%",
+        "asOf": "Close Mon 14 Dec",
+        "source": {
+          "label": "finanzen.net: Heute im Fokus 15.12.2026",
+          "url": "https://www.finanzen.net/nachricht/aktien/heute-im-fokus-15-12-2026-16117739"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "6,984.58",
+        "change": "−1.15%",
+        "asOf": "Close Mon 14 Dec",
+        "source": {
+          "label": "Meta Trading Club: Close Recap Mon 14 Dec",
+          "url": "https://www.metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "23,308.75",
+        "change": "−1.18%",
+        "asOf": "Close Mon 14 Dec",
+        "source": {
+          "label": "Meta Trading Club: Close Recap Mon 14 Dec",
+          "url": "https://www.metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "48,499.55",
+        "change": "−1.01%",
+        "asOf": "Close Mon 14 Dec",
+        "source": {
+          "label": "Meta Trading Club: Close Recap Mon 14 Dec",
+          "url": "https://www.metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "58,337.48",
+        "change": "−0.60%",
+        "asOf": "Tue 15 Dec, intraday, snapshot 06:52 CET",
+        "source": {
+          "label": "finanzen.at: Börse aktuell am 15.12.2026",
+          "url": "https://www.finanzen.at/nachrichten/aktien/boerse-aktuell-15-12-2026-1036841486"
+        }
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,070.67",
+        "change": "−1.17%",
+        "asOf": "Tue 15 Dec, intraday, snapshot 06:52 CET",
+        "source": {
+          "label": "finanzen.at: Börse aktuell am 15.12.2026",
+          "url": "https://www.finanzen.at/nachrichten/aktien/boerse-aktuell-15-12-2026-1036841486"
+        }
+      },
+      {
+        "name": "Kospi",
+        "value": "4,953.26",
+        "change": "−3.47%",
+        "asOf": "Tue 15 Dec, intraday, snapshot 06:52 CET",
+        "source": {
+          "label": "finanzen.at: Börse aktuell am 15.12.2026",
+          "url": "https://www.finanzen.at/nachrichten/aktien/boerse-aktuell-15-12-2026-1036841486"
+        }
+      },
+      {
+        "name": "Shanghai Composite",
+        "value": "3,631.68",
+        "change": "−0.02%",
+        "asOf": "Tue 15 Dec, intraday, snapshot 06:52 CET",
+        "source": {
+          "label": "finanzen.at: Börse aktuell am 15.12.2026",
+          "url": "https://www.finanzen.at/nachrichten/aktien/boerse-aktuell-15-12-2026-1036841486"
+        }
+      },
+      {
+        "name": "US index futures",
+        "value": "not available",
+        "change": "slight recovery (no figures given)",
+        "asOf": "Tue 15 Dec morning",
+        "source": {
+          "label": "finanzen.at: Börse aktuell am 15.12.2026",
+          "url": "https://www.finanzen.at/nachrichten/aktien/boerse-aktuell-15-12-2026-1036841486"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0744",
+        "change": "−0.5%",
+        "asOf": "Tue 15 Dec, 06:52 CET snapshot",
+        "source": {
+          "label": "finanzen.at: Börse aktuell am 15.12.2026",
+          "url": "https://www.finanzen.at/nachrichten/aktien/boerse-aktuell-15-12-2026-1036841486"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "3,686.60 USD",
+        "change": "−1.53%",
+        "asOf": "US close Mon 14 Dec (approx.)",
+        "source": {
+          "label": "Meta Trading Club: Close Recap Mon 14 Dec",
+          "url": "https://www.metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "about 85.1 USD",
+        "change": "+0.4%",
+        "asOf": "Tue 15 Dec morning ticker",
+        "source": {
+          "label": "finanzen.net: Heute im Fokus 15.12.2026",
+          "url": "https://www.finanzen.net/nachricht/aktien/heute-im-fokus-15-12-2026-16117739"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "not available",
+        "change": "sources differ",
+        "asOf": "Tue 15 Dec",
+        "source": {
+          "label": "finanzen.net: Heute im Fokus 15.12.2026",
+          "url": "https://www.finanzen.net/nachricht/aktien/heute-im-fokus-15-12-2026-16117739"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "—",
+        "source": {
+          "label": "finanzen.net: Heute im Fokus 15.12.2026",
+          "url": "https://www.finanzen.net/nachricht/aktien/heute-im-fokus-15-12-2026-16117739"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "about 4.86%",
+        "change": "about −2 bp",
+        "asOf": "Close Mon 14 Dec (approx.)",
+        "source": {
+          "label": "Meta Trading Club: Close Recap Mon 14 Dec",
+          "url": "https://www.metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "US stocks fall about 1% on Monday as an early tech rally fades",
+        "summary": "The S&P 500 lost 1.15% to 6,984.58, the Nasdaq Composite 1.18% to 23,308.75 and the Dow 1.01% to 48,499.55. Tech shares reversed after a brief early gain; Nvidia closed 3.07% lower and Microsoft 2.66% lower. The sources retrieved do not name one clear cause for the late fade. Futures were reported to be recovering slightly this morning.",
+        "whyItMatters": "Large technology companies carry heavy weight in US indices and in global ETFs, so a drop in a few names moves broad benchmarks. Several days of swings show how sensitive sentiment currently is to AI-related news.",
+        "sources": [
+          {
+            "label": "Meta Trading Club: Close Recap Mon 14 Dec",
+            "url": "https://www.metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/"
+          },
+          {
+            "label": "Spokesman-Review: US stocks set to rebound as investors brace for Oracle",
+            "url": "https://www.spokesman.com/stories/2026/dec/14/us-stocks-set-to-rebound-as-investors-brace-for-or/"
+          }
+        ]
+      },
+      {
+        "title": "Oracle beats estimates, but financing of its AI build-out stays the main question",
+        "summary": "For its fiscal second quarter Oracle reported revenue up 38% to about $22.1 billion and adjusted earnings of $2.04 per share, both above analyst estimates according to the reports. Cloud infrastructure revenue rose 146% to $10.0 billion, while free cash flow was negative $24.4 billion. The company reaffirmed capital spending plans of $90–95 billion for fiscal 2027. Shares closed up 1.46% at $98.60 and rose roughly 2–3% after hours, per differing reports; finanzen.net notes that the contract backlog fell for the first time in a while, which tempered the reaction.",
+        "whyItMatters": "Oracle is being read as a test of whether heavy AI data-centre spending can be funded and eventually earn returns. The reaction can spill over to chip and software companies, including those on the watchlist.",
+        "sources": [
+          {
+            "label": "Motley Fool: Stock Market Today, Dec. 14 – Oracle",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/"
+          },
+          {
+            "label": "Meta Trading Club: Close Recap Mon 14 Dec",
+            "url": "https://www.metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/"
+          },
+          {
+            "label": "Benzinga: Oracle shares gain overnight",
+            "url": "https://www.benzinga.com/markets/equities/26/12/64148887/oracle-shares-gain-overnight-q2-earnings-ai-cloud-demand"
+          },
+          {
+            "label": "finanzen.net: Heute im Fokus 15.12.2026",
+            "url": "https://www.finanzen.net/nachricht/aktien/heute-im-fokus-15-12-2026-16117739"
+          }
+        ]
+      },
+      {
+        "title": "Asian chip stocks fall again on valuation worries, Nvidia export-rule review and weak China data",
+        "summary": "Kospi dropped 3.47%, the Hang Seng 1.17% and the Nikkei 0.60% in intraday trading this morning, with semiconductors leading the declines. finanzen.at cites valuation worries about AI spending, reports of possible Nvidia violations of US export rules, and Chinese industrial output and retail sales that missed expectations. Nvidia said in a filing last week that it is reviewing certain Taiwan deliveries of controlled products involving one customer, and Taiwan's economy ministry has asked it for an explanation.",
+        "whyItMatters": "Export-control questions can affect both chip makers and their customers, and Asian exporters are closely tied to AI hardware demand. China's data misses add a separate worry about global growth.",
+        "sources": [
+          {
+            "label": "finanzen.at: Börse aktuell am 15.12.2026",
+            "url": "https://www.finanzen.at/nachrichten/aktien/boerse-aktuell-15-12-2026-1036841486"
+          },
+          {
+            "label": "Business Today: Taiwan seeks answers from Nvidia",
+            "url": "https://www.businesstoday.com.my/2026/12/11/taiwan-seeks-answers-from-nvidia-over-potential-ai-chip-export-breaches/"
+          }
+        ]
+      },
+      {
+        "title": "DAX edges up as carmakers gain; Puma falls 14.5% after a second profit warning",
+        "summary": "The DAX closed 0.17% higher at 25,358.32 after trading between 25,274 and 25,471. Bayer (+4.8%), Volkswagen (+3.1%) and BMW (+2.7%) led, with BMW upgraded to Overweight by Barclays. Puma fell 14.5% after saying it expects a wider 2026 operating loss than its earlier €80–130 million range, including a €30 million charge because its US and Canada licensing partner cannot meet payment obligations, according to Reuters.",
+        "whyItMatters": "Puma shows how the financial health of a partner can hit a company's income even when its own sales are stable. The index move was small ahead of the week's central bank decisions and Friday's derivatives expiry.",
+        "sources": [
+          {
+            "label": "ad-hoc-news: DAX schließt am Montag 0,17 Prozent höher",
+            "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-montag-0-17-prozent-hoeher-vor-zinsentscheidungen/70671976"
+          },
+          {
+            "label": "Euronext/Reuters: Puma warns of bigger operating loss",
+            "url": "https://live.euronext.com/en/financial-news/puma-warns-bigger-operating-loss-us-licensing-partner-impairment"
+          }
+        ]
+      },
+      {
+        "title": "ZEW sentiment today, then ECB expected to raise rates on Thursday",
+        "summary": "Economists expect the ZEW economic sentiment index at 11:00 to ease to 31.5 from 35.6, and the ifo index on Thursday at 90.5. The ECB is expected to lift its deposit rate by 0.25 points to 2.75% on Thursday at 14:15, which is largely priced in according to commentary cited by finanzen.at. The Bank of England also decides on Thursday and the Bank of Japan on Friday; the Fed raised rates last week, according to a US market report.",
+        "whyItMatters": "Higher interest rates raise borrowing costs and make bonds more attractive relative to shares, which can weigh on high-valuation stocks. Markets will watch the ECB's tone on further steps more than the move itself.",
+        "sources": [
+          {
+            "label": "Aktiencheck: ZEW, ifo und EZB – die Konjunkturwoche",
+            "url": "https://aktiencheck.de/artikel/zew-ifo-und-ezb-die-konjunkturwoche-vor-weihnachten-was-erwarten-volkswirte-vom"
+          },
+          {
+            "label": "finanzen.at: Börse aktuell am 15.12.2026",
+            "url": "https://www.finanzen.at/nachrichten/aktien/boerse-aktuell-15-12-2026-1036841486"
+          },
+          {
+            "label": "Spokesman-Review: US stocks set to rebound as investors brace for Oracle",
+            "url": "https://www.spokesman.com/stories/2026/dec/14/us-stocks-set-to-rebound-as-investors-brace-for-or/"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "−3.07% (US close Mon 14 Dec)",
+        "note": "Fell with other AI-related shares. Taiwan's economy ministry has asked it to explain a review of certain deliveries to a Taiwanese customer for compliance with US export rules; Nvidia has said it would self-report any violations and fines could be material.",
+        "sources": [
+          {
+            "label": "Meta Trading Club: Close Recap Mon 14 Dec",
+            "url": "https://www.metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/"
+          },
+          {
+            "label": "Business Today: Taiwan seeks answers from Nvidia",
+            "url": "https://www.businesstoday.com.my/2026/12/11/taiwan-seeks-answers-from-nvidia-over-potential-ai-chip-export-breaches/"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "−2.66% (US close Mon 14 Dec)",
+        "note": "Fell with the broader tech sell-off on Monday; no company-specific reason was found in the sources retrieved.",
+        "sources": [
+          {
+            "label": "Meta Trading Club: Close Recap Mon 14 Dec",
+            "url": "https://www.metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "The Dutch government has rejected attempts to weaken the proposed US MATCH Act on chip-equipment exports to China, as reported on 10 December; ASML says the impact depends on the final scope. New Street Research upgraded the stock from Neutral to Buy, according to the same report.",
+        "sources": [
+          {
+            "label": "Börse Express: ASML – China-Geschäft mit DUV wackelt",
+            "url": "https://www.boerse-express.com/news/articles/asml-aktie-china-geschaeft-mit-duv-wackelt-970504"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "No significant news"
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-15",
+        "time": "11:00",
+        "event": "German ZEW economic sentiment (December), consensus 31.5 vs 35.6; euro-area industrial production (October)",
+        "why": "Early read on investor mood and industry."
+      },
+      {
+        "date": "2026-12-15",
+        "time": "14:30",
+        "event": "US producer prices (November) and Empire State manufacturing survey",
+        "why": "Shows price pressure at the producer level, relevant for Fed expectations."
+      },
+      {
+        "date": "2026-12-16",
+        "time": "09:30",
+        "event": "Flash PMIs for Germany and the euro area (December); UK inflation at 08:00",
+        "why": "Early view of business activity and prices."
+      },
+      {
+        "date": "2026-12-16",
+        "time": "14:30",
+        "event": "US retail sales (November); Thyssenkrupp Nucera annual figures",
+        "why": "Gauge of US consumer spending."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "10:00",
+        "event": "ifo business climate, consensus 90.5 vs 90.6",
+        "why": "Key German business survey."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "14:15",
+        "event": "ECB rate decision (press conference 14:45); Bank of England decision; Accenture results at 08:00",
+        "why": "A 0.25-point ECB hike to 2.75% is widely expected; the tone on next steps matters."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "after US close",
+        "event": "Micron (22:00) and Nike (22:15) results",
+        "why": "Micron is another gauge of AI-related chip demand."
+      },
+      {
+        "date": "2026-12-18",
+        "time": "",
+        "event": "Quarterly futures and options expiry; Bank of Japan decision; US consumer sentiment (final)",
+        "why": "Expiry days can bring larger index swings."
+      }
+    ],
+    "learn": {
+      "term": "Backlog (remaining performance obligations)",
+      "explanation": "Backlog, or remaining performance obligations, is the value of customer contracts a company has signed but not yet turned into revenue. Oracle's results show why it matters: a large backlog suggests demand is booked, but it can shrink as revenue is recognised or contracts change, which tempered the reaction this time. A backlog is not cash in the bank, and it says nothing about whether the work will be profitable. Investors read it together with revenue, cash flow and spending."
+    }
+  },
+  {
     "date": "2026-12-14",
     "headline": "Asian shares rebound and US futures point up after a hard week; the DAX closed last week 2.3% lower at 25,316, with Oracle results and the ECB decision ahead",
     "intro": "Markets look calmer this morning after the AI-financing sell-off: Tokyo and Seoul gained about 2%, and US futures are up about 0.5%. The mood is still cautious, because investors are waiting for Oracle's results tonight and for the ECB, which is expected to raise rates on Thursday.",
