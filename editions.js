@@ -1,6 +1,391 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-16",
+    "headline": "DAX falls 0.85% as German sentiment drops, Wall Street sells off again and the Dow turns negative for 2026; the ECB decides on Thursday",
+    "intro": "Markets are nervous ahead of the year-end: the DAX lost 0.85% on Tuesday after a weaker-than-expected ZEW survey, and US indices fell again, with Nvidia hitting a new low for the year. Asian shares are mostly lower this morning, and investors are waiting for flash PMIs today and the ECB decision on Thursday.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,141.77",
+        "change": "−0.85%",
+        "asOf": "Xetra close Tue 15 Dec",
+        "source": {
+          "label": "ad-hoc-news (dpa-AFX): Aktien Frankfurt Schluss",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/aktien-frankfurt-schluss-dax-faellt-anleger-vorsichtig-vor-dem-jahreswechsel/70675449"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "30,073.19",
+        "change": "−0.50%",
+        "asOf": "Xetra close Tue 15 Dec",
+        "source": {
+          "label": "ad-hoc-news (dpa-AFX): Aktien Frankfurt Schluss",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/aktien-frankfurt-schluss-dax-faellt-anleger-vorsichtig-vor-dem-jahreswechsel/70675449"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,000.23",
+        "change": "−0.59%",
+        "asOf": "Tue 15 Dec, late-session snapshot about 17:03 CET (not the official close)",
+        "source": {
+          "label": "wallstreet-online: Top & Flop Eurozone 50, 15.12.2026",
+          "url": "https://www.wallstreet-online.de/nachricht/21843639-top-flop-groessten-gewinner-verlierer-eurozone-50-15-12-2026"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "6,893.46",
+        "change": "−1.30%",
+        "asOf": "Close Tue 15 Dec",
+        "source": {
+          "label": "finanzen.net: Aktien New York Schluss",
+          "url": "https://www.finanzen.net/nachricht/aktien/aktien-new-york-schluss-jahresendverkauf-geht-weiter-16119455"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "23,106.43",
+        "change": "−0.9%",
+        "asOf": "Close Tue 15 Dec",
+        "source": {
+          "label": "Eurasia Business News: Stock Market Today, 15 December 2026",
+          "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "47,713.51",
+        "change": "−1.62%",
+        "asOf": "Close Tue 15 Dec",
+        "source": {
+          "label": "finanzen.net: Aktien New York Schluss",
+          "url": "https://www.finanzen.net/nachricht/aktien/aktien-new-york-schluss-jahresendverkauf-geht-weiter-16119455"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "57,419.19",
+        "change": "−1.3%",
+        "asOf": "Wed 16 Dec, AP snapshot about 05:30 CET",
+        "source": {
+          "label": "AP via News4Jax: Asian stocks are mixed",
+          "url": "https://www.news4jax.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+        }
+      },
+      {
+        "name": "Hang Seng",
+        "value": "21,929.58",
+        "change": "−0.9%",
+        "asOf": "Wed 16 Dec, AP snapshot about 05:30 CET",
+        "source": {
+          "label": "AP via News4Jax: Asian stocks are mixed",
+          "url": "https://www.news4jax.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+        }
+      },
+      {
+        "name": "Kospi",
+        "value": "5,039.02",
+        "change": "+0.6%",
+        "asOf": "Wed 16 Dec, AP snapshot about 05:30 CET",
+        "source": {
+          "label": "AP via News4Jax: Asian stocks are mixed",
+          "url": "https://www.news4jax.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+        }
+      },
+      {
+        "name": "Shanghai Composite",
+        "value": "3,634.16",
+        "change": "+0.2%",
+        "asOf": "Wed 16 Dec, AP snapshot about 05:30 CET",
+        "source": {
+          "label": "AP via News4Jax: Asian stocks are mixed",
+          "url": "https://www.news4jax.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+        }
+      },
+      {
+        "name": "US index futures",
+        "value": "slightly lower",
+        "change": "no figures given",
+        "asOf": "Wed 16 Dec, AP snapshot about 05:30 CET",
+        "source": {
+          "label": "AP via News4Jax: Asian stocks are mixed",
+          "url": "https://www.news4jax.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0747",
+        "change": "−0.1%",
+        "asOf": "Wed 16 Dec, AP snapshot about 05:30 CET (vs 1.0762 before)",
+        "source": {
+          "label": "AP via News4Jax: Asian stocks are mixed",
+          "url": "https://www.news4jax.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,695 USD",
+        "change": "sources differ",
+        "asOf": "Tue 15 Dec, US session",
+        "source": {
+          "label": "Eurasia Business News: Stock Market Today, 15 December 2026",
+          "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "83.17 USD",
+        "change": "about −1.9%",
+        "asOf": "Settlement Tue 15 Dec (February contract), lowest close since early August",
+        "source": {
+          "label": "Eurasia Business News: Stock Market Today, 15 December 2026",
+          "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "about 45,274 USD",
+        "change": "not available",
+        "asOf": "Tue 15 Dec, US session (dipped to about 44,600 earlier)",
+        "source": {
+          "label": "Eurasia Business News: Stock Market Today, 15 December 2026",
+          "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "3.10%",
+        "change": "about −0.01 pt",
+        "asOf": "Tue 15 Dec, 10:23 CET, before the ZEW release",
+        "source": {
+          "label": "aktiencheck: Bundesanleihen, ZEW bricht auf 24 Punkte ein",
+          "url": "https://aktiencheck.de/artikel/bundesanleihen-zew-24-punkte-rendite-bei-3-10-prozent-ezb-donnerstag"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "about 4.84%",
+        "change": "lower on the day",
+        "asOf": "Tue 15 Dec, 16:09 ET",
+        "source": {
+          "label": "Eurasia Business News: Stock Market Today, 15 December 2026",
+          "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "DAX falls 0.85% as German economic sentiment drops more than expected",
+        "summary": "The DAX closed at 25,141.77 points, with only nine of its 40 members rising, and came close to its 200-day average line. The ZEW index of financial experts' expectations dropped to 24.0 from 35.6, well below the roughly 31 that economists had forecast; ZEW's president pointed to stalled reforms. Heidelberg Materials fell about 7% (a data-driven report cites profit-taking and a cautious pre-close call), while Rheinmetall rose about 4%. Market commentators described a lack of appetite for new positions before the year-end.",
+        "whyItMatters": "The ZEW survey is an early gauge of how investors see the German economy. Weak readings combined with thin year-end trading can make index moves larger than the news alone would suggest.",
+        "sources": [
+          {
+            "label": "aktiencheck: DAX-Tagesbilanz",
+            "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-zew-wall-street-fahrplan-mittwoch"
+          },
+          {
+            "label": "ad-hoc-news (dpa-AFX): Aktien Frankfurt Schluss",
+            "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/aktien-frankfurt-schluss-dax-faellt-anleger-vorsichtig-vor-dem-jahreswechsel/70675449"
+          }
+        ]
+      },
+      {
+        "title": "Wall Street sells off again; Dow falls below its 2026 starting level",
+        "summary": "The S&P 500 lost 1.30% to 6,893.46, the Dow 1.62% to 47,713.51 and the Nasdaq Composite about 0.9%. The Dow dropped below its November low to its lowest level since mid-April and is now negative for 2026. Reports say an early rebound faded and selling picked up in the final minutes; no single trigger was named. AP cited doubts that AI companies' profits can justify their valuations, plus worries about inflation and expected Fed rate hikes.",
+        "whyItMatters": "Several days of falls in a row, in a period that is often calm, show how sensitive sentiment is to AI valuations and interest rates. Broad index funds, which hold these large US companies, move with them.",
+        "sources": [
+          {
+            "label": "finanzen.net: Aktien New York Schluss",
+            "url": "https://www.finanzen.net/nachricht/aktien/aktien-new-york-schluss-jahresendverkauf-geht-weiter-16119455"
+          },
+          {
+            "label": "AP via News4Jax: Asian stocks are mixed",
+            "url": "https://www.news4jax.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+          }
+        ]
+      },
+      {
+        "title": "Oracle shares jump about 10% on strong cloud growth, but backlog fell",
+        "summary": "Oracle reported fiscal second-quarter revenue of $22.1bn, up 38%, with cloud revenue up about 80% to $14.3bn, and raised its adjusted earnings-per-share guidance to above $8.10. Its backlog of contracts declined after some deals were removed under new US Commerce Department rules on remote access to advanced AI chips for customers in restricted locations; new deals offset the loss. The shares closed at $108.32, up 9.86%, but the rally did not lift the wider tech sector.",
+        "whyItMatters": "Oracle is a gauge of demand for AI data-centre capacity. Investors are weighing fast growth against the heavy spending needed to deliver it, a question that also affects chip and software companies.",
+        "sources": [
+          {
+            "label": "Motley Fool: Stock Market Today, Dec. 15 – Oracle",
+            "url": "https://fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-jumps-on-strong-fiscal-q2-results-and-raised-guidance"
+          }
+        ]
+      },
+      {
+        "title": "Nvidia drops to a new low for the year; China shipments and chip-equipment rules in focus",
+        "summary": "Nvidia fell about 3.6% on Tuesday, the largest fall among Dow members, and hit a new low for 2026. Reuters reported that it told Chinese customers it is suspending shipments of several AI chips that comply with US export rules. Separately, chip-equipment makers including ASML fell on Monday as a US House committee advanced a defence bill containing the MATCH Act, which would restrict sales and servicing of chipmaking tools in China; the bill still faces hurdles, and the Dutch government opposes it.",
+        "whyItMatters": "China is a large market for chip companies, and export rules can change quickly. Investors in broad chip or technology funds are exposed to these policy risks as well as to demand for AI.",
+        "sources": [
+          {
+            "label": "Eurasia Business News: Stock Market Today, 15 December 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695"
+          },
+          {
+            "label": "Marketscreener (Reuters): Stocks mixed, but Oracle climbs",
+            "url": "https://www.marketscreener.com/news/stocks-mixed-but-oracle-climbs-after-forecast-us-10-yr-yield-dips-ce7850dfdb80ff2d"
+          },
+          {
+            "label": "24/7 Wall St: ASML and Lam Research fall as Congress moves to curb chip-equipment sales",
+            "url": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/"
+          }
+        ]
+      },
+      {
+        "title": "Oil falls to its lowest close since early August as energy shares weigh",
+        "summary": "Brent settled at $83.17 and US crude at $76.08, both down about 1.9% and at their lowest closes since early August. Chevron fell 2.8%. US producer prices fell 0.1% in November, led by lower energy prices, a smaller decline than the 0.2% economists expected, according to Reuters.",
+        "whyItMatters": "Lower energy prices can ease inflation pressure, but they weigh on energy companies, which have a large weight in some indices. The data feeds into expectations for central banks.",
+        "sources": [
+          {
+            "label": "Eurasia Business News: Stock Market Today, 15 December 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695"
+          },
+          {
+            "label": "Marketscreener (Reuters): Stocks mixed, but Oracle climbs",
+            "url": "https://www.marketscreener.com/news/stocks-mixed-but-oracle-climbs-after-forecast-us-10-yr-yield-dips-ce7850dfdb80ff2d"
+          }
+        ]
+      },
+      {
+        "title": "ECB decision on Thursday: a rate rise to 2.75% is widely expected",
+        "summary": "A Reuters poll of 71 economists expects the ECB to raise its deposit rate from 2.50% to 2.75% on Thursday at 14:15 CET, and 46 of them see that as the peak of this cycle. The 10-year Bund yield was 3.10% on Tuesday morning. Flash PMIs and US retail sales are due today.",
+        "whyItMatters": "The ECB's wording on further steps matters as much as the rate itself: it influences bond yields, bank shares, and borrowing costs for households and companies.",
+        "sources": [
+          {
+            "label": "aktiencheck: Bundesanleihen, ZEW bricht auf 24 Punkte ein",
+            "url": "https://aktiencheck.de/artikel/bundesanleihen-zew-24-punkte-rendite-bei-3-10-prozent-ezb-donnerstag"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "about −3.6% (US close Tue 15 Dec)",
+        "note": "Fell to a new low for the year; Reuters reported it is suspending shipments of several export-compliant AI chips to Chinese customers.",
+        "sources": [
+          {
+            "label": "Eurasia Business News: Stock Market Today, 15 December 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695"
+          },
+          {
+            "label": "Marketscreener (Reuters): Stocks mixed, but Oracle climbs",
+            "url": "https://www.marketscreener.com/news/stocks-mixed-but-oracle-climbs-after-forecast-us-10-yr-yield-dips-ce7850dfdb80ff2d"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "Fell about 3.2% on Monday (US listing) as a US House committee advanced the MATCH Act, which could limit chip-tool sales and servicing in China; the bill faces obstacles and the Dutch government opposes it. Tuesday's move was not verified.",
+        "sources": [
+          {
+            "label": "24/7 Wall St: ASML and Lam Research fall",
+            "url": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "Was among the larger decliners in the DAX on Tuesday, falling roughly 3–4% on Xetra according to one report; no company-specific reason was found.",
+        "sources": [
+          {
+            "label": "aktiencheck: DAX-Tagesbilanz",
+            "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-zew-wall-street-fahrplan-mittwoch"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "note": "Large US tech shares fell on Tuesday; no company-specific news was found and no verified closing move is available.",
+        "sources": [
+          {
+            "label": "AP via News4Jax: Asian stocks are mixed",
+            "url": "https://www.news4jax.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-16",
+        "time": "07:00",
+        "event": "Thyssenkrupp Nucera full-year results; UK inflation (CPI) at 08:00",
+        "why": "A hydrogen-technology company's annual figures and a UK price gauge ahead of the Bank of England."
+      },
+      {
+        "date": "2026-12-16",
+        "time": "09:30",
+        "event": "Flash PMIs: Germany 09:30, euro area 10:00",
+        "why": "Early view of business activity and prices in December."
+      },
+      {
+        "date": "2026-12-16",
+        "time": "14:30",
+        "event": "US retail sales (November); US flash PMI at 15:45",
+        "why": "Gauge of US consumer spending."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "08:00",
+        "event": "Accenture first-quarter results; Zeiss full-year results at 10:00",
+        "why": "Accenture is a read on corporate technology and AI consulting demand."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "10:00",
+        "event": "German ifo business climate (December)",
+        "why": "Key German business survey, following the weak ZEW reading."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "14:15",
+        "event": "ECB interest-rate decision (press conference 14:45); US jobless claims and Philadelphia Fed survey at 14:30",
+        "why": "A rise of 0.25 points to 2.75% is widely expected; the guidance on next steps matters."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "after US close",
+        "event": "Micron (22:00) and Nike (22:15) results",
+        "why": "Micron is another gauge of AI-related chip demand."
+      },
+      {
+        "date": "2026-12-18",
+        "time": "",
+        "event": "Quadruple expiry on the Frankfurt exchange; Bank of Japan rate decision; German producer prices (08:00); final US consumer sentiment (16:00)",
+        "why": "Expiry days can bring larger index swings."
+      }
+    ],
+    "learn": {
+      "term": "200-day moving average",
+      "explanation": "The 200-day moving average is the average closing price of an index or share over the last 200 trading days, drawn as a line on a chart. Many traders watch it as a rough dividing line between a longer-term uptrend and downtrend. Reports on Tuesday noted that the DAX came close to this line and had dipped below it briefly last week. It is a widely used chart signal, not a forecast, and prices can move either way after touching it."
+    }
+  },
+  {
     "date": "2026-12-15",
     "headline": "Wall Street fell about 1% on Monday and Asian chip stocks slid again this morning; Oracle's results and the ECB decision on Thursday are the next tests",
     "intro": "Markets are cautious this morning: US indices lost about 1% on Monday, and Asian shares are mostly lower, with South Korea's Kospi down more than 3%. Oracle reported solid results after the US close, but investors are focused on how its AI spending is financed, and the ECB is expected to raise rates on Thursday.",
