@@ -1,6 +1,6 @@
 // Market Briefing – basics. The daily task only adds glossary terms.
 window.MARKET_BRIEFING_BASICS = {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "principles": [
     {"title": "Not investment advice", "text": "The briefing explains what happened and why it may matter. It never tells you what to buy or sell."},
     {"title": "Prices are not live", "text": "Every number has a timestamp and may be out of date. Always check the current price with your bank or broker before deciding anything."},
@@ -159,6 +159,8 @@ window.MARKET_BRIEFING_BASICS = {
     }
   },
   "glossary": [
+    {"term":"Yield curve","def":"A line showing the interest rates on government bonds of different lengths, for example 2 and 10 years. Its shape is watched as a hint of what investors expect from growth and interest rates.","added":"2026-12-17"},
+    {"term":"Staff projections","def":"The central bank's own forecasts for inflation and growth, published several times a year. Markets read them for clues about future interest-rate decisions.","added":"2026-12-17"},
     {"term": "ZEW index", "def": "A monthly survey of financial analysts and investors about the German economy; the best-known figure is their six-month outlook. A higher number means more optimism, and the market often compares it with the expected value.", "added": "2026-12-16"},
     {"term": "200-day moving average", "def": "The average closing price of an index or share over the last 200 trading days, shown as a line on a chart. Traders watch it as a rough marker between a longer-term uptrend and downtrend.", "added": "2026-12-16"},
     {"term": "Receivables", "def": "Money that customers or partners owe a company for goods, services or licences already delivered. If they cannot pay, the company may have to write part of it off.", "added": "2026-12-15"},

@@ -1,6 +1,370 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-17",
+    "headline": "DAX falls 1.27% to 24,823 on weak data and rate worries, while Wall Street rebounds on chip shares; the ECB decides today",
+    "intro": "European shares lost ground on Wednesday after weaker-than-expected business surveys, but US indices recovered strongly as chip stocks bounced. Asian shares are mostly higher this morning, and investors are now waiting for the German ifo survey and the ECB decision this afternoon.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "24,823.37",
+        "change": "−1.27%",
+        "asOf": "Xetra close Wed 16 Dec",
+        "source": {
+          "label": "ms-aktuell: DAX fällt vor dem EZB-Zinsentscheid unter 25.000",
+          "url": "https://ms-aktuell.de/welt/dax-25000-punkte-16-12-2026/"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "29,778.89",
+        "change": "−0.98%",
+        "asOf": "Xetra close Wed 16 Dec",
+        "source": {
+          "label": "ms-aktuell: DAX fällt vor dem EZB-Zinsentscheid unter 25.000",
+          "url": "https://ms-aktuell.de/welt/dax-25000-punkte-16-12-2026/"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "level not available",
+        "change": "about −1%",
+        "asOf": "Wed 16 Dec, European close (approximate figure from dpa-AFX report)",
+        "source": {
+          "label": "finanzen.net (dpa-AFX): Aktien Frankfurt Schluss",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "6,974.08",
+        "change": "+1.17%",
+        "asOf": "Close Wed 16 Dec",
+        "source": {
+          "label": "Eurasia Business News: Stock Market at Close, 16 December 2026",
+          "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "23,448.50",
+        "change": "+1.48%",
+        "asOf": "Close Wed 16 Dec",
+        "source": {
+          "label": "Eurasia Business News: Stock Market at Close, 16 December 2026",
+          "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "47,916.42",
+        "change": "+0.43%",
+        "asOf": "Close Wed 16 Dec",
+        "source": {
+          "label": "Eurasia Business News: Stock Market at Close, 16 December 2026",
+          "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "about 59,600",
+        "change": "+2.7%",
+        "asOf": "Thu 17 Dec, Asian session (report timed 04:31)",
+        "source": {
+          "label": "investinglive: Asia-Pacific market news, chip shares rebound",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+        }
+      },
+      {
+        "name": "Kospi",
+        "value": "level not available",
+        "change": "+1.7%",
+        "asOf": "Thu 17 Dec, Asian session (report timed 04:31)",
+        "source": {
+          "label": "investinglive: Asia-Pacific market news, chip shares rebound",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+        }
+      },
+      {
+        "name": "Hang Seng",
+        "value": "level not available",
+        "change": "−0.3%",
+        "asOf": "Thu 17 Dec, Asian session (report timed 04:31)",
+        "source": {
+          "label": "investinglive: Asia-Pacific market news, chip shares rebound",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+        }
+      },
+      {
+        "name": "Shanghai Composite",
+        "value": "level not available",
+        "change": "−0.1%",
+        "asOf": "Thu 17 Dec, Asian session (report timed 04:31)",
+        "source": {
+          "label": "investinglive: Asia-Pacific market news, chip shares rebound",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0667",
+        "change": "−0.88%",
+        "asOf": "Wed 16 Dec, US session",
+        "source": {
+          "label": "investinglive: Americas FX news wrap, 16 Dec",
+          "url": "https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,655 USD",
+        "change": "−1.3% (spot; another source shows a small gain)",
+        "asOf": "Wed 16 Dec, US evening",
+        "source": {
+          "label": "investinglive: Americas FX news wrap, 16 Dec",
+          "url": "https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "86.18 USD",
+        "change": "+3.62%",
+        "asOf": "Wed 16 Dec, US evening quote; about 88 USD in Asia on Thu after reported tanker attacks",
+        "source": {
+          "label": "Eurasia Business News: Stock Market at Close, 16 December 2026",
+          "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "about 44,000 USD",
+        "change": "about −2.2%",
+        "asOf": "Wed 16 Dec, US evening (sources vary slightly)",
+        "source": {
+          "label": "Eurasia Business News: Stock Market at Close, 16 December 2026",
+          "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified figure for Wed 16 Dec found",
+        "source": {
+          "label": "finanzen.net (dpa-AFX): Aktien Frankfurt Schluss",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "4.89%",
+        "change": "+5 to +6 bp",
+        "asOf": "Wed 16 Dec, US session",
+        "source": {
+          "label": "investinglive: Americas FX news wrap, 16 Dec",
+          "url": "https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "DAX drops 1.27% and closes below 25,000 as weak surveys and rate worries weigh",
+        "summary": "The DAX ended Wednesday at 24,823 points and briefly dipped under its 200-day average during the session. Its gain for 2026 has shrunk to about 1.4%, from more than 10% at the November record. Traders pointed to doubts about the returns on heavy AI spending, rising interest rates and weak data: the euro-area flash PMI fell to 51.3 from 51.9, its lowest in six months, and the German ZEW survey had already disappointed on Tuesday. Rheinmetall fell 5.2% and was the weakest DAX share, while Infineon rose 1.2%.",
+        "whyItMatters": "A break below a widely watched trend line can make short-term traders more cautious, but it says little about long-term returns. The mix of weaker growth data and rising rates is the pressure point for share valuations.",
+        "sources": [
+          {
+            "label": "finanzen.net (dpa-AFX): Aktien Frankfurt Schluss",
+            "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+          },
+          {
+            "label": "ms-aktuell: DAX fällt vor dem EZB-Zinsentscheid unter 25.000",
+            "url": "https://ms-aktuell.de/welt/dax-25000-punkte-16-12-2026/"
+          }
+        ]
+      },
+      {
+        "title": "Wall Street rebounds as chip shares surge; Micron announces Apple supply deal",
+        "summary": "The S&P 500 rose 1.17% and the Nasdaq Composite 1.48% on Wednesday, while the Dow gained 0.43%. The Philadelphia chip index jumped about 6%, with all 30 members higher. Micron rose about 7.9% after announcing a memory-chip supply partnership with Apple worth roughly 8.5 billion dollars, with production planned in Virginia from 2028. China's foreign ministry also said President Trump told President Xi that the US is willing to export more chips to China; the White House had not confirmed this.",
+        "whyItMatters": "The move shows how sharply chip shares can swing in both directions after last week's sell-off. The Chinese statement was unconfirmed, so the export-rule question remains open for chip makers and equipment suppliers.",
+        "sources": [
+          {
+            "label": "Eurasia Business News: Stock Market at Close, 16 December 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+          },
+          {
+            "label": "TechFlow: US market trends, 17 December",
+            "url": "https://techflowpost.com/en-US/article/36241/us-stocks-dec-17-chip-stocks-rebound-sox-up-6-micron-apple-deal"
+          }
+        ]
+      },
+      {
+        "title": "ECB decision today: a quarter-point rise to 2.75% is widely expected",
+        "summary": "The ECB announces its decision at 14:15, with the press conference at 14:45 and new staff projections due at 15:45. A Reuters poll cited by German media expects the deposit rate to rise by 0.25 points from 2.50% to 2.75%. The Bank of England also decides today, and the Bank of Japan follows on Friday. The Fed raised its range to 4.00–4.25% on 9 December.",
+        "whyItMatters": "Because a hike is largely priced in, markets will focus on the wording about further steps and on the new inflation and growth forecasts. Higher rates tend to weigh on bond prices and on growth-company valuations, and they raise returns on savings.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: ECB hike on Thursday",
+            "url": "https://aktiencheck.de/artikel/ezb-am-donnerstag-kommt-die-naechste-zinserhoehung-was-sie-fuer-tagesgeld"
+          },
+          {
+            "label": "ms-aktuell: DAX fällt vor dem EZB-Zinsentscheid unter 25.000",
+            "url": "https://ms-aktuell.de/welt/dax-25000-punkte-16-12-2026/"
+          }
+        ]
+      },
+      {
+        "title": "Weak business surveys, firm US retail data and a stronger dollar",
+        "summary": "The US flash services PMI came in at 51.7 against 54.4 expected, and the euro-area composite PMI at 51.3 against 52.0 expected. US November retail sales were flat overall, while the core 'control group' rose 0.7% against 0.4% expected. The 10-year Treasury yield rose about 5 basis points to 4.89%, and EUR/USD fell 0.88% to 1.0667 as the dollar gained against all major currencies. Fed governor Bowman said progress on lowering inflation has stalled over the past two years.",
+        "whyItMatters": "Soft surveys alongside firm consumer spending and rising yields make the rate outlook harder to read. A stronger dollar can reduce the euro value of US holdings for euro-based investors.",
+        "sources": [
+          {
+            "label": "investinglive: Americas FX news wrap, 16 Dec",
+            "url": "https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/"
+          },
+          {
+            "label": "ms-aktuell: DAX fällt vor dem EZB-Zinsentscheid unter 25.000",
+            "url": "https://ms-aktuell.de/welt/dax-25000-punkte-16-12-2026/"
+          }
+        ]
+      },
+      {
+        "title": "Asian shares mostly higher as chips rebound; oil rises",
+        "summary": "The Nikkei rose 2.7% to about 59,600 and the Kospi 1.7% on Thursday, following the US chip rally, while the Hang Seng slipped 0.3% and the Shanghai Composite 0.1%. Brent crude rose about 2% to around 88 dollars after reported tanker attacks, having gained 3.6% on Wednesday after US inventory data showed a larger-than-expected crude draw. The dollar is near 162 yen, close to levels that have previously drawn attention from Japanese authorities.",
+        "whyItMatters": "Higher oil prices can feed back into inflation expectations just as central banks decide on rates. The strong Asian chip rebound suggests the AI-related swings are still driving global sentiment.",
+        "sources": [
+          {
+            "label": "investinglive: Asia-Pacific market news, chip shares rebound",
+            "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+          },
+          {
+            "label": "Eurasia Business News: Stock Market at Close, 16 December 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+          }
+        ]
+      },
+      {
+        "title": "German mid-caps: TKMS, Hella, Puma and Beiersdorf fall on rating and outlook news",
+        "summary": "In the MDAX, TKMS fell 6.7% after Citi withdrew its buy rating, and Hella lost 3.8% after cutting its margin targets. Puma dropped 3.6% for a third day after its profit warning and touched its lowest level in over a year. Beiersdorf fell 2.4% amid Barclays' concerns about its Eucerin brand, while Singulus jumped 13.7% in a rebound.",
+        "whyItMatters": "Single-company shocks like profit warnings and rating changes show how stock-specific risk can outweigh the index trend, which is one reason broad, diversified funds are used.",
+        "sources": [
+          {
+            "label": "finanzen.net (dpa-AFX): Aktien Frankfurt Schluss",
+            "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "+3.41% (US close Wed 16 Dec)",
+        "note": "The best performer in the Dow on Wednesday as chip shares rebounded; it had closed at its lowest level since May 2025 a day earlier. A Chinese ministry statement that Trump signalled more chip exports to China was unconfirmed by the White House.",
+        "sources": [
+          {
+            "label": "TechFlow: US market trends, 17 December",
+            "url": "https://techflowpost.com/en-US/article/36241/us-stocks-dec-17-chip-stocks-rebound-sox-up-6-micron-apple-deal"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "virtually unchanged (US close Wed 16 Dec)",
+        "note": "No company-specific news; the share barely moved while the Nasdaq rose.",
+        "sources": [
+          {
+            "label": "TechFlow: US market trends, 17 December",
+            "url": "https://techflowpost.com/en-US/article/36241/us-stocks-dec-17-chip-stocks-rebound-sox-up-6-micron-apple-deal"
+          }
+        ]
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "Allianz announced last week that CFO Claire-Marie Coste-Lepoutre will move to run global insurance lines, and reinsurance head Holger Tewes-Kampelmann will become CFO from 1 May 2027. The share closed at €451.90 on 11 December after two days of losses; no causal link to the news is established. No Wednesday move was verified.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: Allianz share and new CFO",
+            "url": "https://aktiencheck.de/artikel/allianz-aktie-ruhigste-dax-aktie-zwei-tage-minus-4-prozent-neuer-finanzchef"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "Siemens proposes electing Mark Schneider to its supervisory board at the 11 February 2027 AGM, replacing Jim Hagemann Snabe. The meeting will also vote on the planned Siemens Healthineers spin-off and a proposed dividend of €5.50 per share. No Wednesday price move was verified.",
+        "sources": [
+          {
+            "label": "Börse Express: Siemens, Mark Schneider",
+            "url": "https://www.boerse-express.com/news/articles/siemens-aktie-mark-schneider-steht-zur-wahl-970979"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "SAP said Techem chose it as a strategic partner for AI-supported energy services in buildings, and it reassigned finance and investor-relations duties effective February 2027. The share was reported down 1.5% to €182.52 on an earlier day; no Wednesday move was verified.",
+        "sources": [
+          {
+            "label": "Börse Express: SAP and Techem",
+            "url": "https://www.boerse-express.com/news/articles/sap-aktie-der-ki-deal-mit-techem-steht-971275"
+          },
+          {
+            "label": "Börse Express: SAP finance reshuffle",
+            "url": "https://www.boerse-express.com/news/articles/sap-aktie-steiger-kriegt-zwei-aufgaben-dazu-969894"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "No verified news or price move for Wednesday. Chip-equipment export rules remain a theme to watch."
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-17",
+        "time": "08:00",
+        "event": "Accenture first-quarter results",
+        "why": "A read on corporate technology and AI consulting demand."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "10:00",
+        "event": "German ifo business climate (December); Zeiss full-year results",
+        "why": "Key German business survey after the weak ZEW and PMI readings."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "14:15",
+        "event": "ECB rate decision (press conference 14:45); Bank of England decision; US jobless claims, Philadelphia Fed survey, housing starts at 14:30",
+        "why": "A rise to 2.75% is widely expected; the guidance on next steps matters most."
+      },
+      {
+        "date": "2026-12-17",
+        "time": "after US close",
+        "event": "Micron (22:00) and Nike (22:15) results",
+        "why": "Micron is a gauge of AI-related memory-chip demand."
+      },
+      {
+        "date": "2026-12-18",
+        "time": "",
+        "event": "Bank of Japan rate decision; large options expiry in Frankfurt; German producer prices (08:00); US final consumer sentiment (16:00)",
+        "why": "Expiry days can bring larger index swings."
+      }
+    ],
+    "learn": {
+      "term": "Yield curve",
+      "explanation": "The yield curve plots the interest rates (yields) on government bonds of different maturities, such as 2 years and 10 years. Normally longer bonds pay more, so the curve slopes upward. On Wednesday, the US 10-year yield rose to about 4.89% and the 2-year to about 4.71%, so the gap between them (the '2s10s spread') widened to about 18 basis points, according to one market wrap. Changes in the shape of the curve are watched as a signal for what investors expect from growth and central banks, though it is not a reliable forecast."
+    }
+  },
+  {
     "date": "2026-12-16",
     "headline": "DAX falls 0.85% as German sentiment drops, Wall Street sells off again and the Dow turns negative for 2026; the ECB decides on Thursday",
     "intro": "Markets are nervous ahead of the year-end: the DAX lost 0.85% on Tuesday after a weaker-than-expected ZEW survey, and US indices fell again, with Nvidia hitting a new low for the year. Asian shares are mostly lower this morning, and investors are waiting for flash PMIs today and the ECB decision on Thursday.",
