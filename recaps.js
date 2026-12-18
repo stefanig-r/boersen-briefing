@@ -2,6 +2,114 @@
 window.MARKET_BRIEFING_RECAPS = [
   {
     "type": "week",
+    "id": "2026-W51",
+    "label": "Week 51 · 14–18 December 2026",
+    "headline": "Central banks keep raising rates, while a late chip-led rally lifts Wall Street and leaves the DAX slightly lower",
+    "summary": "Over the days to Thursday, the Nasdaq gained 3.53% and the S&P 500 1.85%, while the DAX lost 0.55% and the Dow was little changed. The ECB and the Bank of Japan both raised rates, and oil rose on Gulf tensions. Figures run from Friday 11 December's close to Thursday 17 December's close; Friday's trading is not included.",
+    "performance": [
+      {
+        "name": "DAX (Fri 11 Dec to Thu 17 Dec)",
+        "weekChange": "−0.55%"
+      },
+      {
+        "name": "S&P 500 (Fri 11 Dec to Thu 17 Dec)",
+        "weekChange": "+1.85%"
+      },
+      {
+        "name": "Nasdaq Composite (Fri 11 Dec to Thu 17 Dec)",
+        "weekChange": "+3.53%"
+      },
+      {
+        "name": "Dow Jones (Fri 11 Dec to Thu 17 Dec)",
+        "weekChange": "−0.04%"
+      }
+    ],
+    "top": [
+      {
+        "title": "Chip shares swing, then surge",
+        "text": "Chip stocks fell early in the week and then rallied sharply on Wednesday and Thursday. Nvidia closed up 11.90% at $137.95 on Thursday. Many banks cut price targets for chip and chip-equipment names during the week, including Bank of America, Susquehanna and Wells Fargo.",
+        "sources": [
+          {
+            "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+            "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+          },
+          {
+            "label": "price-target.com: Analyst upgrades, downgrades and target changes, 14–20 Dec 2026",
+            "url": "https://price-target.com/weekly/2026-12-14/"
+          }
+        ]
+      },
+      {
+        "title": "ECB raises rates to 2.75%",
+        "text": "The ECB lifted its deposit rate by a quarter point on Thursday, its third rise this year, and stayed data-dependent. The DAX rose 1.42% that day to 25,175.51. The ifo business climate edged up to 90.7.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: DAX-Bilanz 25.175 Punkte nach EZB-Zinserhöhung",
+            "url": "https://aktiencheck.de/artikel/dax-bilanz-25175-punkte-nach-ezb-zinserhoehung-was-heisst-das-fuer-2027"
+          },
+          {
+            "label": "BÖRSE ONLINE: EZB-Zinsentscheid veröffentlicht (17 Dec)",
+            "url": "https://www.boerse-online.de/nachrichten/aktien/ezb-zinsentscheid-veroeffentlicht-das-bedeuten-die-daten-fuer-aktien-gold-bitcoin-und-anleihen-20474125.html"
+          }
+        ]
+      },
+      {
+        "title": "Bank of Japan hikes to 1.5%",
+        "text": "The Bank of Japan raised its policy rate to 1.5%, a 31-year high, with two board members dissenting. The yen stayed weak at about 161 per dollar.",
+        "sources": [
+          {
+            "label": "Reuters via KFGO: Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+            "url": "https://kfgo.com/2026/12/17/asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj/"
+          }
+        ]
+      },
+      {
+        "title": "Micron: record results, weaker reaction",
+        "text": "Micron reported revenue of $63.61 billion and guided to about $68 billion for the next quarter. Its shares still fell about 5% after hours, and Wells Fargo had downgraded the stock on the same day.",
+        "sources": [
+          {
+            "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+            "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+          },
+          {
+            "label": "The Bay Area Brief: Wells Fargo downgrades Micron (17 Dec)",
+            "url": "https://thebayareabrief.com/articles/wells-fargo-downgrades-micron-equal-weight-price-target-860-earnings-memory-cycle-dec-17-2026"
+          }
+        ]
+      },
+      {
+        "title": "Oil rises on Gulf tensions",
+        "text": "Brent reached $89.66 on Thursday and was heading for a weekly gain of nearly 6%, according to Reuters. Strikes near the Strait of Hormuz were cited as a reason.",
+        "sources": [
+          {
+            "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+            "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+          },
+          {
+            "label": "Reuters via KFGO: Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+            "url": "https://kfgo.com/2026/12/17/asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj/"
+          }
+        ]
+      },
+      {
+        "title": "Microsoft hit by cloud outages",
+        "text": "Two Azure outages on 13 and 14 December took the share to its lowest close since late July, $428.19 on Monday. Microsoft ruled out a cyberattack for the first outage.",
+        "sources": [
+          {
+            "label": "24/7 Wall St: Microsoft stock hits its lowest since July after a second outage (15 Dec)",
+            "url": "https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/"
+          }
+        ]
+      }
+    ],
+    "outlook": [
+      "Friday is a large options expiry day in Frankfurt; the index changes to the Nasdaq-100 take effect on 21 December.",
+      "Trading thins out: Xetra is closed on 24, 25 and 31 December, and US exchanges close early on 24 December and are shut on 25 December.",
+      "US inflation (PCE) and third-quarter GDP are listed for 23 December by one calendar service; oil and chip shares remain in focus."
+    ]
+  },
+  {
+    "type": "week",
     "id": "2026-W50",
     "label": "Week 50 · 7–11 December 2026",
     "headline": "A rate hike, firm inflation and AI-financing doubts turn a calm start into a sharp sell-off on Wall Street",

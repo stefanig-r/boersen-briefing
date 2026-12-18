@@ -1,6 +1,6 @@
 // Market Briefing – basics. The daily task only adds glossary terms.
 window.MARKET_BRIEFING_BASICS = {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "principles": [
     {"title": "Not investment advice", "text": "The briefing explains what happened and why it may matter. It never tells you what to buy or sell."},
     {"title": "Prices are not live", "text": "Every number has a timestamp and may be out of date. Always check the current price with your bank or broker before deciding anything."},
@@ -159,6 +159,8 @@ window.MARKET_BRIEFING_BASICS = {
     }
   },
   "glossary": [
+    {"term":"Priced in","def":"Expected news is \"priced in\" when investors have already bought or sold because of it, so the share price may barely move when it actually happens.","added":"2026-12-18"},
+    {"term":"Private equity","def":"Investment firms that buy companies, often with borrowed money, usually to improve them and sell them later. They sometimes make takeover offers for listed companies.","added":"2026-12-18"},
     {"term":"Yield curve","def":"A line showing the interest rates on government bonds of different lengths, for example 2 and 10 years. Its shape is watched as a hint of what investors expect from growth and interest rates.","added":"2026-12-17"},
     {"term":"Staff projections","def":"The central bank's own forecasts for inflation and growth, published several times a year. Markets read them for clues about future interest-rate decisions.","added":"2026-12-17"},
     {"term": "ZEW index", "def": "A monthly survey of financial analysts and investors about the German economy; the best-known figure is their six-month outlook. A higher number means more optimism, and the market often compares it with the expected value.", "added": "2026-12-16"},

@@ -3,8 +3,74 @@
 // themes: what is moving markets, with how to get exposure in general terms and the risks.
 // analysts: notable rating/target changes from named institutions, clearly attributed.
 window.MARKET_BRIEFING_INSIGHTS = {
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "smallcaps": [
+  {
+    "week": "2026-W51",
+    "name": "Gerresheimer AG",
+    "ticker": "GXI",
+    "exchange": "Frankfurt / Xetra (regulated market)",
+    "country": "Germany",
+    "sector": "Pharma and cosmetics packaging",
+    "marketCap": "approx. €1.4bn (15 Dec, Börsen-Zeitung)",
+    "business": "Gerresheimer makes specialty packaging for the pharma and cosmetics industries.",
+    "whyInNews": "On 15 December it confirmed very early talks with financial investors about a possible takeover after non-binding expressions of interest; the company said indicated prices were around €45 per share, and the shares rose almost 10% intraday.",
+    "facts": [
+      "The company said no binding offer exists and it is open whether an offer will follow (Gerresheimer, via Goldesel).",
+      "Net debt is expected to fall to 2.5–3 times adjusted EBITDA at the 30 November 2026 balance-sheet date (Börsen-Zeitung).",
+      "BaFin's audit found accounting errors in the 2024 and 2025 financial statements and is ongoing (Börsen-Zeitung).",
+      "The activist investor Active Ownership holds about 18% of the shares (Börsen-Zeitung)."
+    ],
+    "risks": [
+      "Takeover talks may end without an offer; an earlier talk with a financial investor failed in summer 2025.",
+      "Share price volatility: the price can swing sharply on each new report.",
+      "The ongoing accounting review may bring further corrections.",
+      "Leverage: debt remains a multiple of earnings, and one large shareholder can influence outcomes."
+    ],
+    "sources": [
+      {
+        "label": "Börsen-Zeitung: Gerresheimer spricht mit Finanzinvestoren (15 Dec)",
+        "url": "https://www.boersen-zeitung.de/unternehmen-branchen/gerresheimer-spricht-mit-finanzinvestoren"
+      },
+      {
+        "label": "Goldesel: Gerresheimer – Interessenten stellen Preisspannen um 45 Euro in Aussicht (15 Dec)",
+        "url": "https://goldesel.de/aktien/news/gerresheimer-aktie-interessenten-stellen-preisspannen-um-45-euro-in-aussicht"
+      }
+    ]
+  },
+  {
+    "week": "2026-W51",
+    "name": "thyssenkrupp nucera AG & Co. KGaA",
+    "ticker": "NCH2",
+    "exchange": "Frankfurt / Xetra (regulated market)",
+    "country": "Germany",
+    "sector": "Electrolysis plants (green hydrogen and chlor-alkali)",
+    "marketCap": "approx. €890m (20 Nov, dpa-AFX)",
+    "business": "The company builds electrolysis plants, including for green hydrogen; its parent thyssenkrupp holds just over half of the shares.",
+    "whyInNews": "Full fiscal-year figures on 16 December confirmed a larger loss than guided, but order intake rose, and the shares rose 5.06% that day.",
+    "facts": [
+      "Fiscal 2025/26 revenue was €444m versus €845m a year earlier, and EBIT was −€139m versus +€2m (4investors, via finanznachrichten.de).",
+      "Preliminary figures on 20 November showed order intake up about 60% to €559m and free cash flow of €16m (dpa-AFX).",
+      "The company expects sales to rise in fiscal 2026/27 on higher order intake (dpa-AFX).",
+      "Deutsche Bank cut its target to €7.80 from €9.10 and kept Hold; Goldman Sachs kept Neutral with an €8.50 target."
+    ],
+    "risks": [
+      "Unprofitability: the company reported an operating loss, partly from extra project costs and a write-down.",
+      "Concentration: a majority shareholder holds just over half of the shares, which limits free float and liquidity.",
+      "Green-hydrogen demand and project timing are uncertain.",
+      "Share price volatility around results and guidance changes."
+    ],
+    "sources": [
+      {
+        "label": "finanznachrichten.de: Der Nebenwerte-Tag – Gerresheimer, Hella, thyssenkrupp nucera, Allgeier (16 Dec)",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70401105-der-nebenwerte-tag-investoren-umwerben-gerresheimer-hella-senkt-prognose-dazu-thyssenkrupp-nucera-und-allgeier-643.htm"
+      },
+      {
+        "label": "dpa-AFX via BÖRSE ONLINE: thyssenkrupp nucera schneidet noch schlechter ab als erwartet (20 Nov)",
+        "url": "https://www.boerse-online.de/dpa-afx/thyssenkrupp-nucera-schneidet-noch-schlechter-ab-als-erwartet-567705.html"
+      }
+    ]
+  },
     {
       "week": "2026-W50",
       "name": "Dürr AG",
@@ -336,6 +402,130 @@ window.MARKET_BRIEFING_INSIGHTS = {
     }
   ],
   "themes": [
+  {
+    "week": "2026-W51",
+    "title": "AI chips: sharp rebound, many target cuts",
+    "status": "In focus",
+    "summary": "Chip shares rebounded strongly on Wednesday and Thursday, with Nvidia up 11.90% on Thursday. At the same time, banks cut many chip and chip-equipment price targets this week, and Micron fell after its results despite record revenue.",
+    "drivers": [
+      "Commerce Secretary Lutnick's comments on Nvidia and export rules",
+      "A reported Anthropic plan to raise about $17bn to buy Nvidia chips",
+      "Analyst target cuts, for example Bank of America on Micron and Wells Fargo on Micron, Nvidia and ASML"
+    ],
+    "exposure": "Investors typically get chip exposure through broad world or US index funds, where a few large technology companies carry big weights, or through semiconductor sector ETFs. Before choosing, check the index, number of holdings, TER and the weight of the top ten positions.",
+    "risks": [
+      "Concentration: a few companies drive index results",
+      "Daily moves of 5–12% show how quickly sentiment can turn",
+      "Export rules can change with little notice"
+    ],
+    "sources": [
+      {
+        "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+        "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+      },
+      {
+        "label": "TheStreet: Stock Market Today, 17 December 2026",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+      },
+      {
+        "label": "price-target.com: Analyst upgrades, downgrades and target changes, 14–20 Dec 2026",
+        "url": "https://price-target.com/weekly/2026-12-14/"
+      }
+    ]
+  },
+  {
+    "week": "2026-W51",
+    "title": "Central banks keep tightening",
+    "status": "Decisions made",
+    "summary": "The ECB raised its deposit rate to 2.75% and the Bank of Japan to 1.5% this week, following the Fed's rise earlier in December. The 10-year US Treasury yield was about 4.97% on Thursday.",
+    "drivers": [
+      "ECB cites a more persistent energy shock and projects inflation of 3.1% for 2026 and 2027",
+      "Bank of Japan hike with two dissenting votes; yen still weak at about 161 per dollar",
+      "Bond yields near multi-month highs in the US"
+    ],
+    "exposure": "Rising rates usually affect bond prices (they tend to fall), banks (which can earn more on lending) and growth companies (whose future profits are discounted more). Investors typically see this through bond funds, financial-sector ETFs or broad equity funds; check the duration of a bond fund and the sector weights of an equity fund.",
+    "risks": [
+      "Further hikes could weigh on growth",
+      "Rate-sensitive sectors such as real estate and software can react strongly",
+      "Currency swings can change returns for euro-based investors"
+    ],
+    "sources": [
+      {
+        "label": "BÖRSE ONLINE: EZB-Zinsentscheid veröffentlicht (17 Dec)",
+        "url": "https://www.boerse-online.de/nachrichten/aktien/ezb-zinsentscheid-veroeffentlicht-das-bedeuten-die-daten-fuer-aktien-gold-bitcoin-und-anleihen-20474125.html"
+      },
+      {
+        "label": "aktiencheck.de: DAX-Bilanz 25.175 Punkte nach EZB-Zinserhöhung",
+        "url": "https://aktiencheck.de/artikel/dax-bilanz-25175-punkte-nach-ezb-zinserhoehung-was-heisst-das-fuer-2027"
+      },
+      {
+        "label": "Reuters via KFGO: Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+        "url": "https://kfgo.com/2026/12/17/asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj/"
+      }
+    ]
+  },
+  {
+    "week": "2026-W51",
+    "title": "Oil and Gulf tensions",
+    "status": "Rising",
+    "summary": "Brent crude rose to $89.66 on Thursday and was heading for a weekly gain of nearly 6%. Strikes near the Strait of Hormuz and earlier tanker attacks were cited as reasons.",
+    "drivers": [
+      "Iran-related strikes near the Strait of Hormuz",
+      "Earlier reported tanker attacks",
+      "Energy costs feeding into inflation and central bank decisions"
+    ],
+    "exposure": "Investors typically get exposure to energy through broad equity funds (energy companies have a modest weight) or through sector ETFs for oil and gas producers. Commodity-based products can behave differently from company shares; check what they hold, how they track the price and the TER.",
+    "risks": [
+      "Prices can reverse quickly if tensions ease",
+      "Higher oil raises costs for airlines, chemicals and transport",
+      "Commodity products can have roll costs"
+    ],
+    "sources": [
+      {
+        "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+        "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+      },
+      {
+        "label": "Reuters via KFGO: Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+        "url": "https://kfgo.com/2026/12/17/asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj/"
+      },
+      {
+        "label": "TheStreet: Stock Market Today, 17 December 2026",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+      }
+    ]
+  },
+  {
+    "week": "2026-W51",
+    "title": "Cloud reliability and software",
+    "status": "Watching",
+    "summary": "Microsoft shares fell to their lowest close since late July after two Azure outages on 13 and 14 December. Software shares have also been under pressure, and several analysts lowered Oracle targets this week.",
+    "drivers": [
+      "Azure storage outage on 13 December and a DNS outage on 14 December",
+      "Concerns about AI tools displacing traditional software, as discussed after Adobe's outlook",
+      "Analyst target cuts on Oracle after its results"
+    ],
+    "exposure": "Investors typically get software exposure through broad technology funds or global equity funds; the weights of a few large companies are high. Check the index, number of holdings, TER and concentration before comparing funds.",
+    "risks": [
+      "Outages can hurt customer trust and bring contract penalties",
+      "Valuations can fall when growth expectations change",
+      "Heavy AI spending can weigh on margins"
+    ],
+    "sources": [
+      {
+        "label": "24/7 Wall St: Microsoft stock hits its lowest since July after a second outage (15 Dec)",
+        "url": "https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/"
+      },
+      {
+        "label": "aktiencheck.de: SAP-Aktie unter Druck – Adobe, Tech-Sektor, KI (KW50)",
+        "url": "https://aktiencheck.de/artikel/sap-aktie-unter-druck-adobe-tech-sektor-ki-woche-2026-12"
+      },
+      {
+        "label": "price-target.com: Analyst upgrades, downgrades and target changes, 14–20 Dec 2026",
+        "url": "https://price-target.com/weekly/2026-12-14/"
+      }
+    ]
+  },
     {
       "week": "2026-W50",
       "title": "AI financing doubts",
@@ -1030,6 +1220,146 @@ window.MARKET_BRIEFING_INSIGHTS = {
     }
   ],
   "analysts": [
+  {
+    "week": "2026-W51",
+    "date": "17 Dec",
+    "company": "Micron",
+    "ticker": "MU",
+    "firm": "Wells Fargo",
+    "action": "Downgrade",
+    "rating": "Overweight → Equal Weight",
+    "target": "$1,400 → $860",
+    "note": "Analyst Joe Quatrochi cited peaking gross-margin expectations and new memory capacity expected in the second half of 2027, according to The Bay Area Brief.",
+    "sources": [
+      {
+        "label": "The Bay Area Brief: Wells Fargo downgrades Micron (17 Dec)",
+        "url": "https://thebayareabrief.com/articles/wells-fargo-downgrades-micron-equal-weight-price-target-860-earnings-memory-cycle-dec-17-2026"
+      },
+      {
+        "label": "price-target.com: Analyst upgrades, downgrades and target changes, 14–20 Dec 2026",
+        "url": "https://price-target.com/weekly/2026-12-14/"
+      }
+    ]
+  },
+  {
+    "week": "2026-W51",
+    "date": "14 Dec",
+    "company": "Micron",
+    "ticker": "MU",
+    "firm": "Bank of America",
+    "action": "Target cut",
+    "rating": "Buy",
+    "target": "$1,550 → $950",
+    "note": "Bank of America lowered its target while keeping Buy, according to price-target.com.",
+    "sources": [
+      {
+        "label": "price-target.com: Analyst upgrades, downgrades and target changes, 14–20 Dec 2026",
+        "url": "https://price-target.com/weekly/2026-12-14/"
+      }
+    ]
+  },
+  {
+    "week": "2026-W51",
+    "date": "17 Dec",
+    "company": "NVIDIA",
+    "ticker": "NVDA",
+    "firm": "Wells Fargo",
+    "action": "Target cut",
+    "rating": "n/a",
+    "target": "→ $200",
+    "note": "Wells Fargo lowered its target as part of a broader reset of chip targets, according to price-target.com; the previous target was not given.",
+    "sources": [
+      {
+        "label": "price-target.com: Analyst upgrades, downgrades and target changes, 14–20 Dec 2026",
+        "url": "https://price-target.com/weekly/2026-12-14/"
+      }
+    ]
+  },
+  {
+    "week": "2026-W51",
+    "date": "17 Dec",
+    "company": "ASML",
+    "ticker": "ASML",
+    "firm": "Susquehanna",
+    "action": "Target cut",
+    "rating": "n/a",
+    "target": "→ €2,150",
+    "note": "Susquehanna lowered its target on several chip-equipment names the same day, according to price-target.com.",
+    "sources": [
+      {
+        "label": "price-target.com: Analyst upgrades, downgrades and target changes, 14–20 Dec 2026",
+        "url": "https://price-target.com/weekly/2026-12-14/"
+      }
+    ]
+  },
+  {
+    "week": "2026-W51",
+    "date": "14 Dec",
+    "company": "ASML",
+    "ticker": "ASML",
+    "firm": "Bank of America",
+    "action": "Target cut",
+    "rating": "n/a",
+    "target": "→ €2,039",
+    "note": "Bank of America lowered targets across many chip and equipment names, according to price-target.com.",
+    "sources": [
+      {
+        "label": "price-target.com: Analyst upgrades, downgrades and target changes, 14–20 Dec 2026",
+        "url": "https://price-target.com/weekly/2026-12-14/"
+      }
+    ]
+  },
+  {
+    "week": "2026-W51",
+    "date": "14 Dec",
+    "company": "SAP",
+    "ticker": "SAP",
+    "firm": "ODDO BHF",
+    "action": "Target raised",
+    "rating": "Outperform (unchanged)",
+    "target": "€246 → €250",
+    "note": "ODDO BHF raised its target; the report gave no reason, according to Goldesel.",
+    "sources": [
+      {
+        "label": "Goldesel: SAP Aktie – ODDO BHF hebt Kursziel auf 250 Euro an (14 Dec)",
+        "url": "https://goldesel.de/aktien/news/sap-aktie-oddo-bhf-hebt-kursziel-auf-250-euro-an"
+      }
+    ]
+  },
+  {
+    "week": "2026-W51",
+    "date": "16 Dec",
+    "company": "TSMC",
+    "ticker": "TSM",
+    "firm": "Goldman Sachs",
+    "action": "Target raised",
+    "rating": "Buy",
+    "target": "$660 → $700",
+    "note": "Goldman Sachs raised its target, according to price-target.com; no reason was given there.",
+    "sources": [
+      {
+        "label": "price-target.com: Analyst upgrades, downgrades and target changes, 14–20 Dec 2026",
+        "url": "https://price-target.com/weekly/2026-12-14/"
+      }
+    ]
+  },
+  {
+    "week": "2026-W51",
+    "date": "15 Dec",
+    "company": "secunet Security Networks",
+    "ticker": "YSN",
+    "firm": "Berenberg",
+    "action": "Downgrade",
+    "rating": "Buy → Hold",
+    "target": "€260 (unchanged)",
+    "note": "Analyst Andreas Wolf downgraded the stock after a rally of nearly 12% on Monday; the share closed above the target, per aktiencheck.de.",
+    "sources": [
+      {
+        "label": "aktiencheck.de: SDAX-Analyse des Tages – secunet nach Abstufung (16 Dec)",
+        "url": "https://aktiencheck.de/artikel/sdax-analyse-des-tages-gewinner-verlierer-2026-12-16"
+      }
+    ]
+  },
     {
       "week": "2026-W50",
       "date": "9 Dec",

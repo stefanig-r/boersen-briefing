@@ -1,6 +1,388 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-18",
+    "headline": "DAX gains 1.42% to 25,176 after the ECB hike as an Nvidia-led chip rally lifts the Nasdaq by 4.14%; expiry day in Frankfurt",
+    "intro": "European shares rose on Thursday after the ECB raised rates as expected, and Wall Street jumped as chip shares surged. Micron reported record results but its shares fell after the close, and Asian markets are mostly higher this morning after the Bank of Japan raised rates.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,175.51",
+        "change": "+1.42%",
+        "asOf": "Xetra close Thu 17 Dec",
+        "source": {
+          "label": "aktiencheck.de: DAX-Bilanz 25.175 Punkte nach EZB-Zinserhöhung",
+          "url": "https://aktiencheck.de/artikel/dax-bilanz-25175-punkte-nach-ezb-zinserhoehung-was-heisst-das-fuer-2027"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "29,932.34",
+        "change": "+0.52%",
+        "asOf": "Xetra close Thu 17 Dec",
+        "source": {
+          "label": "aktiencheck.de: DAX-Bilanz 25.175 Punkte nach EZB-Zinserhöhung",
+          "url": "https://aktiencheck.de/artikel/dax-bilanz-25175-punkte-nach-ezb-zinserhoehung-was-heisst-das-fuer-2027"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified close for Thu 17 Dec found",
+        "source": {
+          "label": "aktiencheck.de: DAX-Bilanz 25.175 Punkte nach EZB-Zinserhöhung",
+          "url": "https://aktiencheck.de/artikel/dax-bilanz-25175-punkte-nach-ezb-zinserhoehung-was-heisst-das-fuer-2027"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,196.60",
+        "change": "+3.19%",
+        "asOf": "Close Thu 17 Dec",
+        "source": {
+          "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+          "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,420.18",
+        "change": "+4.14%",
+        "asOf": "Close Thu 17 Dec",
+        "source": {
+          "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+          "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "48,973.79",
+        "change": "+2.21%",
+        "asOf": "Close Thu 17 Dec",
+        "source": {
+          "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+          "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "level not available",
+        "change": "+1.2%",
+        "asOf": "Fri 18 Dec, Asian session (Reuters report, early morning)",
+        "source": {
+          "label": "Reuters via KFGO: Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+          "url": "https://kfgo.com/2026/12/17/asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj/"
+        }
+      },
+      {
+        "name": "Kospi",
+        "value": "level not available",
+        "change": "+0.2%",
+        "asOf": "Fri 18 Dec, Asian session (Reuters report, early morning)",
+        "source": {
+          "label": "Reuters via KFGO: Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+          "url": "https://kfgo.com/2026/12/17/asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj/"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified quote found (US dollar index 106.18, −0.4%, midday Thu 17 Dec)",
+        "source": {
+          "label": "TheStreet: Stock Market Today, 17 December 2026",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,710 USD",
+        "change": "+2.0% (another source: +2.7%)",
+        "asOf": "Midday Thu 17 Dec, US session",
+        "source": {
+          "label": "TheStreet: Stock Market Today, 17 December 2026",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "89.66 USD",
+        "change": "+4.04%",
+        "asOf": "Thu 17 Dec; about 89.57 USD in Asia on Fri 18 Dec, on course for a weekly gain of nearly 6%",
+        "source": {
+          "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+          "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "about 46,200 USD",
+        "change": "about +8%",
+        "asOf": "Midday Thu 17 Dec, US session",
+        "source": {
+          "label": "TheStreet: Stock Market Today, 17 December 2026",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "Reported as barely changed after the ECB decision; no level found",
+        "source": {
+          "label": "BÖRSE ONLINE: EZB-Zinsentscheid veröffentlicht (17 Dec)",
+          "url": "https://www.boerse-online.de/nachrichten/aktien/ezb-zinsentscheid-veroeffentlicht-das-bedeuten-die-daten-fuer-aktien-gold-bitcoin-und-anleihen-20474125.html"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "4.97%",
+        "change": "about +7 to +8 bp",
+        "asOf": "Thu 17 Dec, US session",
+        "source": {
+          "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+          "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Wall Street surges as chip shares rally; Nvidia jumps almost 12%",
+        "summary": "The Nasdaq Composite rose 4.14% to 24,420.18 on Thursday, the S&P 500 gained 3.19% to 7,196.60 and the Dow added 2.21%. Chip shares led: Nvidia closed up 11.90% at $137.95. One report links this to US Commerce Secretary Howard Lutnick saying Nvidia followed export rules, and to a Bloomberg report that Anthropic is in talks to raise about $17 billion to buy Nvidia chips. Treasury yields also rose, with the 10-year at about 4.97%.",
+        "whyItMatters": "A single day of this size shows how sensitive markets have been to news about AI spending and chip export rules. Moves like this can reverse as quickly as they appear, especially in a market with few very large companies carrying most of the weight.",
+        "sources": [
+          {
+            "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+            "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+          },
+          {
+            "label": "TheStreet: Stock Market Today, 17 December 2026",
+            "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+          }
+        ]
+      },
+      {
+        "title": "Micron reports record results, but shares fall after the close",
+        "summary": "Micron said revenue for its fiscal first quarter was $63.61 billion, above the top of its own guidance, and guided to about $68 billion for the next quarter. Shares closed at $859.81 and fell about 5% in after-hours trading, and Nasdaq futures were down 0.9% early on Friday. Observers point to very high expectations, a guidance midpoint that implies slower growth, and cautious comments on NAND memory. On Thursday morning, Wells Fargo had downgraded the stock to Equal Weight and cut its target to $860 from $1,400, citing signs that margins are peaking.",
+        "whyItMatters": "The reaction shows that strong results can still disappoint when a share price already reflects a lot of good news. Memory chips are also a gauge for AI-related spending across the sector.",
+        "sources": [
+          {
+            "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+            "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+          },
+          {
+            "label": "Reuters via KFGO: Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+            "url": "https://kfgo.com/2026/12/17/asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj/"
+          },
+          {
+            "label": "The Bay Area Brief: Wells Fargo downgrades Micron (17 Dec)",
+            "url": "https://thebayareabrief.com/articles/wells-fargo-downgrades-micron-equal-weight-price-target-860-earnings-memory-cycle-dec-17-2026"
+          }
+        ]
+      },
+      {
+        "title": "DAX rises 1.42% to 25,175.51 after the ECB raises rates to 2.75%",
+        "summary": "The European Central Bank lifted its deposit rate by 0.25 percentage points to 2.75%, its third rise this year, as expected. According to a market report, it stayed data-dependent without committing to a path, pointing to a more persistent energy shock, and projected inflation of 3.1% for both 2026 and 2027. The DAX closed 1.42% higher, with Infineon up 6.13%, Siemens Energy up 3.58% and Deutsche Bank up 3.58%. The ifo business climate edged up to 90.7 from 90.6, its eighth rise in a row, though expectations fell.",
+        "whyItMatters": "Higher rates raise borrowing costs for companies and households, and also make bonds more competitive with shares. Because this hike was widely expected, the market reaction was small; the guidance for coming meetings is what counts.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: DAX-Bilanz 25.175 Punkte nach EZB-Zinserhöhung",
+            "url": "https://aktiencheck.de/artikel/dax-bilanz-25175-punkte-nach-ezb-zinserhoehung-was-heisst-das-fuer-2027"
+          },
+          {
+            "label": "BÖRSE ONLINE: EZB-Zinsentscheid veröffentlicht (17 Dec)",
+            "url": "https://www.boerse-online.de/nachrichten/aktien/ezb-zinsentscheid-veroeffentlicht-das-bedeuten-die-daten-fuer-aktien-gold-bitcoin-und-anleihen-20474125.html"
+          }
+        ]
+      },
+      {
+        "title": "Bank of Japan raises rates to 1.5%, a 31-year high",
+        "summary": "The Bank of Japan raised its policy rate by 0.25 percentage points to 1.5%, as widely expected. Two board members dissented in favour of no change. The yen held its gains on the day at about 161.17 per dollar but was still heading for a fourth weekly loss, according to Reuters. Japan's Nikkei 225 was up 1.2% and the Kospi up 0.2% in Friday's Asian session.",
+        "whyItMatters": "Japan was long the main source of very cheap borrowing, so changes in its rates can affect currencies and bond markets worldwide. A weak yen despite the hike suggests investors are not yet convinced of further tightening.",
+        "sources": [
+          {
+            "label": "Reuters via KFGO: Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+            "url": "https://kfgo.com/2026/12/17/asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj/"
+          }
+        ]
+      },
+      {
+        "title": "Oil climbs on Gulf tensions and heads for a weekly gain of nearly 6%",
+        "summary": "Brent crude rose 4.04% to $89.66 on Thursday, which one report ties to Iran-related strikes near the Strait of Hormuz and earlier tanker attacks. It was slightly lower at about $89.57 in Asia on Friday but on course for a weekly gain of nearly 6%. Gold rose about 2% to roughly $3,710 an ounce, and the US dollar index fell about 0.4%. The ECB named a more persistent energy shock as one reason for its latest hike.",
+        "whyItMatters": "Higher oil prices feed into inflation and can keep central banks cautious. Energy-intensive industries feel it in costs, while energy producers can benefit.",
+        "sources": [
+          {
+            "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+            "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+          },
+          {
+            "label": "TheStreet: Stock Market Today, 17 December 2026",
+            "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+          },
+          {
+            "label": "Reuters via KFGO: Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+            "url": "https://kfgo.com/2026/12/17/asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj/"
+          }
+        ]
+      },
+      {
+        "title": "German mid-caps: takeover interest in Gerresheimer, Hella trims margin target",
+        "summary": "Packaging maker Gerresheimer confirmed on 15 December that it is in very early talks with financial investors after non-binding expressions of interest, and later said indicated prices were around €45 per share; the shares rose almost 10% that day. Hella cut its 2026 margin target to about 5%, according to a market report. thyssenkrupp nucera reported a fiscal-year EBIT loss of €139 million on revenue of €444 million, while its shares rose 5.06% on 16 December.",
+        "whyItMatters": "Takeover talks at an early stage often end without a deal, and indicated prices are not offers. The other two items show how profit targets in cyclical industries can shift quickly.",
+        "sources": [
+          {
+            "label": "Börsen-Zeitung: Gerresheimer spricht mit Finanzinvestoren (15 Dec)",
+            "url": "https://www.boersen-zeitung.de/unternehmen-branchen/gerresheimer-spricht-mit-finanzinvestoren"
+          },
+          {
+            "label": "finanznachrichten.de: Der Nebenwerte-Tag – Gerresheimer, Hella, thyssenkrupp nucera, Allgeier (16 Dec)",
+            "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70401105-der-nebenwerte-tag-investoren-umwerben-gerresheimer-hella-senkt-prognose-dazu-thyssenkrupp-nucera-und-allgeier-643.htm"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "+11.90% (US close Thu 17 Dec)",
+        "note": "The share closed at $137.95 on heavy volume in the broad chip rally; one report cites Commerce Secretary Lutnick's comments on export rules and the reported Anthropic financing talks. Wells Fargo lowered its price target to $200 on Thursday.",
+        "sources": [
+          {
+            "label": "QUE.com: The Nasdaq jumped 4.14% and Micron beat every number (17 Dec)",
+            "url": "https://que.com/the-nasdaq-jumped-4-14-and-micron-beat-every-number-its-stock-still-fell-after-hours/"
+          },
+          {
+            "label": "price-target.com: Analyst upgrades, downgrades and target changes, 14–20 Dec 2026",
+            "url": "https://price-target.com/weekly/2026-12-14/"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "note": "No Thursday move was verified. The share closed on Monday 14 December at $428.19 (−2.66%), its lowest close since 29 July, after two Azure cloud outages on 13 and 14 December; Microsoft said the first was not a cyberattack. Morgan Stanley kept its Overweight rating with a $650 target on Thursday.",
+        "sources": [
+          {
+            "label": "24/7 Wall St: Microsoft stock hits its lowest since July after a second outage (15 Dec)",
+            "url": "https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/"
+          },
+          {
+            "label": "price-target.com: Analyst upgrades, downgrades and target changes, 14–20 Dec 2026",
+            "url": "https://price-target.com/weekly/2026-12-14/"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "change": "about +3.4% (Xetra, afternoon Thu 17 Dec)",
+        "note": "The share rose in the broad rally; no company-specific news was found. It closed at €260.10 on 11 December after a week of data-centre financing worries.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: DAX vor Xetra-Schluss, EZB-Tag (17 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-vor-xetra-schluss-ezb-zinserhoehung-17-dezember-2026"
+          },
+          {
+            "label": "aktiencheck.de: Siemens-Aktie Wochenverlust KW50",
+            "url": "https://aktiencheck.de/artikel/siemens-aktie-wochenverlust-kw50-2026-freitag-boersenwert-ki-sorgen-bewertung"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "No verified price move for Thursday. Susquehanna lowered its target to €2,150 on 17 December and Bank of America to €2,039 on 14 December, part of a wave of target cuts across chip-equipment names.",
+        "sources": [
+          {
+            "label": "price-target.com: Analyst upgrades, downgrades and target changes, 14–20 Dec 2026",
+            "url": "https://price-target.com/weekly/2026-12-14/"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "No Thursday move verified. ODDO BHF kept its Outperform rating and raised its target to €250 from €246 on 14 December; the share closed at €183.12 on 11 December after a weak week for software shares.",
+        "sources": [
+          {
+            "label": "Goldesel: SAP Aktie – ODDO BHF hebt Kursziel auf 250 Euro an (14 Dec)",
+            "url": "https://goldesel.de/aktien/news/sap-aktie-oddo-bhf-hebt-kursziel-auf-250-euro-an"
+          },
+          {
+            "label": "aktiencheck.de: SAP-Aktie unter Druck – Adobe, Tech-Sektor, KI (KW50)",
+            "url": "https://aktiencheck.de/artikel/sap-aktie-unter-druck-adobe-tech-sektor-ki-woche-2026-12"
+          }
+        ]
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-18",
+        "time": "08:00",
+        "event": "German producer prices (November) and GfK consumer climate (January)",
+        "why": "Early reads on price pressure and household mood in Germany."
+      },
+      {
+        "date": "2026-12-18",
+        "time": "12:00 / 13:00 / 17:30",
+        "event": "Large options expiry in Frankfurt: Euro Stoxx 50 contracts at 12:00, DAX contracts at the 13:00 auction, stock options at the Xetra close",
+        "why": "Expiry days can bring larger swings around the settlement times."
+      },
+      {
+        "date": "2026-12-18",
+        "time": "16:00",
+        "event": "US University of Michigan consumer sentiment (final, December) and leading indicator",
+        "why": "A look at US consumer mood and inflation expectations."
+      },
+      {
+        "date": "2026-12-21",
+        "time": "",
+        "event": "New Nasdaq-100 composition takes effect",
+        "why": "Index funds adjust holdings beforehand, which can add trading on Friday evening."
+      },
+      {
+        "date": "2026-12-22",
+        "time": "08:00",
+        "event": "UK GDP, third quarter (national accounts)",
+        "why": "Shows how the UK economy fared after the Bank of England held rates on Thursday."
+      },
+      {
+        "date": "2026-12-23",
+        "time": "",
+        "event": "US PCE inflation and third-quarter GDP (date from one calendar service; time not verified)",
+        "why": "PCE is the inflation measure the Fed watches most closely."
+      },
+      {
+        "date": "2026-12-24",
+        "time": "",
+        "event": "Xetra closed; US exchanges close early at 19:00 German time",
+        "why": "Holiday trading is usually thin, so prices can move more on small orders."
+      },
+      {
+        "date": "2026-12-25",
+        "time": "",
+        "event": "Xetra and US exchanges closed",
+        "why": "Christmas Day."
+      }
+    ],
+    "learn": {
+      "term": "Priced in",
+      "explanation": "A share price is \"priced in\" when expected good or bad news is already reflected in it, because investors bought or sold ahead of time. On Thursday, Micron reported revenue above its own guidance, yet its shares fell about 5% after the close; observers said expectations were already very high. The same logic applies to the ECB: the rate rise was widely expected, so the DAX barely reacted to the decision itself. What matters for a price is often the gap between the news and what investors had expected, not the news alone."
+    }
+  },
+  {
     "date": "2026-12-17",
     "headline": "DAX falls 1.27% to 24,823 on weak data and rate worries, while Wall Street rebounds on chip shares; the ECB decides today",
     "intro": "European shares lost ground on Wednesday after weaker-than-expected business surveys, but US indices recovered strongly as chip stocks bounced. Asian shares are mostly higher this morning, and investors are now waiting for the German ifo survey and the ECB decision this afternoon.",
