@@ -1,6 +1,389 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-21",
+    "headline": "DAX gains 1.15% to 25,465 and Wall Street rises for a third day, but MTU drops almost 9% on its Melrose interest; short pre-Christmas week ahead",
+    "intro": "European and US shares ended last week higher as buyers returned to technology stocks after the sell-off earlier in the month. Asian markets are mostly higher this morning, while investors look ahead to US inflation data on Wednesday and a very short trading week in Germany.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,464.88",
+        "change": "+1.15%",
+        "asOf": "Xetra close Fri 18 Dec (week: +0.6%)",
+        "source": {
+          "label": "finanzen.net / dpa-AFX: Aktien Frankfurt Schluss (18 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-wochenplus-16125457"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "30,217.33",
+        "change": "+0.95%",
+        "asOf": "Xetra close Fri 18 Dec",
+        "source": {
+          "label": "finanzen.net / dpa-AFX: Aktien Frankfurt Schluss (18 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-wochenplus-16125457"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,120.59",
+        "change": "not available",
+        "asOf": "Last level quoted in Saxo's Asia note of 21 Dec; daily change not verified",
+        "source": {
+          "label": "Saxo: Asia Market Quick Take, 21 December 2026",
+          "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,301.33",
+        "change": "+1.46%",
+        "asOf": "Close Fri 18 Dec (week: more than +3%)",
+        "source": {
+          "label": "The Star (AP): U.S. stocks close higher, extending rebound for 3rd session",
+          "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,888.18",
+        "change": "+1.92%",
+        "asOf": "Close Fri 18 Dec (week: about +5%)",
+        "source": {
+          "label": "The Star (AP): U.S. stocks close higher, extending rebound for 3rd session",
+          "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,574.63",
+        "change": "+1.23%",
+        "asOf": "Close Fri 18 Dec",
+        "source": {
+          "label": "The Star (AP): U.S. stocks close higher, extending rebound for 3rd session",
+          "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "60,482.35",
+        "change": "+1.20%",
+        "asOf": "Close Fri 18 Dec; Nikkei futures about +1.5% on Mon 21 Dec in Asia",
+        "source": {
+          "label": "IBTimes: Nikkei reclaims 60,000 as tech rally shrugs off BOJ rate hike",
+          "url": "https://www.ibtimes.com.au/japan-nikkei-rebounds-above-60000-boj-rate-rise-1880898"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "about 1.0650",
+        "change": "not available",
+        "asOf": "Fri 18 Dec; weakest since March 2025, nine weekly losses in a row",
+        "source": {
+          "label": "FXStreet: Euro keeps its gain from the ECB rate rise for a single day",
+          "url": "https://www.fxstreet.com/news/euro-keeps-its-gain-from-the-ecb-rate-rise-for-a-single-day-202612182219"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "3,714.30 USD",
+        "change": "−1.7%",
+        "asOf": "Settlement Fri 18 Dec (week: −1.4%)",
+        "source": {
+          "label": "Schaeffer's via Finviz: Dow adds 600 points as stocks secure weekly wins",
+          "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "90.02 USD",
+        "change": "+0.4%",
+        "asOf": "Mon 21 Dec, Asian session",
+        "source": {
+          "label": "Saxo: Asia Market Quick Take, 21 December 2026",
+          "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "about 44,700 USD",
+        "change": "not available",
+        "asOf": "Fri 18 Dec (year low 40,832 on 5 Dec)",
+        "source": {
+          "label": "FXStreet: Bitcoin lost over 65% from its record high",
+          "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "3.10%",
+        "change": "not available",
+        "asOf": "Tue 15 Dec (dpa-AFX); no later level found",
+        "source": {
+          "label": "aktiencheck.de: Bundesanleihen nach EZB-Entscheid (dpa-AFX, 15 Dec)",
+          "url": "https://aktiencheck.de/artikel/bundesanleihen-ezb-entscheid-rendite-3-10-zinserhoehung"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "4.975%",
+        "change": "not available",
+        "asOf": "Mon 21 Dec, Asian session",
+        "source": {
+          "label": "Saxo: Asia Market Quick Take, 21 December 2026",
+          "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Wall Street rises for a third day; Nasdaq up about 5% on the week",
+        "summary": "The Dow rose 1.23% to 49,574.63, the S&P 500 gained 1.46% to 7,301.33 and the Nasdaq Composite added 1.92% to 24,888.18 on Friday. All 11 S&P 500 sectors closed higher, led by energy and consumer discretionary. Cybersecurity shares such as CrowdStrike and Zscaler jumped after reports of hacking incidents at banks, insurers and card companies, while Micron fell 6.22% because its outlook for the current quarter disappointed. University of Michigan consumer sentiment came in at 56.4, above the 55.7 expected.",
+        "whyItMatters": "Three up days after a sharp sell-off show how quickly sentiment around AI-related shares can swing in both directions. One good week does not change the longer-term picture, and the Nasdaq is still well below its earlier highs.",
+        "sources": [
+          {
+            "label": "The Star (AP): U.S. stocks close higher, extending rebound for 3rd session",
+            "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session"
+          },
+          {
+            "label": "Schaeffer's via Finviz: Dow adds 600 points as stocks secure weekly wins",
+            "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+          }
+        ]
+      },
+      {
+        "title": "DAX ends the week 0.6% higher; MTU is the big loser",
+        "summary": "The DAX closed at 25,464.88 points on Friday, up 1.15%, with most of the gain coming in the afternoon; the large options and futures expiry at midday passed quietly. The MDAX rose 0.95% to 30,217.33. Only nine DAX shares closed lower, while Infineon (+4.25%), adidas (+3.11%) and insurers such as Allianz were among the gainers. A trader quoted by dpa-AFX described the mood as cautious, with 'no news currently good news'.",
+        "whyItMatters": "The index is back above its 200-day moving average but still well below the mid-November record near 27,000, so the recent rebound is better read as a pause in the decline than as a new trend.",
+        "sources": [
+          {
+            "label": "finanzen.net / dpa-AFX: Aktien Frankfurt Schluss (18 Dec)",
+            "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-wochenplus-16125457"
+          },
+          {
+            "label": "aktiencheck.de: DAX-Analyse des Tages (18 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-18"
+          }
+        ]
+      },
+      {
+        "title": "MTU confirms it is examining an offer for Melrose and falls 8.8%",
+        "summary": "MTU Aero Engines said in a company announcement that it is looking at a possible offer for UK aerospace group Melrose Industries; no concrete proposal exists yet. The shares closed down 8.84% at €302.10, as investors apparently feared an expensive bidding contest. Melrose has already received a possible joint offer from Advent and Bain Capital worth about £8.79 billion (£7 per share plus a possible 5.4p dividend), which its board said it would in principle recommend. Under UK rules, Advent and Bain must say by 6 January 2027 whether they will make a firm offer.",
+        "whyItMatters": "Shares of a would-be buyer often fall when a large acquisition is floated, because investors worry about the price and the debt it may require. Whether MTU actually bids is still open.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: DAX-Analyse des Tages (18 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-18"
+          },
+          {
+            "label": "ms-aktuell: MTU Aero Engines zeigt Interesse an Melrose (18 Dec)",
+            "url": "https://ms-aktuell.de/welt/mtu-melrose-18-12-2026/"
+          }
+        ]
+      },
+      {
+        "title": "Bank of Japan raises rates to about 1.5%, the highest since 1995",
+        "summary": "The Bank of Japan lifted its policy rate by 0.25 percentage points to about 1.5% on Friday, its third increase this year; two of the nine board members voted to hold. The yen briefly strengthened but traded back above 161 per dollar after Governor Ueda gave no timing for the next move. The Nikkei 225 still rose 1.20% to 60,482.35. The dollar index is heading for an eighth weekly gain, while EUR/USD fell for a ninth week, near 1.0650.",
+        "whyItMatters": "Central banks in Europe, Japan and the US are all raising rates at the same time, which raises borrowing costs and can weigh on high-valued shares. A stronger dollar also makes US assets more expensive for euro-based investors, though it helps European exporters.",
+        "sources": [
+          {
+            "label": "IBTimes: Nikkei reclaims 60,000 as tech rally shrugs off BOJ rate hike",
+            "url": "https://www.ibtimes.com.au/japan-nikkei-rebounds-above-60000-boj-rate-rise-1880898"
+          },
+          {
+            "label": "FXStreet: Euro keeps its gain from the ECB rate rise for a single day",
+            "url": "https://www.fxstreet.com/news/euro-keeps-its-gain-from-the-ecb-rate-rise-for-a-single-day-202612182219"
+          },
+          {
+            "label": "Saxo: Asia Market Quick Take, 21 December 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
+          }
+        ]
+      },
+      {
+        "title": "Chip export rules and oil keep markets alert",
+        "summary": "The US Senate has passed a bill limiting AI chip exports to China, according to Saxo; it now goes to the House and is weighing on China-exposed chip shares. Separately, Commerce Secretary Lutnick told senators that a new export rule would come 'within the next couple of weeks', but nothing has been published. Oil gained on tanker attacks in the Middle East: WTI settled at $81.50 on Friday (up 4.5% on the week) and Brent traded around $90 this morning. Gold fell 1.7% after a Fed official said more rate rises may be needed next year.",
+        "whyItMatters": "Export rules decide how much of their market chip makers like Nvidia can serve, and higher energy prices feed inflation, which keeps central banks cautious. Both are sources of sudden swings.",
+        "sources": [
+          {
+            "label": "Saxo: Asia Market Quick Take, 21 December 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
+          },
+          {
+            "label": "247WallSt: Up 12% in a day but still 42% off its high (Nvidia)",
+            "url": "https://247wallst.com/investing/2026/12/18/up-12-in-a-day-but-still-42-off-its-high-is-nvidia-stock-a-buy/"
+          },
+          {
+            "label": "Schaeffer's via Finviz: Dow adds 600 points as stocks secure weekly wins",
+            "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+          }
+        ]
+      },
+      {
+        "title": "A short pre-Christmas week: US inflation data and the last Xetra day on Wednesday",
+        "summary": "Frankfurt has only three full trading days left: Xetra closes after Wednesday 23 December and stays shut on 24 and 25 December. On Wednesday the US publishes the third estimate of Q3 GDP and November personal income, spending and the PCE price index; the October PCE rate was 3.8% year on year. The ECB's rate increases also take effect that day, putting the deposit rate at 2.75%.",
+        "whyItMatters": "Inflation data feed straight into expectations for Fed decisions next year, and thin holiday trading can make price moves larger than the news alone would suggest.",
+        "sources": [
+          {
+            "label": "ms-aktuell: DAX vor verkürzter Weihnachtswoche mit wichtigen Konjunkturdaten",
+            "url": "https://ms-aktuell.de/welt/dax-wochenausblick-18-12-2026/"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "change": "+2.11% to €187.20 (Xetra close Fri 18 Dec)",
+        "note": "The shares gained with the broader market. Earlier this month SAP announced that energy-services firm Techem chose it as a strategic AI technology partner; Jefferies had set a Buy rating with a €250 target on 2 December (analyst view, not a recommendation).",
+        "sources": [
+          {
+            "label": "aktiencheck.de: DAX-Analyse des Tages (18 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-18"
+          },
+          {
+            "label": "Börse Express: SAP Aktie – Der KI-Deal mit Techem steht",
+            "url": "https://www.boerse-express.com/news/articles/sap-aktie-der-ki-deal-mit-techem-steht-971275"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No new news for Friday. The previously announced plan to hand a 34.1% stake in Siemens Healthineers to Siemens shareholders (one Healthineers share per two Siemens shares) is planned for completion on 30 April 2027, subject to approval at the 11 February AGM.",
+        "sources": [
+          {
+            "label": "Börse Express: Siemens Aktie – Mark Schneider steht zur Wahl",
+            "url": "https://www.boerse-express.com/news/articles/siemens-aktie-mark-schneider-steht-zur-wahl-970979"
+          }
+        ]
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "change": "+2.00% to €463.10 (Xetra close Fri 18 Dec)",
+        "note": "Insurers were in demand. UBS named Axa among its favourite European insurers, estimating Axa's 2028 P/E at 9.5, more than three points below Allianz's. Separately, Allianz said board member Christopher Townsend will leave on 1 May 2027.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: DAX-Analyse des Tages (18 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-18"
+          },
+          {
+            "label": "Börse Express: Allianz Aktie – UBS kürt Axa zum Favoriten",
+            "url": "https://www.boerse-express.com/news/articles/allianz-aktie-ubs-kuert-axa-zum-favoriten-972944"
+          },
+          {
+            "label": "Börse Express: Allianz Aktie – Townsend geht 2027 von Bord",
+            "url": "https://www.boerse-express.com/news/articles/allianz-aktie-townsend-geht-2027-von-bord-972331"
+          }
+        ]
+      },
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "note": "No Friday price verified. The shares jumped about 12% on Thursday and remain roughly 42% below their October record close; Wells Fargo cut price targets on ten chip stocks, and a US chip export bill and rule are pending (see news).",
+        "sources": [
+          {
+            "label": "247WallSt: Up 12% in a day but still 42% off its high (Nvidia)",
+            "url": "https://247wallst.com/investing/2026/12/18/up-12-in-a-day-but-still-42-off-its-high-is-nvidia-stock-a-buy/"
+          },
+          {
+            "label": "Saxo: Asia Market Quick Take, 21 December 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "+2.28% to $449.20 (midday Fri 18 Dec)",
+        "note": "Morgan Stanley's Adam Wood named it a top pick for 2027, citing Azure growth guidance of 40–50%, while warning of a 'real risk of disappointment' in software results; Citi cut its target from $680 to $650 but kept Buy.",
+        "sources": [
+          {
+            "label": "Journal Arta: Microsoft named a Morgan Stanley software standout",
+            "url": "https://journalarta.com/en/2026/12/18/microsoft-named-a-morgan-stanley-software-standout-as-azure-forecast-points-to-40-50-growth/"
+          },
+          {
+            "label": "IBTimes: Microsoft shares rebound despite Citi price-target cut",
+            "url": "https://www.ibtimes.com.au/microsoft-shares-rebound-despite-citi-price-target-cut-1880978"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-21",
+        "time": "12:00",
+        "event": "Bundesbank monthly report for December",
+        "why": "Gives the central bank's current view on German growth and inflation."
+      },
+      {
+        "date": "2026-12-21",
+        "time": "16:00",
+        "event": "Euro-area flash consumer confidence, December",
+        "why": "Shows whether households are getting more or less worried about spending."
+      },
+      {
+        "date": "2026-12-22",
+        "time": "08:00",
+        "event": "UK GDP, Q3 update",
+        "why": "A check on the health of Europe's second-largest economy."
+      },
+      {
+        "date": "2026-12-22",
+        "time": "16:00",
+        "event": "US Conference Board consumer confidence, December",
+        "why": "Consumer spending drives about two-thirds of US growth."
+      },
+      {
+        "date": "2026-12-22",
+        "time": "before US open",
+        "event": "Paychex quarterly results; Hornbach Q3 results (SDAX)",
+        "why": "Small-business payroll and German DIY retail give a read on the wider economy."
+      },
+      {
+        "date": "2026-12-23",
+        "time": "14:30",
+        "event": "US Q3 GDP (third estimate), November PCE price index, personal income and spending",
+        "why": "PCE is the Fed's preferred inflation gauge and shapes rate expectations."
+      },
+      {
+        "date": "2026-12-23",
+        "time": "14:30 / 16:00",
+        "event": "US durable goods orders (14:30); new home sales (16:00)",
+        "why": "Indicators of business investment and the housing market."
+      },
+      {
+        "date": "2026-12-23",
+        "time": "",
+        "event": "ECB rate increases take effect; last Xetra trading day before Christmas",
+        "why": "Deposit rate moves to 2.75%; German markets then close on 24 and 25 December."
+      },
+      {
+        "date": "2026-12-24",
+        "time": "US close 19:00",
+        "event": "Xetra closed; NYSE and Nasdaq trade a shortened session",
+        "why": "Low volume can make prices jumpy."
+      }
+    ],
+    "learn": {
+      "term": "Bidding war",
+      "explanation": "A bidding war happens when two or more companies compete to buy the same target and keep raising their offers. MTU's interest in Melrose, while Advent and Bain already have a possible offer on the table, shows how it can start. The target's shareholders may gain from higher offers, but the winning buyer risks overpaying, which is why a would-be acquirer's own share price often drops when it joins in, as MTU's did on Friday."
+    }
+  },
+  {
     "date": "2026-12-18",
     "headline": "DAX gains 1.42% to 25,176 after the ECB hike as an Nvidia-led chip rally lifts the Nasdaq by 4.14%; expiry day in Frankfurt",
     "intro": "European shares rose on Thursday after the ECB raised rates as expected, and Wall Street jumped as chip shares surged. Micron reported record results but its shares fell after the close, and Asian markets are mostly higher this morning after the Bank of Japan raised rates.",

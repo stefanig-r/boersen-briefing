@@ -1,6 +1,6 @@
 // Market Briefing – basics. The daily task only adds glossary terms.
 window.MARKET_BRIEFING_BASICS = {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "principles": [
     {"title": "Not investment advice", "text": "The briefing explains what happened and why it may matter. It never tells you what to buy or sell."},
     {"title": "Prices are not live", "text": "Every number has a timestamp and may be out of date. Always check the current price with your bank or broker before deciding anything."},
@@ -159,6 +159,8 @@ window.MARKET_BRIEFING_BASICS = {
     }
   },
   "glossary": [
+    {"term":"Bidding war","def":"A contest in which several buyers keep raising their offers for the same company. The target's shareholders may gain, but the winning buyer can end up overpaying.","added":"2026-12-21"},
+    {"term":"Consumer confidence","def":"A survey-based measure of how optimistic households are about their finances and the economy. Low readings can signal that people may cut back on spending.","added":"2026-12-21"},
     {"term":"Priced in","def":"Expected news is \"priced in\" when investors have already bought or sold because of it, so the share price may barely move when it actually happens.","added":"2026-12-18"},
     {"term":"Private equity","def":"Investment firms that buy companies, often with borrowed money, usually to improve them and sell them later. They sometimes make takeover offers for listed companies.","added":"2026-12-18"},
     {"term":"Yield curve","def":"A line showing the interest rates on government bonds of different lengths, for example 2 and 10 years. Its shape is watched as a hint of what investors expect from growth and interest rates.","added":"2026-12-17"},
