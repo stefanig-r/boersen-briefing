@@ -1,6 +1,357 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-22",
+    "headline": "DAX rises 1.26% to 25,787 as a thin-volume Christmas rally starts; Wall Street gains for a fourth day while US yields sit above 5%",
+    "intro": "European and US shares rose again on Monday, helped by a recovery in technology stocks and quiet pre-holiday trading. Attention now turns to US inflation data (PCE) on Wednesday, the last Xetra session before Christmas.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,786.97",
+        "change": "+1.26%",
+        "asOf": "Xetra close Mon 21 Dec",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (21 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-12248695"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "30,603.63",
+        "change": "+1.28%",
+        "asOf": "Xetra close Mon 21 Dec",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (21 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-12248695"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "not available",
+        "change": "+0.65%",
+        "asOf": "Close Mon 21 Dec (index level not verified)",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (21 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-12248695"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,349.16",
+        "change": "+0.66%",
+        "asOf": "Close Mon 21 Dec (fourth gain in a row)",
+        "source": {
+          "label": "Invezz (21 Dec)",
+          "url": "https://invezz.com/za/news/2026/12/21/sandampp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "25,017.28",
+        "change": "+0.52%",
+        "asOf": "Close Mon 21 Dec",
+        "source": {
+          "label": "Invezz (21 Dec)",
+          "url": "https://invezz.com/za/news/2026/12/21/sandampp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,799.83",
+        "change": "+0.45%",
+        "asOf": "Close Mon 21 Dec",
+        "source": {
+          "label": "Invezz (21 Dec)",
+          "url": "https://invezz.com/za/news/2026/12/21/sandampp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "60,482.35",
+        "change": "+1.20%",
+        "asOf": "Close Fri 18 Dec; Monday's close and Tuesday's session not verified",
+        "source": {
+          "label": "IBTimes: Nikkei reclaims 60,000 as tech rally shrugs off BOJ rate hike",
+          "url": "https://www.ibtimes.com.au/japan-nikkei-rebounds-above-60000-boj-rate-rise-1880898"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "about 1.0684",
+        "change": "not available",
+        "asOf": "Mon 21 Dec, morning (dpa-AFX)",
+        "source": {
+          "label": "finanzen.net / dpa-AFX: Börsentag auf einen Blick (21 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/dpa-afx-boersentag-auf-einen-blick-leichte-gewinne-erwartet-00-16126718"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "3,634.60 USD",
+        "change": "−1.18%",
+        "asOf": "Mon 21 Dec (US session, per Vista P Global)",
+        "source": {
+          "label": "Vista P Global: Wall Street opens Christmas week higher (21 Dec)",
+          "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "about 90 USD",
+        "change": "not available",
+        "asOf": "Mon 21 Dec (dpa-AFX: 90.02 in the morning)",
+        "source": {
+          "label": "finanzen.net / dpa-AFX: Börsentag auf einen Blick (21 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/dpa-afx-boersentag-auf-einen-blick-leichte-gewinne-erwartet-00-16126718"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "44,925 USD",
+        "change": "−2.22%",
+        "asOf": "Mon 21 Dec (per Vista P Global)",
+        "source": {
+          "label": "Vista P Global: Wall Street opens Christmas week higher (21 Dec)",
+          "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified level found for 21 Dec",
+        "source": {
+          "label": "finanzen.net / dpa-AFX: Börsentag auf einen Blick (21 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/dpa-afx-boersentag-auf-einen-blick-leichte-gewinne-erwartet-00-16126718"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "5.01%",
+        "change": "+0.03 pts",
+        "asOf": "Mon 21 Dec (per Vista P Global)",
+        "source": {
+          "label": "Vista P Global: Wall Street opens Christmas week higher (21 Dec)",
+          "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "DAX starts a pre-Christmas rally on thin volume",
+        "summary": "The DAX closed 1.26% higher at 25,786.97 and the MDAX rose 1.28%; the Euro Stoxx 50 gained 0.65%. Dealers pointed to a rebound in AI and chip shares in Asia and to Friday's gains on Wall Street. One market report noted the DAX is back above its 200-day moving average, with 26,000 about 200 points away. Trading volumes were low, which means modest buying can move prices more than usual.",
+        "whyItMatters": "Quiet holiday markets can produce sharp but short-lived moves, so a strong day does not by itself say much about the direction in January.",
+        "sources": [
+          {
+            "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss – Die Weihnachtsrally läuft (21 Dec)",
+            "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-12248695"
+          },
+          {
+            "label": "aktiencheck.de: Warum steigt der DAX heute (21 Dec)",
+            "url": "https://aktiencheck.de/artikel/warum-steigt-der-dax-heute-21-dezember-2026"
+          }
+        ]
+      },
+      {
+        "title": "Wall Street gains for a fourth day, led by large tech companies",
+        "summary": "The S&P 500 rose 0.66% to 7,349.16, the Nasdaq Composite 0.52% to 25,017.28 and the Dow 0.45% to 49,799.83. Alphabet, Meta, Microsoft and Broadcom led, while chip stocks lagged. The VIX volatility index was reported at 17.00. US markets close early on Thursday and are shut on Friday.",
+        "whyItMatters": "The rebound follows an early-December sell-off in AI-related shares; a fourth straight gain shows some confidence returning, but moves in a holiday week rest on thin trading.",
+        "sources": [
+          {
+            "label": "Invezz: S&P 500 rises for fourth session as tech stocks lead holiday week rally (21 Dec)",
+            "url": "https://invezz.com/za/news/2026/12/21/sandampp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally"
+          },
+          {
+            "label": "Vista P Global: Wall Street opens Christmas week higher (21 Dec)",
+            "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+          }
+        ]
+      },
+      {
+        "title": "US 10-year yield above 5% as markets price another Fed hike",
+        "summary": "The 10-year US Treasury yield was reported at 5.01%. The Fed raised its target range to 4.00%–4.25% on 9 December, and futures imply about an 85% chance of another quarter-point hike in January. November PCE inflation data is due on Wednesday at 14:30 German time.",
+        "whyItMatters": "High government bond yields give investors a risk-free alternative and tend to weigh on richly valued shares and on assets without income, such as gold and Bitcoin, both of which fell on Monday.",
+        "sources": [
+          {
+            "label": "Vista P Global: Wall Street opens Christmas week higher (21 Dec)",
+            "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+          },
+          {
+            "label": "Invezz (21 Dec)",
+            "url": "https://invezz.com/za/news/2026/12/21/sandampp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally"
+          }
+        ]
+      },
+      {
+        "title": "MTU rebounds about 7% while it weighs a bid for Melrose",
+        "summary": "MTU Aero Engines was among the top DAX gainers, recovering part of Friday's 8.8% drop. Both companies confirmed on 18 December that MTU has approached Melrose, owner of GKN Aerospace, about a possible deal, but no price or firm offer has been made. A consortium of Advent and Bain Capital has a conditional offer of up to 705.4 pence per share, about £8.79 billion, which Melrose's board said it would be minded to accept. Under UK takeover rules MTU has until 15 January to announce a firm bid or walk away.",
+        "whyItMatters": "A large acquisition can change a company's debt, risk and strategy, which is why the share price reacted sharply in both directions; the outcome is still open.",
+        "sources": [
+          {
+            "label": "Euronext / Reuters: Melrose receives preliminary takeover interest from Germany's MTU",
+            "url": "https://live.euronext.com/en/financial-news/uks-melrose-receives-preliminary-takeover-interest-germanys-mtu"
+          },
+          {
+            "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss – Die Weihnachtsrally läuft (21 Dec)",
+            "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-12248695"
+          }
+        ]
+      },
+      {
+        "title": "Truck makers, steel and Thyssenkrupp lead German gains; KWS cuts its outlook",
+        "summary": "Daimler Truck rose 5.3% and Traton 3.5%, with market participants citing new US rules on exhaust emissions. Thyssenkrupp gained 4.5% after reports that Germany's Diehl family may bid for TK Elevator's European units, and Salzgitter rose more than 8%. KWS Saat fell almost 7% in the SDAX after cutting its forecast because Russia banned imports of sugar beet seed. Index changes: Befesa moves to the MDAX, Suss Microtec to the SDAX, and Adesso joins the SDAX.",
+        "whyItMatters": "Regulation and trade restrictions can quickly change the earnings outlook of individual sectors, as the truck and seed examples show.",
+        "sources": [
+          {
+            "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss – Die Weihnachtsrally läuft (21 Dec)",
+            "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-12248695"
+          },
+          {
+            "label": "finanzen.net / dpa-AFX: Weihnachtsrally nimmt Form an (21 Dec)",
+            "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-weihnachtsrally-nimmt-form-an-00-16127155"
+          }
+        ]
+      },
+      {
+        "title": "Chip stocks mixed as US export-control legislation stays in focus",
+        "summary": "Nvidia was roughly unchanged on Monday while investors watched developments on US chip export controls. As of 9 December, Congress was reported to be moving to include three bills aimed at limiting sales of advanced AI chips and chipmaking equipment to China in the annual defence policy bill; Nvidia and ASML were named as affected. Micron fell after Argus cut its price target to $1,200 from $1,500 (an analyst view, not a recommendation).",
+        "whyItMatters": "China is an important market for chip and equipment makers, so rule changes can affect future sales; the final wording and timing are not yet confirmed here.",
+        "sources": [
+          {
+            "label": "Invezz: S&P 500 rises for fourth session as tech stocks lead holiday week rally (21 Dec)",
+            "url": "https://invezz.com/za/news/2026/12/21/sandampp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally"
+          },
+          {
+            "label": "Bloomberg Government: Congress nears adoption of curbs on Nvidia, ASML China sales (9 Dec)",
+            "url": "https://news.bgov.com/artificial-intelligence/new-export-controls-put-on-fast-track-after-jensen-huang-hearing"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "change": "+1.2% (Xetra, late afternoon Mon 21 Dec)",
+        "note": "The shares rose with the broader market and software peers in the US; no company-specific news was found.",
+        "sources": [
+          {
+            "label": "aktiencheck.de (21 Dec)",
+            "url": "https://aktiencheck.de/artikel/warum-steigt-der-dax-heute-21-dezember-2026"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "up more than 1% (US close Mon 21 Dec)",
+        "note": "Microsoft was among the large tech stocks that led Monday's Wall Street gains.",
+        "sources": [
+          {
+            "label": "Invezz: S&P 500 rises for fourth session as tech stocks lead holiday week rally (21 Dec)",
+            "url": "https://invezz.com/za/news/2026/12/21/sandampp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally"
+          }
+        ]
+      },
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "roughly unchanged (US close Mon 21 Dec)",
+        "note": "Investors are watching US chip export-control developments; the shares are still far below their October record.",
+        "sources": [
+          {
+            "label": "Invezz: S&P 500 rises for fourth session as tech stocks lead holiday week rally (21 Dec)",
+            "url": "https://invezz.com/za/news/2026/12/21/sandampp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally"
+          },
+          {
+            "label": "Vista P Global: Wall Street opens Christmas week higher (21 Dec)",
+            "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "Named alongside Nvidia in pending US legislation on chip-equipment sales to China (status as of 9 December); no ASML-specific news on Monday.",
+        "sources": [
+          {
+            "label": "Bloomberg Government (9 Dec)",
+            "url": "https://news.bgov.com/artificial-intelligence/new-export-controls-put-on-fast-track-after-jensen-huang-hearing"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-22",
+        "time": "07:00",
+        "event": "Hornbach Q3 results",
+        "why": "A read on German DIY and home-improvement demand."
+      },
+      {
+        "date": "2026-12-22",
+        "time": "08:00",
+        "event": "UK GDP, Q3 (second estimate)",
+        "why": "An update on the health of Europe's second-largest economy."
+      },
+      {
+        "date": "2026-12-22",
+        "time": "14:00",
+        "event": "Baywa full-year figures",
+        "why": "Results of a German agricultural and energy trader."
+      },
+      {
+        "date": "2026-12-22",
+        "time": "16:00",
+        "event": "US Conference Board consumer confidence, December",
+        "why": "Consumer spending drives most of US growth."
+      },
+      {
+        "date": "2026-12-23",
+        "time": "14:30",
+        "event": "US PCE price index and income/spending (November), Q3 GDP (third estimate), durable goods orders",
+        "why": "PCE is the Fed's preferred inflation gauge and shapes rate expectations."
+      },
+      {
+        "date": "2026-12-23",
+        "time": "16:00",
+        "event": "US new home sales, November",
+        "why": "A check on how higher rates affect housing."
+      },
+      {
+        "date": "2026-12-24",
+        "time": "14:30",
+        "event": "Xetra closed; US jobless claims; NYSE and Nasdaq close early (1 pm New York)",
+        "why": "Low volume can make prices jumpy."
+      },
+      {
+        "date": "2026-12-28",
+        "time": "00:50",
+        "event": "Japan retail sales and industrial production, November",
+        "why": "First data of the post-holiday week."
+      }
+    ],
+    "learn": {
+      "term": "Trading volume (thin markets)",
+      "explanation": "Trading volume is the number of shares that change hands in a period. When volume is low, as in the days before Christmas, even small orders can move a price more than usual, because fewer buyers and sellers are around to absorb them. dpa-AFX noted this week that thin volumes may exaggerate moves in less liquid stocks, and traders say the quick rebounds in MTU and Salzgitter should be read with that in mind. A big move on low volume is therefore a weaker signal than the same move on a busy day."
+    }
+  },
+  {
     "date": "2026-12-21",
     "headline": "DAX gains 1.15% to 25,465 and Wall Street rises for a third day, but MTU drops almost 9% on its Melrose interest; short pre-Christmas week ahead",
     "intro": "European and US shares ended last week higher as buyers returned to technology stocks after the sell-off earlier in the month. Asian markets are mostly higher this morning, while investors look ahead to US inflation data on Wednesday and a very short trading week in Germany.",
