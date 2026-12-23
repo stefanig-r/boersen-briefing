@@ -1,6 +1,336 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-23",
+    "headline": "Nvidia credit-rating cut and US chip curbs end Wall Street’s four-day rally while the DAX gains for a fourth day to 25,940",
+    "intro": "Chip shares fell sharply in the US on Tuesday after Congress passed tighter export rules for AI chips and S&P Global Ratings lowered Nvidia’s credit rating, while the DAX still edged up in thin pre-Christmas trading. Today is the last Xetra session before the holidays, and US inflation data (PCE) at 14:30 German time is the main event.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "25,939.93",
+        "change": "+0.59%",
+        "asOf": "Xetra close Tue 22 Dec (fourth gain in a row)",
+        "source": {
+          "label": "dpa-AFX via finanzen.net: Aktien Frankfurt Schluss (22 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-16129684"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "30,832.00",
+        "change": "+0.75%",
+        "asOf": "Xetra close Tue 22 Dec",
+        "source": {
+          "label": "dpa-AFX via finanzen.net: Aktien Frankfurt Schluss (22 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-16129684"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "not available",
+        "change": "+0.21%",
+        "asOf": "Close Tue 22 Dec (index level not verified)",
+        "source": {
+          "label": "dpa-AFX via finanzen.net: Aktien Frankfurt Schluss (22 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-16129684"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,318.07",
+        "change": "−0.42%",
+        "asOf": "Close Tue 22 Dec (ends four-day winning streak)",
+        "source": {
+          "label": "Economies.com: Wall Street ends lower as chip stocks slide (22 Dec)",
+          "url": "https://www.economies.com/stocks/news/wall-street-ends-lower-as-chip-stocks-slide-and-inflation-concerns-mount-51310"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,745.98",
+        "change": "−1.08%",
+        "asOf": "Close Tue 22 Dec",
+        "source": {
+          "label": "Economies.com: Wall Street ends lower as chip stocks slide (22 Dec)",
+          "url": "https://www.economies.com/stocks/news/wall-street-ends-lower-as-chip-stocks-slide-and-inflation-concerns-mount-51310"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,781.23",
+        "change": "−0.04%",
+        "asOf": "Close Tue 22 Dec",
+        "source": {
+          "label": "Economies.com: Wall Street ends lower as chip stocks slide (22 Dec)",
+          "url": "https://www.economies.com/stocks/news/wall-street-ends-lower-as-chip-stocks-slide-and-inflation-concerns-mount-51310"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "not available",
+        "change": "−0.7%",
+        "asOf": "Tue 22 Dec Asian session (level not verified; Wednesday session not checked)",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Börsentag auf einen Blick (22 Dec)",
+          "url": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-dax-gewinnserie-setzt-12249032"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0698",
+        "change": "−0.1%",
+        "asOf": "Tue 22 Dec, around the European close (finanzen.net)",
+        "source": {
+          "label": "dpa-AFX via finanzen.net: Aktien Frankfurt Schluss (22 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-16129684"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,595 USD",
+        "change": "−0.6%",
+        "asOf": "Tue 22 Dec, late US afternoon (spot)",
+        "source": {
+          "label": "Eurasia Business News: Stock market today, 22 Dec",
+          "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "93.90 USD",
+        "change": "+3.7%",
+        "asOf": "Settlement Tue 22 Dec (February contract)",
+        "source": {
+          "label": "Eurasia Business News: Stock market today, 22 Dec",
+          "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "about 45,000 USD",
+        "change": "about −2%",
+        "asOf": "Tue 22 Dec, early US trading (range 44,760–45,350)",
+        "source": {
+          "label": "Eurasia Business News: Stock market today, 22 Dec",
+          "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "3.23%",
+        "change": "not available",
+        "asOf": "Tue 22 Dec (dpa-AFX)",
+        "source": {
+          "label": "dpa-AFX via finanzen.net: Deutsche Anleihen (22 Dec)",
+          "url": "https://www.finanzen.net/nachricht/anleihen/deutsche-anleihen-kursverluste-freundliche-aktienmaerkte-belasten-16129642"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "about 5.01%",
+        "change": "not available",
+        "asOf": "Tue 22 Dec",
+        "source": {
+          "label": "Eurasia Business News: Stock market today, 22 Dec",
+          "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Wall Street snaps four-day winning streak as chip stocks slide",
+        "summary": "The S&P 500 fell 0.42% to 7,318.07 and the Nasdaq Composite lost 1.08% to 24,745.98, while the Dow was almost flat (−0.04% to 49,781.23). Semiconductor shares led the decline: AMD dropped 5.8%, Broadcom 2.7% and Nvidia 4.6%. The 10-year Treasury yield rose above 5%, and the Conference Board’s December consumer-confidence index fell to 92.2 from a revised 102.4 in November, far below the roughly 102 that was expected.",
+        "whyItMatters": "A few large chip and AI companies carry a lot of weight in US indices, so a sharp fall in that group can move the whole market even when most other stocks are steady.",
+        "sources": [
+          {
+            "label": "Economies.com: Wall Street ends lower as chip stocks slide (22 Dec)",
+            "url": "https://www.economies.com/stocks/news/wall-street-ends-lower-as-chip-stocks-slide-and-inflation-concerns-mount-51310"
+          },
+          {
+            "label": "Eurasia Business News: Stock market today, 22 Dec",
+            "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+          }
+        ]
+      },
+      {
+        "title": "S&P Global Ratings lowers Nvidia’s credit rating one notch",
+        "summary": "S&P cut Nvidia’s long-term issuer credit rating from AA to AA− with a negative outlook on Tuesday, citing governance concerns. It pointed to material weaknesses in internal controls that Nvidia has disclosed, a review of some shipments of controlled products to Taiwan, and federal and state investigations into export compliance. Nvidia has said the weaknesses did not cause financial misstatements, and no violation has been established. S&P had put the rating on CreditWatch negative on 25 November; Nvidia shares fell more than 4% on the day.",
+        "whyItMatters": "A credit rating is a view on a company’s ability to repay debt, not on its share price; Nvidia still has a very high rating. The step matters mainly as a signal that governance and export-compliance questions are being taken seriously by rating agencies.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: S&P cuts Nvidia credit rating, negative outlook (22 Dec)",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html"
+          },
+          {
+            "label": "Economies.com: Wall Street ends lower as chip stocks slide (22 Dec)",
+            "url": "https://www.economies.com/stocks/news/wall-street-ends-lower-as-chip-stocks-slide-and-inflation-concerns-mount-51310"
+          }
+        ]
+      },
+      {
+        "title": "US Congress sends chip export-control package to the President",
+        "summary": "The House passed the package 331–0 on Monday 21 December, a day after the Senate approved it. It combines three bills: one giving Congress more say over chip sales to China, one requiring location safeguards on advanced chips sold abroad, and the MATCH Act, which would require foreign companies to curb sales of chip-making machinery to China or face US export controls. The bill now goes to President Trump and is reported to have enough support to withstand a veto. China has reportedly threatened retaliation.",
+        "whyItMatters": "Chip-equipment makers outside the US, such as ASML, could be affected by the MATCH Act, so export policy is a key uncertainty for European technology shares.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: House unanimously passes export control legislation (21 Dec)",
+            "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+          },
+          {
+            "label": "Eurasia Business News: Stock market today, 22 Dec",
+            "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+          }
+        ]
+      },
+      {
+        "title": "DAX rises for a fourth day despite weak chip shares",
+        "summary": "The DAX closed 0.59% higher at 25,939.93, about 6% up for the year and just short of its highest level since mid-November; the MDAX gained 0.75%. Bayer rose 1.5% and carmakers Mercedes-Benz, Volkswagen and BMW were among the stronger index members, while Infineon fell 2.3% as the worst DAX performer. In the SDAX, PVA Tepla fell 4.4% after saying it will miss its own profit targets this year. Analysts quoted by dpa-AFX spoke of a classic Christmas rally, but also of lingering doubts about whether heavy AI investment will pay off.",
+        "whyItMatters": "Rallies in the days before Christmas happen on low trading volume, so they say little about how markets will behave in January.",
+        "sources": [
+          {
+            "label": "dpa-AFX via finanzen.net: Aktien Frankfurt Schluss (22 Dec)",
+            "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-16129684"
+          },
+          {
+            "label": "dpa-AFX via ARIVA: Aktien Frankfurt Ausblick (22 Dec)",
+            "url": "https://www.ariva.de/news/aktien-frankfurt-ausblick-weitere-gewinne-vor-weihnachten-12249068"
+          }
+        ]
+      },
+      {
+        "title": "Oil jumps on Gulf tanker attacks; yields rise ahead of US inflation data",
+        "summary": "Brent crude settled 3.7% higher at 93.90 US dollars, which traders linked to attacks on tankers in the Gulf region, and the 10-year US Treasury yield stayed above 5%. German 10-year Bund yields rose to 3.23% as bond prices fell. Today at 14:30 German time the US publishes November PCE inflation: forecasts cited by investingLive point to headline inflation of about 3.7% and core inflation of 3.2–3.3% for the year, after the Fed raised rates to 4.00–4.25% on 9 December.",
+        "whyItMatters": "Higher oil prices and bond yields can keep inflation worries alive and weigh on richly valued shares, so today’s PCE figures may shape expectations for further Fed rate rises.",
+        "sources": [
+          {
+            "label": "dpa-AFX via finanzen.net: Deutsche Anleihen (22 Dec)",
+            "url": "https://www.finanzen.net/nachricht/anleihen/deutsche-anleihen-kursverluste-freundliche-aktienmaerkte-belasten-16129642"
+          },
+          {
+            "label": "investingLive: US PCE preview (Nov data)",
+            "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
+          },
+          {
+            "label": "Eurasia Business News: Stock market today, 22 Dec",
+            "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "−4.6% to $134.93 (US close Tue 22 Dec)",
+        "note": "S&P cut the credit rating to AA− with a negative outlook and the chip export package passed Congress; shares rose about 1% in extended trading according to Economies.com.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: S&P cuts Nvidia credit rating, negative outlook (22 Dec)",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html"
+          },
+          {
+            "label": "Economies.com: Wall Street ends lower as chip stocks slide (22 Dec)",
+            "url": "https://www.economies.com/stocks/news/wall-street-ends-lower-as-chip-stocks-slide-and-inflation-concerns-mount-51310"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "Named in headlines about US export controls putting ASML and Nvidia under pressure; the MATCH Act targets chip-equipment sales to China, and the Dutch government had said on 4 December it opposes it (JPMorgan estimated at the time about 10% lower 2028 revenue if it takes effect). No share price verified.",
+        "sources": [
+          {
+            "label": "dpa-AFX via ARIVA: Aktien Frankfurt Ausblick (22 Dec)",
+            "url": "https://www.ariva.de/news/aktien-frankfurt-ausblick-weitere-gewinne-vor-weihnachten-12249068"
+          },
+          {
+            "label": "Börse Express: ASML – Netherlands rejects MATCH Act (4 Dec)",
+            "url": "https://www.boerse-express.com/news/articles/asml-aktie-niederlande-lehnen-match-act-ab-969324"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "No significant news"
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "note": "No significant news; the Nasdaq Composite fell 1.08% on Tuesday."
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news; the fund holds many US technology companies, so Tuesday’s chip sell-off is relevant to it."
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-23",
+        "time": "14:30",
+        "event": "US PCE price index and personal income/spending (November), Q3 GDP (third estimate), durable goods orders",
+        "why": "PCE is the Fed’s preferred inflation gauge and shapes expectations for rate decisions."
+      },
+      {
+        "date": "2026-12-23",
+        "time": "16:00",
+        "event": "US new home sales, November",
+        "why": "A check on how higher interest rates affect housing."
+      },
+      {
+        "date": "2026-12-23",
+        "time": "",
+        "event": "Last Xetra trading day before Christmas",
+        "why": "Xetra is closed on 24 and 25 December."
+      },
+      {
+        "date": "2026-12-24",
+        "time": "19:00",
+        "event": "Xetra closed; NYSE and Nasdaq close early (1 pm New York)",
+        "why": "Thin trading can make prices jumpy."
+      },
+      {
+        "date": "2026-12-25",
+        "time": "",
+        "event": "Christmas Day: Xetra and US markets closed",
+        "why": "No trading in Frankfurt or New York."
+      },
+      {
+        "date": "2026-12-28",
+        "time": "",
+        "event": "First full US trading session after Christmas; Xetra open",
+        "why": "Trading volumes usually stay low until the new year."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "20:00",
+        "event": "Fed minutes of the 8–9 December meeting; last Xetra trading day of 2026 (closes 14:00)",
+        "why": "The minutes show how divided officials were on further rate hikes."
+      },
+      {
+        "date": "2027-01-04",
+        "time": "",
+        "event": "First Xetra trading day of 2027",
+        "why": "Xetra is closed on 31 December and 1 January."
+      }
+    ],
+    "learn": {
+      "term": "Concentration risk (index concentration)",
+      "explanation": "Concentration risk means that a large share of an investment depends on a few companies or one theme. Broad stock indices can be concentrated too: in the US, a handful of AI and chip companies make up a big part of the Nasdaq and S&P 500. On Tuesday, falling chip shares pulled the Nasdaq down 1.08% even though the Dow was almost unchanged. For a long-term investor in a world-wide ETF, it is worth checking the fund’s largest holdings and what share they make up."
+    }
+  },
+  {
     "date": "2026-12-22",
     "headline": "DAX rises 1.26% to 25,787 as a thin-volume Christmas rally starts; Wall Street gains for a fourth day while US yields sit above 5%",
     "intro": "European and US shares rose again on Monday, helped by a recovery in technology stocks and quiet pre-holiday trading. Attention now turns to US inflation data (PCE) on Wednesday, the last Xetra session before Christmas.",
