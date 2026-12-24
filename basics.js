@@ -1,6 +1,6 @@
 // Market Briefing – basics. The daily task only adds glossary terms.
 window.MARKET_BRIEFING_BASICS = {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "principles": [
     {"title": "Not investment advice", "text": "The briefing explains what happened and why it may matter. It never tells you what to buy or sell."},
     {"title": "Prices are not live", "text": "Every number has a timestamp and may be out of date. Always check the current price with your bank or broker before deciding anything."},
@@ -159,6 +159,7 @@ window.MARKET_BRIEFING_BASICS = {
     }
   },
   "glossary": [
+    {"term":"Takeover premium","def":"The extra amount a bidder offers above the target company's recent share price to win shareholders over, usually shown as a percentage.","added":"2026-12-24"},
     {"term":"Concentration risk","def":"The risk that a large part of an investment depends on a few companies, sectors or themes, so one setback in that area moves the whole portfolio or index.","added":"2026-12-23"},
     {"term":"Negative outlook (credit rating)","def":"A rating agency\u2019s signal that a company\u2019s credit rating is more likely to be lowered than raised over the coming months to years.","added":"2026-12-23"},
     {"term":"Trading volume","def":"The number of shares traded in a given period. Low volume, as before holidays, can make prices move more sharply on small orders.","added":"2026-12-22"},

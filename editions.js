@@ -1,6 +1,351 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-24",
+    "headline": "DAX closes the last pre-Christmas session up 1.41% at 26,305.62 and Wall Street rebounds, with the Dow back above 50,000, despite US inflation at a three-year high",
+    "intro": "Shares rose broadly on Wednesday: the DAX gained for a fifth day in a row and US indices recovered after the previous day's chip sell-off, even though US core inflation reached its highest level since 2023. Today, Christmas Eve, Xetra is closed, US markets close early at 19:00 German time, and trading resumes in Frankfurt on Monday 28 December.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "26,305.62",
+        "change": "+1.41%",
+        "asOf": "Xetra close Wed 23 Dec (fifth gain in a row; 39 of 40 members rose)",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (23 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "31,218.59",
+        "change": "+1.25%",
+        "asOf": "Xetra close Wed 23 Dec",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (23 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,241.50",
+        "change": "+1.11%",
+        "asOf": "Close Wed 23 Dec",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Europa Schluss (23 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-aufwaerts-normales-12250809"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,378.44",
+        "change": "+0.82%",
+        "asOf": "Close Wed 23 Dec",
+        "source": {
+          "label": "Yahoo Finance: Dow closes above 50,000 (23 Dec)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "25,028.96",
+        "change": "+1.14%",
+        "asOf": "Close Wed 23 Dec",
+        "source": {
+          "label": "Yahoo Finance: Dow closes above 50,000 (23 Dec)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,106.46",
+        "change": "+0.65%",
+        "asOf": "Close Wed 23 Dec (first close above 50,000 since 9 Dec)",
+        "source": {
+          "label": "Yahoo Finance: Dow closes above 50,000 (23 Dec)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "60,584.13",
+        "change": "+0.6%",
+        "asOf": "Thu 24 Dec, Tokyo session (AFP report at 06:26 CET)",
+        "source": {
+          "label": "AFP via Kuwait Times: Asian stocks track Wall Street higher (24 Dec)",
+          "url": "https://kuwaittimes.com/article/56095/business/asian-stocks-track-wall-street-higher-as-tech-rebounds/"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0676",
+        "change": "−0.3%",
+        "asOf": "Wed 23 Dec, around the European close (finanzen.net ticker)",
+        "source": {
+          "label": "finanzen.net: Aktien Frankfurt Schluss, quote ticker (23 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-in-richtung-rekordhoch-16131510"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,608 USD",
+        "change": "+0.2%",
+        "asOf": "Wed 23 Dec, finanzen.net ticker (not an official fixing)",
+        "source": {
+          "label": "finanzen.net: Aktien Frankfurt Schluss, quote ticker (23 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-in-richtung-rekordhoch-16131510"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "below 93 USD",
+        "change": "about −2.7%",
+        "asOf": "Wed 23 Dec, intraday reports (no official settlement found)",
+        "source": {
+          "label": "Trading Economics: Brent slips as Trump rules out immediate Iran strike (23 Dec)",
+          "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/612007"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "about 44,074 USD",
+        "change": "−1.6%",
+        "asOf": "Wed 23 Dec, finanzen.net ticker (24-hour quote)",
+        "source": {
+          "label": "finanzen.net: Aktien Frankfurt Schluss, quote ticker (23 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-in-richtung-rekordhoch-16131510"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "3.26%",
+        "change": "not available",
+        "asOf": "Wed 23 Dec (dpa-AFX)",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Deutsche Anleihen (23 Dec)",
+          "url": "https://www.ariva.de/news/deutsche-anleihen-leichte-kursverluste-12250774"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "5.03%",
+        "change": "+0.02 pt",
+        "asOf": "Wed 23 Dec (ticker shown by Yahoo Finance)",
+        "source": {
+          "label": "Yahoo Finance: Dow closes above 50,000 (23 Dec)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Wall Street rebounds and the Dow closes above 50,000 as chip shares recover",
+        "summary": "US stocks rose on Wednesday: the Dow gained 0.65% to 50,106.46, the S&P 500 0.82% to 7,378.44 and the Nasdaq Composite 1.14% to 25,028.96. Nvidia rose about 4.4% and recovered most of the previous day's drop, and Broadcom added 2.8%. Treasury Secretary Scott Bessent also said the US and China agreed to extend their trade truce by six months, from 10 January to 10 July 2027. Markets close early today and stay shut on Christmas Day.",
+        "whyItMatters": "The rebound shows how quickly chip shares can swing on policy headlines. The truce extension removes one near-term trade risk, but the chip bill below is still unresolved.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: Dow closes above 50,000 (23 Dec)",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+          }
+        ]
+      },
+      {
+        "title": "US inflation reaches a three-year high, but markets take it in stride",
+        "summary": "The US PCE price index, the Fed's preferred inflation measure, rose 3.8% year on year in November. Core PCE, which excludes food and energy, rose 3.4%, the highest since late 2023, although the monthly core rise of 0.2% was slower than in October. Third-quarter growth was confirmed at a 4.3% annual rate. According to CME FedWatch figures cited by media, traders see about an 83% chance of another quarter-point Fed hike in January, after the Fed raised its target range to 4.00–4.25% on 9 December.",
+        "whyItMatters": "Persistent inflation keeps rate-hike expectations alive, which tends to support yields and can weigh on valuations of growth stocks. Stocks rising anyway suggests investors focused on solid growth and the slower monthly core reading.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: Dow closes above 50,000 (23 Dec)",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+          },
+          {
+            "label": "Free Malaysia Today: US stocks rise despite high inflation (24 Dec)",
+            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/24/us-stocks-rise-stoking-santa-claus-rally-hopes-despite-high-inflation"
+          }
+        ]
+      },
+      {
+        "title": "DAX rises for a fifth day to 26,305.62, led by cyclical shares and defence",
+        "summary": "The DAX closed 1.41% higher, or 365.69 points, with 39 of its 40 members up; only Zalando fell, by 0.26%. Rheinmetall led with +3.56%, followed by Siemens Energy (+3.12%), BMW (+2.28%), Heidelberg Materials (+2.14%) and Commerzbank (+2.01%). The index is up about 6.2% from its 16 December low and less than 700 points below its mid-November record. dpa-AFX said banks, construction and carmakers led, and quoted a CMC Markets analyst describing the economy as surprisingly robust.",
+        "whyItMatters": "A broad rally on thin pre-holiday volume can reverse quickly when full volume returns, so the moves are best read as a mood indicator rather than a trend signal.",
+        "sources": [
+          {
+            "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (23 Dec)",
+            "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+          },
+          {
+            "label": "Aktiencheck: DAX Check am Abend (23 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-siemens-energy-und-bmw-vorn-zalando-qiagen-und"
+          }
+        ]
+      },
+      {
+        "title": "Chip export bill still awaits Trump's decision after Nvidia's rebound",
+        "summary": "Congress passed the Export Controls Modernization Act of 2026 (House vote 331–0 after unanimous Senate approval). It would require licences for Nvidia's most advanced chips to be denied for China, tighten rules on chip smuggling, and push allies to align their chipmaking-equipment export limits within 150 days. Trump has not said whether he will sign it; reports say he wants the curbs limited to the top-tier chips. On Tuesday the Philadelphia Semiconductor Index fell 5.6% and Nvidia fell 4.6%, before Nvidia recovered on Wednesday.",
+        "whyItMatters": "The bill could affect chipmakers and equipment suppliers such as ASML that sell to China, and the uncertainty about signature or veto keeps chip shares volatile.",
+        "sources": [
+          {
+            "label": "Fortune: Nvidia's $300 billion day meets a 331–0 vote (22 Dec)",
+            "url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/"
+          },
+          {
+            "label": "Yahoo Finance: Dow closes above 50,000 (23 Dec)",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+          }
+        ]
+      },
+      {
+        "title": "Oil falls after Trump says no immediate plans for new Iran strikes",
+        "summary": "Brent slipped below 93 US dollars a barrel on Wednesday, ending a five-day rally, after Trump said there were no immediate plans for further strikes on Iran. Quartz reported falls of about 2.7% for Brent and 2.8% for WTI. Shipping risks remain high: Iran claimed four tankers caught fire in the Strait of Hormuz, and more vessel attacks were reported near the UAE and Iraqi waters. Brent is still up more than 50% this year.",
+        "whyItMatters": "Oil prices feed into inflation and central bank expectations, which is why this week's energy swings matter for bond yields and consumer-related shares.",
+        "sources": [
+          {
+            "label": "Trading Economics: Brent slips as Trump rules out immediate Iran strike (23 Dec)",
+            "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/612007"
+          },
+          {
+            "label": "Quartz: Oil prices fall nearly 3% (23 Dec)",
+            "url": "https://qz.com/oil-prices-fall-trump-no-immediate-iran-strike-122326"
+          }
+        ]
+      },
+      {
+        "title": "Imperial Brands shares jump as Altria and Japan Tobacco raise their offer",
+        "summary": "Imperial Brands rose 6.7% to 3,657 pence in London on Wednesday after dpa-AFX reported that Altria and Japan Tobacco raised their final offer to 4,000 pence per share in cash. On 21 December the bidders had proposed £38.50 per share, about £29.1bn in total, which was a 27.1% premium to the 25 November close, according to StockAnalysis. That report named 24 December as the deadline to make a firm offer or walk away; it was published before the latest raise, so the date may have changed.",
+        "whyItMatters": "Large takeover bids can lift a share price towards the offer, while the risk remains that no firm offer follows. The gap between price and offer shows how uncertain the market is.",
+        "sources": [
+          {
+            "label": "dpa-AFX via ARIVA: Aktien Europa Schluss (23 Dec)",
+            "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-aufwaerts-normales-12250809"
+          },
+          {
+            "label": "StockAnalysis: Altria and Japan Tobacco make 4th offer for Imperial Brands",
+            "url": "https://stockanalysis.com/news/altria-japan-tobacco-fourth-imperial-brands-bid/"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "+4.36% to $140.81 (US close Wed 23 Dec)",
+        "note": "Shares recovered most of Tuesday's drop after the S&P rating cut and the chip bill; the bill still awaits Trump's signature.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: Dow rises as Nvidia rebounds (23 Dec)",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+          },
+          {
+            "label": "Fortune (22 Dec)",
+            "url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "The US chip bill would push allies, including the Netherlands, to align export limits on chipmaking equipment, and the Dutch prime minister criticised it to Trump, according to a 21 December report. ASML fell 1.9% in Tradegate trading on 21 December; no later price verified.",
+        "sources": [
+          {
+            "label": "Börse Global: ASML Aktie – China-Bremse im US-Kongress (21 Dec)",
+            "url": "https://www.boerse-global.de/asml-aktie-china-bremse-liegt-im-us-kongress/852168"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "No significant news"
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-24",
+        "time": "",
+        "event": "Xetra and Frankfurt closed (Christmas Eve); Zurich, Vienna and Rome also closed",
+        "why": "No DAX trading today; shortened sessions in London (13:30), Paris (14:05) and New York."
+      },
+      {
+        "date": "2026-12-24",
+        "time": "14:30",
+        "event": "US weekly initial jobless claims",
+        "why": "A regular gauge of the US labour market, which feeds into Fed rate expectations."
+      },
+      {
+        "date": "2026-12-24",
+        "time": "15:30–19:00",
+        "event": "NYSE and Nasdaq shortened session",
+        "why": "US stocks close early; the US bond market closes at 20:00."
+      },
+      {
+        "date": "2026-12-25",
+        "time": "",
+        "event": "Christmas Day: exchanges closed (US and Germany)",
+        "why": "No trading in Frankfurt or New York."
+      },
+      {
+        "date": "2026-12-28",
+        "time": "",
+        "event": "Xetra reopens (regular session); UK markets closed",
+        "why": "First DAX session after the holidays."
+      },
+      {
+        "date": "2026-12-28",
+        "time": "16:30",
+        "event": "US Dallas Fed manufacturing index (December)",
+        "why": "A regional survey of factory activity."
+      },
+      {
+        "date": "2026-12-29",
+        "time": "15:00",
+        "event": "US FHFA house price index (October)",
+        "why": "Shows how housing prices respond to high interest rates."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "14:00",
+        "event": "Xetra closing auction (early close of the year's last full session)",
+        "why": "Last Xetra session of 2026 as 31 December is closed."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "20:00",
+        "event": "Minutes of the Fed meeting of 9 December",
+        "why": "May show how firmly officials back further rate hikes."
+      },
+      {
+        "date": "2026-12-31",
+        "time": "",
+        "event": "Xetra closed (New Year's Eve); US markets open",
+        "why": "Frankfurt resumes trading in 2027."
+      }
+    ],
+    "learn": {
+      "term": "Takeover premium",
+      "explanation": "A takeover premium is the extra amount a bidder offers above a company's recent share price to persuade shareholders to sell. In the Imperial Brands case, the £38.50 proposal of 21 December was reported as 27.1% above the share price on 25 November, before the offer period began. The share price usually rises towards the offer but stays below it if investors doubt that a deal will be completed. For an investor, a premium shows what a buyer thinks the company is worth, not what the shares will do next."
+    }
+  },
+  {
     "date": "2026-12-23",
     "headline": "Nvidia credit-rating cut and US chip curbs end Wall Street’s four-day rally while the DAX gains for a fourth day to 25,940",
     "intro": "Chip shares fell sharply in the US on Tuesday after Congress passed tighter export rules for AI chips and S&P Global Ratings lowered Nvidia’s credit rating, while the DAX still edged up in thin pre-Christmas trading. Today is the last Xetra session before the holidays, and US inflation data (PCE) at 14:30 German time is the main event.",
