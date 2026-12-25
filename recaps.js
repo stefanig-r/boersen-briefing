@@ -2,6 +2,108 @@
 window.MARKET_BRIEFING_RECAPS = [
   {
     "type": "week",
+    "id": "2026-W52",
+    "label": "Week 52 · 21–25 December 2026",
+    "headline": "Pre-Christmas rally lifts the DAX and Wall Street despite higher US inflation and chip-policy swings",
+    "summary": "From Friday 18 December's close to the last session before the holiday, the DAX gained 3.30% (to Wednesday 23 December), the Dow 1.95%, the S&P 500 1.78% and the Nasdaq Composite 1.20% (to Thursday 24 December). Inflation data, the chip-export bill and the US–China truce extension shaped the week. Xetra was closed on 24 and 25 December and US markets shut today.",
+    "performance": [
+      {
+        "name": "DAX (Fri 18 Dec to Wed 23 Dec)",
+        "weekChange": "+3.30%"
+      },
+      {
+        "name": "S&P 500 (Fri 18 Dec to Thu 24 Dec)",
+        "weekChange": "+1.78%"
+      },
+      {
+        "name": "Nasdaq Composite (Fri 18 Dec to Thu 24 Dec)",
+        "weekChange": "+1.20%"
+      },
+      {
+        "name": "Dow Jones (Fri 18 Dec to Thu 24 Dec)",
+        "weekChange": "+1.95%"
+      }
+    ],
+    "top": [
+      {
+        "title": "DAX rallies for five days",
+        "text": "The DAX closed Wednesday at 26,305.62, up 1.41% on the day, with 39 of 40 members higher. That compares with 25,464.88 on Friday 18 December.",
+        "sources": [
+          {
+            "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (23 Dec)",
+            "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+          },
+          {
+            "label": "aktiencheck.de: DAX Analyse des Tages (18 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-18"
+          }
+        ]
+      },
+      {
+        "title": "US inflation at a three-year high",
+        "text": "PCE inflation was 3.8% year on year in November, and markets now expect at least two Fed hikes in 2027, according to AP. Fed minutes follow on 30 December.",
+        "sources": [
+          {
+            "label": "AP via Korea Times: Wall Street drifts higher (23 Dec)",
+            "url": "https://koreatimes.co.kr/world/20261224/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week"
+          },
+          {
+            "label": "Yahoo Finance: Dow closes above 50,000 (23 Dec)",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+          }
+        ]
+      },
+      {
+        "title": "Chip export bill awaits Trump",
+        "text": "Congress passed the bill unanimously; Trump said 'we'll see'. Chip shares swung sharply, with Nvidia falling 4.6% on Tuesday and rebounding on Wednesday.",
+        "sources": [
+          {
+            "label": "ABC7: Trump noncommittal on signing chip export control bill",
+            "url": "https://abc7.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/"
+          },
+          {
+            "label": "Yahoo Finance: Dow closes above 50,000 (23 Dec)",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+          }
+        ]
+      },
+      {
+        "title": "US–China trade truce extended to 10 July 2027",
+        "text": "The truce was extended by six months, and Wall Street rose on Christmas Eve. Beijing is reportedly weighing rare-earth export controls if the chip bill is signed.",
+        "sources": [
+          {
+            "label": "The Company Chronicle: Stocks end the Christmas Eve half-day higher (24 Dec)",
+            "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+          },
+          {
+            "label": "Yahoo Finance: Dow closes above 50,000 (23 Dec)",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+          }
+        ]
+      },
+      {
+        "title": "Imperial Brands bid reaches £40 a share",
+        "text": "Altria and Japan Tobacco raised their offer to £40 per share, valuing Imperial at about £30.2bn. The board is minded to recommend it, and the firm-offer deadline is now 15 January 2027.",
+        "sources": [
+          {
+            "label": "StockAnalysis: Imperial Brands board minded to back Altria offer (24 Dec)",
+            "url": "https://stockanalysis.com/news/imperial-brands-board-minded-back-altria-offer/"
+          },
+          {
+            "label": "Irish News: Tobacco rivals make fifth and final £30bn bid (23 Dec)",
+            "url": "https://www.irishnews.com/news/uk/tobacco-rivals-make-fifth-and-final-30bn-takeover-bid-for-imperial-brands-LR6JYKWAUFNKPBT4NCKF3RAIVA/"
+          }
+        ]
+      }
+    ],
+    "outlook": [
+      "Fed minutes from the 8–9 December meeting on 30 December at 20:00 German time.",
+      "German exchanges are closed on 31 December and 1 January; the US also closes on 1 January, when a 50% US tariff on Canadian autos and steel takes effect.",
+      "Trump's decision on the chip-export bill and the Imperial Brands firm-offer deadline on 15 January."
+    ]
+  },
+  {
+    "type": "week",
     "id": "2026-W51",
     "label": "Week 51 · 14–18 December 2026",
     "headline": "Central banks keep raising rates, while a late chip-led rally lifts Wall Street and leaves the DAX slightly lower",

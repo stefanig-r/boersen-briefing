@@ -1,6 +1,339 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-25",
+    "headline": "Wall Street ends Christmas Eve higher on the extended US–China trade truce, and Imperial Brands' board signals support for a £40 bid; Xetra and most exchanges are closed today",
+    "intro": "US stocks closed a shortened Christmas Eve session higher, with the Dow at 50,539.15, while Frankfurt and most other exchanges were shut. Today, Christmas Day, Xetra and the US exchanges are closed, so the next DAX session is Monday 28 December.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "26,305.62",
+        "change": "+1.41%",
+        "asOf": "Xetra close Wed 23 Dec (last close; Xetra closed 24 and 25 Dec)",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (23 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "31,218.59",
+        "change": "+1.25%",
+        "asOf": "Xetra close Wed 23 Dec (last close)",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (23 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,241.50",
+        "change": "+1.11%",
+        "asOf": "Close Wed 23 Dec (last close)",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Europa Schluss (23 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-aufwaerts-normales-12250809"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,430.93",
+        "change": "+0.7%",
+        "asOf": "Close Thu 24 Dec (shortened session, ended 19:00 German time)",
+        "source": {
+          "label": "The Company Chronicle: Stocks end the Christmas Eve half-day higher (24 Dec)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "25,187.15",
+        "change": "+0.6%",
+        "asOf": "Close Thu 24 Dec (shortened session)",
+        "source": {
+          "label": "The Company Chronicle: Stocks end the Christmas Eve half-day higher (24 Dec)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,539.15",
+        "change": "+0.9%",
+        "asOf": "Close Thu 24 Dec (shortened session; +432.69 points)",
+        "source": {
+          "label": "The Company Chronicle: Stocks end the Christmas Eve half-day higher (24 Dec)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "No verified close for 24 Dec found; Tokyo trades today",
+        "source": {
+          "label": "finanznachrichten.de: Tagesvorschau 24–28 Dec 2026",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70460308-tagesvorschau-donnerstag-24-dezember-bis-montag-28-dezember-2026-015.htm"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0670",
+        "change": "not available",
+        "asOf": "Wed 23 Dec, 21:07 CET (finanzen.at article text)",
+        "source": {
+          "label": "finanzen.at: Vor Weihnachten Eurokurs ohne klare Richtung (23 Dec)",
+          "url": "https://www.finanzen.at/nachrichten/devisen/vor-weihnachten-eurokurs-ohne-klare-richtung-1036851444"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "3,646.70 USD",
+        "change": "+0.78%",
+        "asOf": "Thu 24 Dec, as reported by Motley Fool at 16:37 EST",
+        "source": {
+          "label": "Motley Fool: Stock Market Today, 24 Dec",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "88.13 USD",
+        "change": "−3.5%",
+        "asOf": "Wed 23 Dec, AP report during US session (no 24 Dec settlement found)",
+        "source": {
+          "label": "AP via Korea Times: Wall Street drifts higher (23 Dec)",
+          "url": "https://koreatimes.co.kr/world/20261224/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "about 44,074 USD",
+        "change": "−1.6%",
+        "asOf": "Wed 23 Dec, finanzen.net ticker (no 24 Dec quote verified)",
+        "source": {
+          "label": "finanzen.net: Aktien Frankfurt Schluss, quote ticker (23 Dec)",
+          "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-in-richtung-rekordhoch-16131510"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "3.26%",
+        "change": "not available",
+        "asOf": "Wed 23 Dec (dpa-AFX; no later figure found)",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Deutsche Anleihen (23 Dec)",
+          "url": "https://www.ariva.de/news/deutsche-anleihen-leichte-kursverluste-12250774"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "5.03%",
+        "change": "+0.01 pt (from 5.02%, 23 Dec AP)",
+        "asOf": "Thu 24 Dec afternoon (late-session Yahoo Finance quote, not the official Treasury rate)",
+        "source": {
+          "label": "The Company Chronicle: Stocks end the Christmas Eve half-day higher (24 Dec)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Wall Street closes the Christmas Eve half-day higher as the US–China trade truce is extended",
+        "summary": "On Thursday the Dow rose 0.9% to 50,539.15, the S&P 500 0.7% to 7,430.93 and the Nasdaq Composite 0.6% to 25,187.15 in a session that ended early. Media reports linked the gains to the six-month extension of the US–China trade truce, from 10 January to 10 July 2027, and to renewed optimism about AI. One report said Beijing is reportedly weighing rare-earth export controls if President Trump signs the chip-export bill. US markets stay shut today.",
+        "whyItMatters": "A longer truce lowers one near-term trade risk, but the possible chip-bill response from China shows the calm could be tested quickly. Thin holiday trading also means moves may not carry over once volumes return.",
+        "sources": [
+          {
+            "label": "The Company Chronicle: Stocks end the Christmas Eve half-day higher (24 Dec)",
+            "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+          },
+          {
+            "label": "Motley Fool: Stock Market Today, 24 Dec",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+          }
+        ]
+      },
+      {
+        "title": "Imperial Brands' board is 'minded to recommend' the £40-a-share bid; deadline moved to 15 January",
+        "summary": "On Thursday Imperial Brands said its board would unanimously be minded to recommend Altria and Japan Tobacco's cash offer of £40 per share, valuing the company at about £30.2bn, if a firm offer is made. The board had rejected four earlier proposals and still wants stronger commitments on regulatory approval and risk-sharing. The UK Takeover Panel moved the deadline for a firm offer or a walk-away from 24 December to 15 January 2027. Shares were reported up 4.8% at £38.34 in early London trading, about 4% below the offer price.",
+        "whyItMatters": "The gap between the share price and the cash offer reflects the chance that no firm offer follows. Such large consumer-goods deals can also draw regulatory review, which is why the remaining conditions matter.",
+        "sources": [
+          {
+            "label": "StockAnalysis: Imperial Brands board minded to back Altria offer (24 Dec)",
+            "url": "https://stockanalysis.com/news/imperial-brands-board-minded-back-altria-offer/"
+          },
+          {
+            "label": "Irish News: Tobacco rivals make fifth and final £30bn bid (23 Dec)",
+            "url": "https://www.irishnews.com/news/uk/tobacco-rivals-make-fifth-and-final-30bn-takeover-bid-for-imperial-brands-LR6JYKWAUFNKPBT4NCKF3RAIVA/"
+          }
+        ]
+      },
+      {
+        "title": "Chip export bill: Trump says 'we'll see' on signing",
+        "summary": "Congress passed the Export Controls Modernization Act of 2026 unanimously in the Senate and 331–0 in the House. Asked whether he will sign it, Trump was noncommittal and said 'we'll see', according to ABC. Reuters-based explainers note that he can sign, veto or let it become law without a signature. The bill would tighten licensing for advanced chips going to China and press allies to align limits on chipmaking equipment.",
+        "whyItMatters": "The decision could affect chipmakers such as Nvidia and equipment suppliers such as ASML, and it keeps chip shares exposed to policy headlines in the coming days.",
+        "sources": [
+          {
+            "label": "ABC7: Trump noncommittal on signing chip export control bill",
+            "url": "https://abc7.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/"
+          },
+          {
+            "label": "Devdiscourse (Reuters explainer): Trump must sign, veto or ignore AI chip export restrictions",
+            "url": "https://www.devdiscourse.com/article/international/4025308-explainer-after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions"
+          }
+        ]
+      },
+      {
+        "title": "US inflation data keeps rate-hike expectations alive",
+        "summary": "AP reported that the Fed's preferred inflation gauge, the PCE price index, showed prices 3.8% higher than a year earlier in November, slightly above expectations. Markets now expect at least two Fed rate hikes in 2027, according to the same report. New-home sales unexpectedly weakened and durable goods orders fell more than expected, while consumer spending beat forecasts. The minutes of the Fed's 8–9 December meeting are due on 30 December.",
+        "whyItMatters": "Persistent inflation supports higher bond yields, with the 10-year Treasury at about 5.03%, which can weigh on valuations of growth shares and borrowing costs.",
+        "sources": [
+          {
+            "label": "AP via Korea Times: Wall Street drifts higher (23 Dec)",
+            "url": "https://koreatimes.co.kr/world/20261224/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week"
+          },
+          {
+            "label": "Yahoo Finance: Dow closes above 50,000 (23 Dec)",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+          }
+        ]
+      },
+      {
+        "title": "Oil eases after Trump says no immediate plan for new Iran action",
+        "summary": "Brent fell 3.5% to 88.13 US dollars a barrel on Wednesday during the US session, according to AP, after Trump said he and Israel's prime minister had no immediate plan for new military action against Iran. Reports describe continued tanker attacks in the Gulf, so supply risks remain. No verified Brent settlement for Christmas Eve was found.",
+        "whyItMatters": "Oil prices feed into inflation and central bank expectations, so Gulf headlines can move yields and consumer-related shares.",
+        "sources": [
+          {
+            "label": "AP via Korea Times: Wall Street drifts higher (23 Dec)",
+            "url": "https://koreatimes.co.kr/world/20261224/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week"
+          },
+          {
+            "label": "Sahara Reporters: Oil prices fall after Trump ruled out immediate action on Iran (23 Dec)",
+            "url": "https://saharareporters.com/2026/12/23/oil-prices-fall-after-trump-ruled-out-immediate-action-iran"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "+4.36% to $140.81 (US close Wed 23 Dec)",
+        "note": "Shares are tied to the chip-export bill, which still awaits Trump's decision; he said 'we'll see'. No verified 24 Dec close found.",
+        "sources": [
+          {
+            "label": "ABC7: Trump noncommittal on signing chip export control bill",
+            "url": "https://abc7.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/"
+          },
+          {
+            "label": "Yahoo Finance: Dow rises as Nvidia rebounds (23 Dec)",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "The US chip bill would push allies, including the Netherlands, to align export limits on chipmaking equipment, according to a 21 December report. Trump has not yet said whether he will sign it.",
+        "sources": [
+          {
+            "label": "Börse Global: ASML Aktie – China-Bremse im US-Kongress (21 Dec)",
+            "url": "https://www.boerse-global.de/asml-aktie-china-bremse-liegt-im-us-kongress/852168"
+          },
+          {
+            "label": "Devdiscourse (Reuters explainer): Trump must sign, veto or ignore AI chip export restrictions",
+            "url": "https://www.devdiscourse.com/article/international/4025308-explainer-after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "+3.5% to €424.15 on Tradegate (Fri 18 Dec)",
+        "note": "Microsoft moved up its target for switching critical products to hybrid post-quantum cryptography from 2029 to the end of 2027, according to Börse Express.",
+        "sources": [
+          {
+            "label": "Börse Express: Microsoft Aktie – Quanten-Fahrplan auf 2027 gezogen (21 Dec)",
+            "url": "https://www.boerse-express.com/news/articles/microsoft-aktie-quanten-fahrplan-auf-2027-gezogen-973468"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "No significant news"
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-25",
+        "time": "",
+        "event": "Christmas Day: Xetra, Frankfurt and US exchanges closed; Tokyo trades",
+        "why": "No DAX or Wall Street trading today; BoJ Governor Ueda speaks in Japan during the day (time not set)."
+      },
+      {
+        "date": "2026-12-28",
+        "time": "",
+        "event": "Xetra reopens; London and Australia closed",
+        "why": "First DAX session after the holiday; UK holiday means thinner European trading."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "09:00",
+        "event": "Spain flash HICP inflation, December",
+        "why": "An early read on euro-area price trends."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "15:45",
+        "event": "US Chicago PMI, December",
+        "why": "A regional gauge of US business activity."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "20:00",
+        "event": "Minutes of the Fed's 8–9 December meeting",
+        "why": "Show how officials discussed further rate hikes."
+      },
+      {
+        "date": "2026-12-31",
+        "time": "",
+        "event": "German exchanges closed (New Year's Eve); London, Paris and others on shortened hours; US weekly jobless claims 14:30",
+        "why": "No DAX trading; China PMI (02:30) and US jobless claims give end-of-year data."
+      },
+      {
+        "date": "2027-01-01",
+        "time": "",
+        "event": "Markets closed in Germany and the US; US 50% tariff on Canadian autos and steel takes effect",
+        "why": "A new tariff step that may matter for carmakers and steel."
+      },
+      {
+        "date": "2027-01-15",
+        "time": "",
+        "event": "Deadline for Altria and Japan Tobacco to make a firm offer for Imperial Brands or walk away",
+        "why": "Decides whether the £40-a-share proposal becomes a binding offer."
+      }
+    ],
+    "learn": {
+      "term": "Put up or shut up (PUSU) deadline",
+      "explanation": "In UK takeovers, once a company is in an offer period, the bidder must make a firm offer or say it will not bid by a set date. The rule stops a company being left in limbo for long. In the Imperial Brands case the first deadline was 24 December, but the Takeover Panel moved it to 15 January 2027 after the board said it was minded to recommend the £40 offer. Deadlines like this can be extended if the target's board agrees."
+    }
+  },
+  {
     "date": "2026-12-24",
     "headline": "DAX closes the last pre-Christmas session up 1.41% at 26,305.62 and Wall Street rebounds, with the Dow back above 50,000, despite US inflation at a three-year high",
     "intro": "Shares rose broadly on Wednesday: the DAX gained for a fifth day in a row and US indices recovered after the previous day's chip sell-off, even though US core inflation reached its highest level since 2023. Today, Christmas Eve, Xetra is closed, US markets close early at 19:00 German time, and trading resumes in Frankfurt on Monday 28 December.",
