@@ -1,6 +1,332 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-28",
+    "headline": "Xetra reopens after Christmas with Trump set to sign the chip export law and China threatening countermeasures; only three DAX sessions are left in 2026",
+    "intro": "Frankfurt trades again today after the Christmas break, but no Monday-morning prices were available when this was written, so the figures below are the latest verified closes. Traders point to a quiet, thin year-end week, with the chip export law, China's response and Wednesday's Fed minutes as the main talking points.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "26,305.62",
+        "change": "+1.41%",
+        "asOf": "Xetra close Wed 23 Dec (last close; Xetra closed 24 and 25 Dec). Late-evening indication about 26,374 per aktiencheck.de",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (23 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "31,218.59",
+        "change": "+1.25%",
+        "asOf": "Xetra close Wed 23 Dec (last close)",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (23 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "6,241.50",
+        "change": "+1.11%",
+        "asOf": "Close Wed 23 Dec (last close)",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Europa Schluss (23 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-aufwaerts-normales-12250809"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,430.93",
+        "change": "+0.7%",
+        "asOf": "Close Thu 24 Dec (shortened session); US markets closed Fri 25 Dec",
+        "source": {
+          "label": "The Company Chronicle: Stocks end the Christmas Eve half-day higher (24 Dec)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "25,187.15",
+        "change": "+0.6%",
+        "asOf": "Close Thu 24 Dec (shortened session)",
+        "source": {
+          "label": "The Company Chronicle: Stocks end the Christmas Eve half-day higher (24 Dec)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,539.15",
+        "change": "+0.9%",
+        "asOf": "Close Thu 24 Dec (shortened session)",
+        "source": {
+          "label": "The Company Chronicle: Stocks end the Christmas Eve half-day higher (24 Dec)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "60,245.04",
+        "change": "−0.61%",
+        "asOf": "Tokyo close Fri 25 Dec (Tokyo was open on Christmas Day); no 28 Dec result yet",
+        "source": {
+          "label": "aktiencheck.de: Börsen heute geschlossen – Tokio, China, Dubai, DAX-Start (25 Dec)",
+          "url": "https://aktiencheck.de/artikel/boersen-heute-geschlossen-tokio-china-dubai-dax-start"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "about 1.069",
+        "change": "not available",
+        "asOf": "Thu 24 Dec (aktiencheck.de, published 24 Dec 22:10 CET)",
+        "source": {
+          "label": "aktiencheck.de: DAX nach der Xetra-Pause (24 Dec)",
+          "url": "https://aktiencheck.de/artikel/dax-nach-der-xetra-pause-wall-street-legt-vor-chip-gesetz-und-zinsen-warten-was"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "3,646.70 USD",
+        "change": "+0.78%",
+        "asOf": "Thu 24 Dec, as reported by Motley Fool at 16:37 EST",
+        "source": {
+          "label": "Motley Fool: Stock Market Today, 24 Dec",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "90.80 USD",
+        "change": "not available",
+        "asOf": "Snapshot dated 24 Dec (Trading Economics page; not a verified settlement price)",
+        "source": {
+          "label": "Trading Economics: Week Ahead (24 Dec)",
+          "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "not available",
+        "change": "not available",
+        "asOf": "Sources found on 24 Dec gave conflicting levels, so none is shown",
+        "source": {
+          "label": "Trading Economics: Week Ahead (24 Dec)",
+          "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "3.26%",
+        "change": "not available",
+        "asOf": "Wed 23 Dec (dpa-AFX; no later figure found)",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Deutsche Anleihen (23 Dec)",
+          "url": "https://www.ariva.de/news/deutsche-anleihen-leichte-kursverluste-12250774"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "5.028%",
+        "change": "not available",
+        "asOf": "Thu 24 Dec (aktiencheck.de)",
+        "source": {
+          "label": "aktiencheck.de: DAX nach der Xetra-Pause (24 Dec)",
+          "url": "https://aktiencheck.de/artikel/dax-nach-der-xetra-pause-wall-street-legt-vor-chip-gesetz-und-zinsen-warten-was"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Trump says he will sign the chip export law; China threatens countermeasures",
+        "summary": "President Trump said on Thursday he would sign the Export Controls Modernisation Act, which Congress passed with broad support, after earlier voicing concern about its effects. The law tightens controls on advanced AI chips and chipmaking equipment, including location tracking of the most advanced chips and higher penalties, and it also applies to foreign equipment makers. China's Ministry of Commerce warned of severe supply-chain disruption and promised countermeasures, and Reuters reported that Beijing was weighing rare-earth export curbs. As of Christmas evening the bill had not yet been signed; the deadline to act is 1 January.",
+        "whyItMatters": "Chip stocks have swung with each twist of this bill, so the signing and any Chinese reply could move the sector early this week. Possible rare-earth curbs would reach well beyond chips, into carmakers and other industry.",
+        "sources": [
+          {
+            "label": "Al Jazeera: Trump set to sign bill seeking AI chip curbs on China (25 Dec)",
+            "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+          },
+          {
+            "label": "Axios: China, US, chips and rare earths (25 Dec)",
+            "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
+          }
+        ]
+      },
+      {
+        "title": "Tokyo falls on Christmas Day as chip shares lead the decline",
+        "summary": "Japan's Nikkei 225 fell 0.61% to 60,245.04 on Friday, with about 60% of its stocks lower and chip shares leading, according to aktiencheck.de, which linked the move to the planned US export law. Shanghai and Shenzhen also lost ground. Tokyo CPI for December rose 3.1%, slightly below the 3.2% expected, and the yen traded near 161.96 per dollar, where traders see a risk of official intervention near 162.",
+        "whyItMatters": "Asia's reaction to the chip bill shows how exposed equipment and chip names are to export-rule news. A sharp yen move can also spill into global markets through currency and bond trading.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: Börsen heute geschlossen – Tokio, China, Dubai, DAX-Start (25 Dec)",
+            "url": "https://aktiencheck.de/artikel/boersen-heute-geschlossen-tokio-china-dubai-dax-start"
+          }
+        ]
+      },
+      {
+        "title": "Fed minutes on Wednesday will show how divided officials are on more rate hikes",
+        "summary": "The minutes of the Fed's 8–9 December meeting, where it raised rates and signalled more tightening, are due on Wednesday evening German time. According to Reuters, markets price at least two more quarter-point hikes in 2027, including one at the late-January meeting. Core PCE inflation for November was 3.4% a year earlier, and aktiencheck.de cites roughly 85% odds of a January hike on CME FedWatch. The 10-year US Treasury yield stood at 5.028% on Thursday.",
+        "whyItMatters": "Yields above 5% raise borrowing costs and weigh on valuations of growth shares. The minutes may show whether the 2027 path is contested within the Fed.",
+        "sources": [
+          {
+            "label": "Reuters via Devdiscourse: Wall St Week Ahead (24 Dec)",
+            "url": "https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year"
+          },
+          {
+            "label": "aktiencheck.de: DAX nach der Xetra-Pause (24 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-nach-der-xetra-pause-wall-street-legt-vor-chip-gesetz-und-zinsen-warten-was"
+          }
+        ]
+      },
+      {
+        "title": "A thin year-end week for the DAX, with a record just out of reach",
+        "summary": "Only three Xetra sessions remain in 2026 (28, 29 and 30 December), and trading ends at 14:00 on the 30th. Many large investors have closed their books, so analysts quoted by dpa-AFX expect low volumes that can exaggerate moves. The DAX record sits just above 27,000 points, set in mid-November (27,001.67 per aktiencheck.de), about 2.6% above the last close. One analyst, Andreas Lipkow, argued the index's small tech weighting is an advantage in the current AI-driven swings.",
+        "whyItMatters": "Thin holiday trading can make price moves look bigger than their information content. Index levels at year-end are also a common reference point for annual performance comparisons.",
+        "sources": [
+          {
+            "label": "dpa-AFX via finanznachrichten.de: Wochenausblick (23 Dec)",
+            "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70459833-wochenausblick-dax-koennte-im-ruhigen-handel-richtung-rekordhoch-laufen-016.htm"
+          },
+          {
+            "label": "aktiencheck.de: DAX nach der Xetra-Pause (24 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-nach-der-xetra-pause-wall-street-legt-vor-chip-gesetz-und-zinsen-warten-was"
+          }
+        ]
+      },
+      {
+        "title": "Wall Street rebounds into the final week of 2026 but is still below its October peak",
+        "summary": "Reuters said the S&P 500 rose about 7% in the past week, led by technology, but is still more than 5% below its 6 October record. The index was on course for a gain of nearly 8% in 2026 after a steep fourth-quarter slide tied to worries about AI data-centre spending. Kevin Warsh is the new Fed chair. Volumes are expected to stay low until January, when jobs and inflation data, the Fed meeting and the fourth-quarter earnings season take over.",
+        "whyItMatters": "The recent rebound came after a hard quarter, so a quiet week does not settle the debate about AI spending. January's data and earnings will test whether the recovery holds.",
+        "sources": [
+          {
+            "label": "Reuters via Devdiscourse: Wall St Week Ahead (24 Dec)",
+            "url": "https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "+0.72% (US close Thu 24 Dec, per aktiencheck.de)",
+        "note": "The chip export law, which Trump says he will sign, remains the main driver for the shares, and chip stocks led the fall in Tokyo on Friday. China's threatened countermeasures are the open risk.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: DAX nach der Xetra-Pause (24 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-nach-der-xetra-pause-wall-street-legt-vor-chip-gesetz-und-zinsen-warten-was"
+          },
+          {
+            "label": "aktiencheck.de: Börsen heute geschlossen – Tokio, China, Dubai, DAX-Start (25 Dec)",
+            "url": "https://aktiencheck.de/artikel/boersen-heute-geschlossen-tokio-china-dubai-dax-start"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "The law would require foreign chipmaking-equipment makers to comply. Al Jazeera reports the Dutch trade minister called one part of it unnecessary and ill-advised; no statement from ASML itself was reported.",
+        "sources": [
+          {
+            "label": "Al Jazeera: Trump set to sign bill seeking AI chip curbs on China (25 Dec)",
+            "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "note": "No significant news"
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "No significant news"
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-28",
+        "time": "09:00",
+        "event": "Xetra reopens; London and Australia closed",
+        "why": "First DAX session after the holiday; the UK holiday means thinner European trading."
+      },
+      {
+        "date": "2026-12-28",
+        "time": "14:30",
+        "event": "US wholesale inventories",
+        "why": "A minor data point in a quiet week."
+      },
+      {
+        "date": "2026-12-28",
+        "time": "15:30",
+        "event": "Wall Street opens after Christmas Eve",
+        "why": "First full reaction to the chip-bill news in US trading."
+      },
+      {
+        "date": "2026-12-28",
+        "time": "16:30",
+        "event": "Dallas Fed manufacturing index",
+        "why": "A regional gauge of US factory activity."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "09:00",
+        "event": "Spain flash HICP inflation, December",
+        "why": "An early read on euro-area price trends."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "14:00",
+        "event": "Xetra closes early (last trading day of 2026)",
+        "why": "Final DAX session of the year, so the annual closing level is set."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "15:45",
+        "event": "US Chicago PMI, December",
+        "why": "A regional gauge of US business activity."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "20:00",
+        "event": "Minutes of the Fed's 8–9 December meeting",
+        "why": "Show how officials discussed further rate hikes."
+      },
+      {
+        "date": "2026-12-31",
+        "time": "",
+        "event": "German exchanges closed (New Year's Eve); China PMIs and US jobless claims",
+        "why": "No DAX trading; China PMI and US claims give end-of-year data."
+      },
+      {
+        "date": "2027-01-01",
+        "time": "",
+        "event": "Markets closed in Germany and the US; deadline for Trump to act on the chip export bill",
+        "why": "The bill becomes law if signed, so any action is expected before then."
+      }
+    ],
+    "learn": {
+      "term": "Currency intervention",
+      "explanation": "Currency intervention means a central bank or finance ministry buys or sells its own currency in the market to slow a sharp move in the exchange rate. Japan has used it when the yen weakened quickly. In today's news the yen is near 162 per dollar, a level where traders see a risk of intervention, though no action has been announced. Because such moves can be sudden, they can briefly shake bond, currency and stock markets."
+    }
+  },
+  {
     "date": "2026-12-25",
     "headline": "Wall Street ends Christmas Eve higher on the extended US–China trade truce, and Imperial Brands' board signals support for a £40 bid; Xetra and most exchanges are closed today",
     "intro": "US stocks closed a shortened Christmas Eve session higher, with the Dow at 50,539.15, while Frankfurt and most other exchanges were shut. Today, Christmas Day, Xetra and the US exchanges are closed, so the next DAX session is Monday 28 December.",

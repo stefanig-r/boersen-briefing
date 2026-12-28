@@ -1,6 +1,6 @@
 // Market Briefing – basics. The daily task only adds glossary terms.
 window.MARKET_BRIEFING_BASICS = {
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "principles": [
     {"title": "Not investment advice", "text": "The briefing explains what happened and why it may matter. It never tells you what to buy or sell."},
     {"title": "Prices are not live", "text": "Every number has a timestamp and may be out of date. Always check the current price with your bank or broker before deciding anything."},
@@ -159,6 +159,7 @@ window.MARKET_BRIEFING_BASICS = {
     }
   },
   "glossary": [
+    {"term":"Currency intervention","def":"When a central bank or government buys or sells its own currency in the market to slow a sharp exchange-rate move.","added":"2026-12-28"},
     {"term":"Put up or shut up (PUSU) deadline","def":"A UK takeover rule: a possible bidder must make a firm offer or announce it will not bid by a set date, which the Takeover Panel can extend.","added":"2026-12-25"},
     {"term":"Santa Claus rally","def":"The tendency of stocks to rise in the last few trading days of December and the first days of January. It is a pattern in history, not a reliable rule.","added":"2026-12-25"},
     {"term":"Takeover premium","def":"The extra amount a bidder offers above the target company's recent share price to win shareholders over, usually shown as a percentage.","added":"2026-12-24"},
