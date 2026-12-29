@@ -1,6 +1,379 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-29",
+    "headline": "DAX rises for a sixth day to 26,454.58 despite the US strike on Cuba, while Wall Street slips as Trump lets the chip export law pass unsigned; Fed minutes follow on Wednesday",
+    "intro": "Frankfurt looked past the US strike on Cuba and the DAX gained for a sixth session, but Wall Street ended slightly lower as chip shares came under pressure. Asian markets are higher this morning, and a thin year-end week now turns to the Fed minutes on Wednesday evening.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "26,454.58",
+        "change": "+0.57%",
+        "asOf": "Xetra close Mon 28 Dec (sixth straight gain, highest since mid-November)",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (28 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weitere-gewinne-trotz-12253022"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "31,318.85",
+        "change": "+0.32%",
+        "asOf": "Xetra close Mon 28 Dec",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (28 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weitere-gewinne-trotz-12253022"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "level not available",
+        "change": "+0.5%",
+        "asOf": "Close Mon 28 Dec (change as reported by dpa-AFX; London was closed)",
+        "source": {
+          "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (28 Dec)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weitere-gewinne-trotz-12253022"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,418.97",
+        "change": "−0.16%",
+        "asOf": "Close Mon 28 Dec",
+        "source": {
+          "label": "Yahoo Finance: Stock market today, 28 Dec",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "25,090.63",
+        "change": "−0.38%",
+        "asOf": "Close Mon 28 Dec",
+        "source": {
+          "label": "aktiencheck.de: Börsentermine heute (29 Dec)",
+          "url": "https://aktiencheck.de/artikel/boersentermine-heute-2026-12-29"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,481.92",
+        "change": "−0.11%",
+        "asOf": "Close Mon 28 Dec",
+        "source": {
+          "label": "Yahoo Finance: Stock market today, 28 Dec",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "60,377.70",
+        "change": "+0.7%",
+        "asOf": "Early Tokyo trading Tue 29 Dec (not the close)",
+        "source": {
+          "label": "AP via Yahoo Finance: Asian shares advance (29 Dec)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-despite-losses-041735155.html"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0668",
+        "change": "−0.2%",
+        "asOf": "Early Asian trade Tue 29 Dec (previous: 1.0689)",
+        "source": {
+          "label": "AP via Yahoo Finance: Asian shares advance (29 Dec)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-despite-losses-041735155.html"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "3,607.90 USD",
+        "change": "−1.06%",
+        "asOf": "Close Mon 28 Dec, per Motley Fool",
+        "source": {
+          "label": "Motley Fool: Stock Market Today, 28 Dec",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "88.98 USD",
+        "change": "+1.1%",
+        "asOf": "Early Asian trade Tue 29 Dec (March contract)",
+        "source": {
+          "label": "AP via Yahoo Finance: Asian shares advance (29 Dec)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-despite-losses-041735155.html"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "about 49,200 USD",
+        "change": "+1.9%",
+        "asOf": "Asian session Tue 29 Dec, per investingLive",
+        "source": {
+          "label": "investingLive: Asia-Pacific market news (29 Dec)",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "3.26%",
+        "change": "unchanged",
+        "asOf": "Mon 28 Dec, 09:28 CET (unchanged vs 23 Dec)",
+        "source": {
+          "label": "aktiencheck.de: Bundesanleihen (28 Dec)",
+          "url": "https://aktiencheck.de/artikel/bundesanleihen-kuba-schlag-laesst-anleger-kalt-warum-der-bund-future-kaum-zuckt"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "5.04%",
+        "change": "not available",
+        "asOf": "Close Mon 28 Dec, per Motley Fool (aktiencheck.de cites about 5.07% on Tuesday morning)",
+        "source": {
+          "label": "Motley Fool: Stock Market Today, 28 Dec",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Trump will neither sign nor veto the chip export law, which still takes effect",
+        "summary": "President Trump said he will let the Export Controls Modernization Act become law without his signature, reversing the signal from last Thursday that he would sign it; he reportedly called the law unnecessary. According to Yahoo Finance and Motley Fool, it is expected to take effect around 1–2 January. Chip shares fell on Monday, with Nvidia down about 2% in the morning, and traders also cited newspaper reports that OpenAI's revenue growth has slowed. China has promised countermeasures without naming them, and rare-earth producers rose on expectations of retaliation.",
+        "whyItMatters": "The law adds regulatory risk for chipmakers and equipment suppliers with China exposure, so headlines about Beijing's response can move AI-related shares quickly. How strictly it is enforced will matter more than the passing of the law itself.",
+        "sources": [
+          {
+            "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (28 Dec)",
+            "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weitere-gewinne-trotz-12253022"
+          },
+          {
+            "label": "Yahoo Finance: Stock market today, 28 Dec",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+          }
+        ]
+      },
+      {
+        "title": "US strike on Cuba rattles Wall Street, but Europe and Asia look past it",
+        "summary": "The US military struck a military site and shipyard in Havana, which Trump said targeted Cuba's drone and missile programme. Wall Street slipped, airline shares fell, and aktiencheck.de reports that Cuba cut diplomatic ties with the US. The DAX still rose and Asian indices are higher this morning. Trump has announced talks with Cuban leaders but has warned of a heavier attack if Cuba retaliates, and the UN Security Council meets in an emergency session today at 16:00 German time.",
+        "whyItMatters": "Markets so far treat this as a regional flare-up rather than a threat to global growth, but new escalation could lift oil and safe-haven demand quickly. In thin year-end trading, news-driven swings can look larger than usual.",
+        "sources": [
+          {
+            "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (28 Dec)",
+            "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weitere-gewinne-trotz-12253022"
+          },
+          {
+            "label": "investingLive: Asia-Pacific market news (29 Dec)",
+            "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes"
+          }
+        ]
+      },
+      {
+        "title": "DAX posts a sixth straight gain as defence shares lead",
+        "summary": "The DAX closed 0.57% higher at 26,454.58, its highest level since mid-November and about 2.1% below the record of 27,001.67 set on 12 November. Rheinmetall rose 3.2% and Renk 3.3% in the MDAX as defence shares recovered after a weak 2026, while carmakers lagged. Volumes were about 30% below their 12-month average, according to aktiencheck.de. Analyst Andreas Lipkow told dpa-AFX that year-end window dressing could still support prices and that 27,000 remains possible before the year ends.",
+        "whyItMatters": "Gains on low volume are less convincing than gains on heavy trading, and a few large buy or sell orders can swing prices. Whether the index reaches a record in 2026 matters mostly for headlines, not for long-term fundamentals.",
+        "sources": [
+          {
+            "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (28 Dec)",
+            "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weitere-gewinne-trotz-12253022"
+          },
+          {
+            "label": "aktiencheck.de: DAX-Analyse am Morgen (28 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-am-morgen-2026-12-28"
+          }
+        ]
+      },
+      {
+        "title": "Pentagon takes China's memory chipmaker CXMT off its military-company list",
+        "summary": "The Pentagon filed a notice on Monday removing ChangXin Memory Technologies (CXMT) from its list of Chinese military companies, saying it was complying with an August US appeals-court ruling in another company's case. The notice is without prejudice to relisting, so CXMT could be added again on other grounds. Micron fell about 2.8% at midday and other memory-chip shares also lost ground, although the report notes that timing does not prove the news caused the drop, since chip shares were also reacting to the export law.",
+        "whyItMatters": "CXMT competes with US and Korean memory makers, so any easing of restrictions on it is read by investors as added competition. The mixed signals, a new export law alongside a delisting, show how unpredictable US–China chip policy remains.",
+        "sources": [
+          {
+            "label": "The Company Chronicle: Pentagon removes CXMT (28 Dec)",
+            "url": "https://thecompanychronicle.com/story/pentagon-removes-cxmt-china-memory-chipmaker-micron-december-28-2026"
+          },
+          {
+            "label": "Yahoo Finance: Stock market today, 28 Dec",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+          }
+        ]
+      },
+      {
+        "title": "Fed minutes on Wednesday and a 5% US yield keep rate-hike bets in focus",
+        "summary": "Minutes of the Fed's December meeting, where it raised rates and signalled more tightening, are due on Wednesday at 20:00 German time. Investing news site investingLive reports that Goldman Sachs expects one more hike in January and a first cut in November, and Wall Street broadly expects another January increase. The US 10-year yield was about 5.04% at Monday's close, while the German 10-year Bund yield stood at 3.26%. The Bank of Japan raised its policy rate to 1.5% this month and the yen trades near 162.7 per dollar.",
+        "whyItMatters": "High government bond yields make shares with distant profits look less attractive and raise borrowing costs. The minutes show how united or divided officials are, which can shift expectations for 2027.",
+        "sources": [
+          {
+            "label": "investingLive: Asia-Pacific market news (29 Dec)",
+            "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes"
+          },
+          {
+            "label": "aktiencheck.de: Wall Street nach Politik-Montag (28 Dec)",
+            "url": "https://aktiencheck.de/artikel/wall-street-nach-politik-montag-kuba-chipgesetz-und-fed-protokoll-was-bewegte"
+          }
+        ]
+      },
+      {
+        "title": "Bayer: some plaintiffs' lawyers plan to appeal the Roundup settlement approval",
+        "summary": "Some plaintiffs' lawyers plan to appeal a court's approval of Bayer's 7.25 billion dollar class settlement over its glyphosate (Roundup) weedkiller, according to dpa-AFX. Bayer shares traded slightly lower before the open and ended the day 0.2% higher. Bayer is the DAX's best performer this year, having gained nearly 50% according to dpa-AFX on 22 December.",
+        "whyItMatters": "An appeal could delay the end of a long-running legal risk for Bayer. For investors the open question is how much uncertainty remains and how long it lasts, not just the size of the settlement.",
+        "sources": [
+          {
+            "label": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (28 Dec)",
+            "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weitere-gewinne-trotz-12253022"
+          },
+          {
+            "label": "aktiencheck.de: DAX-Analyse am Morgen (28 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-am-morgen-2026-12-28"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "about −2% (US morning trading Mon 28 Dec; close not available)",
+        "note": "Shares fell as Trump said the chip export law will take effect without his signature, according to Motley Fool and Yahoo Finance. China's threatened countermeasures remain the open risk.",
+        "sources": [
+          {
+            "label": "Motley Fool: Stock Market Today, 28 Dec",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+          },
+          {
+            "label": "Yahoo Finance: Stock market today, 28 Dec",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "change": "+4.3% in US trading, Mon 28 Dec close (per aktiencheck.de); +1.62% to €1,295.40 in Europe (Börse Express, 28 Dec, 19:21)",
+        "note": "ASML rose while many chip shares fell. After the vote ASML said it does not immediately change operations and that it is reviewing possible effects on customers. A source cited by CNBC said it plans to lobby US lawmakers during the 150-day adjustment window, and Mizuho analyst Jordan Klein sees lost maintenance business in China as the bigger risk.",
+        "sources": [
+          {
+            "label": "Börse Express: ASML Holding Aktie (24 Dec, price data 28 Dec)",
+            "url": "https://www.boerse-express.com/news/articles/asml-holding-aktie-trump-will-die-exportbremse-unterschreiben-974404"
+          },
+          {
+            "label": "aktiencheck.de: Wall Street nach Politik-Montag (28 Dec)",
+            "url": "https://aktiencheck.de/artikel/wall-street-nach-politik-montag-kuba-chipgesetz-und-fed-protokoll-was-bewegte"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "change": "+1.04% to €191.70 (28 Dec, 21:55, per Börse Express)",
+        "note": "No new company release found; Börse Express notes that SAP announced exclusive talks to acquire planning-software firm Pigment on 22 December, with completion targeted for the first half of 2027 if agreed.",
+        "sources": [
+          {
+            "label": "Börse Express: SAP Aktie (26 Dec, price data 28 Dec)",
+            "url": "https://www.boerse-express.com/news/articles/sap-aktie-cloud-polster-legt-28-zu-974571"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-29",
+        "time": "15:00",
+        "event": "US Case-Shiller and FHFA house price indices, October",
+        "why": "Show whether US home prices are still rising at about 2.4% a year, the forecast for Case-Shiller."
+      },
+      {
+        "date": "2026-12-29",
+        "time": "16:00",
+        "event": "UN Security Council emergency session on Cuba",
+        "why": "Any sign of de-escalation or escalation could move oil, airlines and safe-haven assets."
+      },
+      {
+        "date": "2026-12-29",
+        "time": "16:30",
+        "event": "Dallas Fed services survey, December",
+        "why": "A regional gauge of US services activity."
+      },
+      {
+        "date": "2026-12-29",
+        "time": "19:00",
+        "event": "US 7-year Treasury auction, 44 billion dollars",
+        "why": "Weak demand at auctions can push yields higher."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "09:00",
+        "event": "Spain flash inflation, December",
+        "why": "An early read on euro-area price trends."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "14:00",
+        "event": "Xetra closing auction, last trading day of 2026",
+        "why": "Sets the DAX's final level for the year; Frankfurt trades only until 14:00."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "15:45",
+        "event": "Chicago PMI, December",
+        "why": "A regional gauge of US business activity."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "20:00",
+        "event": "Fed minutes from the 8–9 December meeting",
+        "why": "Show how officials discussed further rate hikes."
+      },
+      {
+        "date": "2026-12-31",
+        "time": "02:30",
+        "event": "China official PMIs, December; Frankfurt closed for New Year's Eve; US jobless claims at 14:30",
+        "why": "Year-end read on China's economy and the US job market while the DAX is shut."
+      },
+      {
+        "date": "2027-01-01",
+        "time": "",
+        "event": "Markets closed worldwide; chip export law expected to take effect without a signature",
+        "why": "Starts the clock on the 150-day period for allied governments to adjust their export rules."
+      },
+      {
+        "date": "2027-01-04",
+        "time": "10:00",
+        "event": "Euro-area manufacturing PMI, December (second estimate); Xetra reopens",
+        "why": "First DAX session of 2027 and a final check on factory activity."
+      },
+      {
+        "date": "2027-01-05",
+        "time": "14:00",
+        "event": "German inflation, December (preliminary); US ISM manufacturing at 16:00",
+        "why": "Key inflation reading for the ECB and an early US business-activity gauge."
+      }
+    ],
+    "learn": {
+      "term": "Window dressing",
+      "explanation": "Window dressing means fund managers buy recent winners or sell losers shortly before a reporting date, often the year-end, so their portfolios look better in reports. Analyst Andreas Lipkow told dpa-AFX that it could still support prices before the DAX's final session of 2026. The effect is not guaranteed and is hard to measure, and thin year-end volumes can exaggerate any move. For a long-term investor, a short year-end price move rarely changes the picture."
+    }
+  },
+  {
     "date": "2026-12-28",
     "headline": "Xetra reopens after Christmas with Trump set to sign the chip export law and China threatening countermeasures; only three DAX sessions are left in 2026",
     "intro": "Frankfurt trades again today after the Christmas break, but no Monday-morning prices were available when this was written, so the figures below are the latest verified closes. Traders point to a quiet, thin year-end week, with the chip export law, China's response and Wednesday's Fed minutes as the main talking points.",
