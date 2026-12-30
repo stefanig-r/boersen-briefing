@@ -1,6 +1,353 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-30",
+    "headline": "DAX gains for a seventh straight day to 26,493.64 on a thin year-end session, while Wall Street slips as the 10-year US yield tops 5%; Fed minutes due tonight",
+    "intro": "Frankfurt edged higher again on very low trading volume, while Wall Street ended lower as chip shares and rising bond yields weighed. Asian markets are mixed this morning, and attention turns to the Fed minutes this evening before most exchanges close for New Year.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "26,493.64",
+        "change": "+0.15%",
+        "asOf": "Xetra close Tue 29 Dec (seventh straight gain, highest since mid-November; record is 27,001.67 from 12 Nov)",
+        "source": {
+          "label": "onvista / dpa-AFX: Aktien Frankfurt Schluss (29 Dec)",
+          "url": "https://www.onvista.de/news/2026/12-29-aktien-frankfurt-schluss-jahresendrally-auf-sparflamme-0-10-26598073"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "31,508.50",
+        "change": "+0.61%",
+        "asOf": "Xetra close Tue 29 Dec",
+        "source": {
+          "label": "onvista / dpa-AFX: Aktien Frankfurt Schluss (29 Dec)",
+          "url": "https://www.onvista.de/news/2026/12-29-aktien-frankfurt-schluss-jahresendrally-auf-sparflamme-0-10-26598073"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "level not available",
+        "change": "not available",
+        "asOf": "Tue 29 Dec close not found in a reliable source",
+        "source": {
+          "label": "onvista / dpa-AFX: Aktien Frankfurt Schluss (29 Dec)",
+          "url": "https://www.onvista.de/news/2026/12-29-aktien-frankfurt-schluss-jahresendrally-auf-sparflamme-0-10-26598073"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,393.40",
+        "change": "−0.34%",
+        "asOf": "Close Tue 29 Dec",
+        "source": {
+          "label": "Yahoo Finance: Stock market today, 29 Dec",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,936.33",
+        "change": "−0.61%",
+        "asOf": "Close Tue 29 Dec",
+        "source": {
+          "label": "Yahoo Finance: Stock market today, 29 Dec",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,455.94",
+        "change": "−0.05%",
+        "asOf": "Close Tue 29 Dec",
+        "source": {
+          "label": "Yahoo Finance: Stock market today, 29 Dec",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "61,049.41",
+        "change": "+0.5%",
+        "asOf": "Early Tokyo trading Wed 30 Dec, about 03:10 CET (not the close; Tuesday close was 60,755.81, +1.4%)",
+        "source": {
+          "label": "AP via Yahoo Finance: Asian stocks mixed (30 Dec)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0628",
+        "change": "flat (from 1.0626)",
+        "asOf": "Early Asian trade Wed 30 Dec",
+        "source": {
+          "label": "AP via Yahoo Finance: Asian stocks mixed (30 Dec)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "3,604.49 USD",
+        "change": "−1.0%",
+        "asOf": "Spot, Mon 28 Dec, 05:54 GMT (latest spot level found; the GLD gold ETF fell 1.4% on Tue 29 Dec per Yahoo Finance). Down more than 16% in 2026",
+        "source": {
+          "label": "BusinessDay: Gold drops 1% as Fed rate-hike bets firm (28 Dec)",
+          "url": "https://businessday.co.za/markets/2026-12-28-gold-drops-1-as-fed-rate-hike-bets-firm-dollar-weigh"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "88.68 USD",
+        "change": "−0.8%",
+        "asOf": "Early Asian trade Wed 30 Dec",
+        "source": {
+          "label": "AP via Yahoo Finance: Asian stocks mixed (30 Dec)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "48,178.07 USD",
+        "change": "−0.97%",
+        "asOf": "Tue 29 Dec, US market close (per Yahoo Finance)",
+        "source": {
+          "label": "Yahoo Finance: Stock market today, 29 Dec",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "3.26%",
+        "change": "not available",
+        "asOf": "Wed 23 Dec, 17:40 CET (latest figure found; thin holiday trading since)",
+        "source": {
+          "label": "aktiencheck.de: Bundesanleihen Jahresbilanz 2026 (23 Dec)",
+          "url": "https://aktiencheck.de/artikel/bundesanleihen-jahresbilanz-2026-zehnjaehrige-326-prozent-weihnachtsrally"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "5.06%",
+        "change": "+0.03 pts",
+        "asOf": "Tue 29 Dec, US close; highest since early December",
+        "source": {
+          "label": "Yahoo Finance: Stock market today, 29 Dec",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "DAX posts a seventh straight gain in very thin trading",
+        "summary": "The DAX rose 0.15% to 26,493.64 on Tuesday, its seventh daily gain in a row and its highest close since mid-November. The index is still below its record of 27,001.67 from 12 November but is up more than 8% for the year. Handelsblatt notes that only about 27 million DAX shares changed hands on Monday, the lowest figure of the year, and CMC analyst Andreas Lipkow described Tuesday as a quiet session as most investors have closed their books. Observers also pointed to year-end window dressing by fund managers as a possible support.",
+        "whyItMatters": "Gains on tiny volume say little about conviction, because a handful of buyers or sellers can move prices. A long-term investor may want to treat the streak as seasonal calm rather than a new trend.",
+        "sources": [
+          {
+            "label": "onvista / dpa-AFX: Aktien Frankfurt Schluss (29 Dec)",
+            "url": "https://www.onvista.de/news/2026/12-29-aktien-frankfurt-schluss-jahresendrally-auf-sparflamme-0-10-26598073"
+          },
+          {
+            "label": "Handelsblatt: Dax sieben Tage in Folge im Plus (29 Dec)",
+            "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-sieben-tage-in-folge-im-plus-laengste-serie-seit-einem-jahr/100280791.html"
+          }
+        ]
+      },
+      {
+        "title": "Wall Street slips as chip shares fall and the 10-year yield passes 5%",
+        "summary": "The S&P 500 fell 0.34% and the Nasdaq Composite 0.61%, while the Dow was nearly flat. Micron fell about 4.7% and led chip losses, with memory stocks pressured by competition worries around China's CXMT. The 10-year Treasury yield rose to 5.06%, its highest since early December. Yahoo Finance also reported that the S&P 500's 50-day average fell below its 200-day average, a pattern technicians call a death cross.",
+        "whyItMatters": "Higher yields make future corporate profits worth less today and compete with shares for investors' money, which tends to weigh most on richly valued tech companies. A death cross is a backward-looking signal and does not by itself predict what happens next.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: Stock market today, 29 Dec",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+          }
+        ]
+      },
+      {
+        "title": "Fed minutes tonight: traders see a January rate hike as likely",
+        "summary": "The minutes of the Fed's 8–9 December meeting are due at 20:00 German time. According to AP, the Fed raised rates for the second time this year at that meeting and signalled two more hikes for 2027. Traders put the chance of another hike in January at roughly 82% to 88% depending on the source, with US inflation reported around 3.8%. The strong dollar and rate-hike bets have also pushed gold to a roughly 16% loss for 2026, which BusinessDay says is its biggest annual decline since 2013.",
+        "whyItMatters": "The minutes show how divided officials were on further hikes. Any hint that the pace could slow or speed up can move bond yields, the dollar and valuation-sensitive sectors quickly, even in thin year-end markets.",
+        "sources": [
+          {
+            "label": "AP via Yahoo Finance: Asian stocks mixed (30 Dec)",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
+          },
+          {
+            "label": "BusinessDay: Gold drops 1% as Fed rate-hike bets firm (28 Dec)",
+            "url": "https://businessday.co.za/markets/2026-12-28-gold-drops-1-as-fed-rate-hike-bets-firm-dollar-weigh"
+          }
+        ]
+      },
+      {
+        "title": "Asia mixed: Tokyo higher, Seoul chip shares lower",
+        "summary": "Tokyo's Nikkei 225 was up 0.5% at 61,049.41 in early trading on Wednesday after a 1.4% gain on Tuesday, and Hong Kong rose 0.3%. South Korea's Kospi fell 1.5% to 5,158.58 after rising 1.9% on Tuesday, while Shanghai was flat. AP lists the new US chip export law, doubts about when the AI investment boom will pay off, and cybersecurity incidents as drivers, plus caution ahead of the Fed minutes.",
+        "whyItMatters": "The swings in Korean and Japanese shares show how sensitive chip-heavy markets are to US–China trade rules and to AI sentiment, which also affects European names such as ASML.",
+        "sources": [
+          {
+            "label": "AP via Yahoo Finance: Asian stocks mixed (30 Dec)",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
+          },
+          {
+            "label": "Yahoo Finance: Stocks waver as investors await Cuba fallout (29 Dec)",
+            "url": "https://sg.finance.yahoo.com/news/asian-markets-bounce-selloff-cuba-022839904.html"
+          }
+        ]
+      },
+      {
+        "title": "Cuba strike keeps oil range-bound; UN Security Council expected to meet",
+        "summary": "Reuters reported that Cuba requested emergency UN meetings after US strikes on military facilities in Havana, with diplomats expecting a Security Council session on Tuesday; I could not find a report on its outcome. UN Secretary-General Guterres said the strikes violated international law, and President Trump described them as the first phase of a campaign. Oil showed little lasting reaction: Brent was about 88.68 dollars and WTI about 78.45 dollars in early Asian trade on Wednesday.",
+        "whyItMatters": "Markets so far treat the conflict as regional rather than a supply threat to oil. A wider escalation would be the scenario that could change that.",
+        "sources": [
+          {
+            "label": "Reuters via bdnews24: Cuba calls for emergency UN meeting (29 Dec)",
+            "url": "https://bdnews24.com/world/isd7lxiraf"
+          },
+          {
+            "label": "AP via Yahoo Finance: Asian stocks mixed (30 Dec)",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
+          }
+        ]
+      },
+      {
+        "title": "Record German arms-export approvals; Rheinmetall gains but remains far below its high",
+        "summary": "Germany's Economy Ministry has approved arms exports worth a provisional 20.71 billion euros through 3 December, a record versus 13.4 billion in 2024, with Ukraine the largest recipient at 6.23 billion euros. Rheinmetall rose 1.33% to 861.90 euros on Tuesday, though aktiencheck.de notes the shares were still about 47% below their start-of-year level on 23 December. Export approvals are not orders or revenue, and the ministry does not name companies.",
+        "whyItMatters": "Defence stocks have been among the year's most volatile DAX names. For investors, approvals are a signal of demand, but company results depend on signed contracts and delivery.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: Rüstungsexporte Rekord 2026 (28 Dec)",
+            "url": "https://aktiencheck.de/artikel/ruestungsexporte-rekord-2026-rheinmetall-aktie"
+          },
+          {
+            "label": "aktiencheck.de: DAX Check am Abend (29 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-check-am-abend-siemens-energy-vw-und-rheinmetall-vorn-henkel-merck-und-bayer"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "Nvidia",
+        "ticker": "NVDA",
+        "note": "Shares were down more than 1% at midday on Tuesday as chip stocks came under pressure, according to Yahoo Finance; a closing figure was not available. The chip export law is expected to take effect around 1 January.",
+        "sources": [
+          {
+            "label": "Yahoo Finance: Stock market today, 29 Dec",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "note": "Media reports said OpenAI missed internal Q4 revenue targets (not confirmed by OpenAI); OpenAI-related revenue was about 10 billion dollars, roughly 11% of Microsoft's latest quarter. The shares were about 16% below their 4 Nov record of 555.80 dollars as of 24 Dec, per aktiencheck.de.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: Microsoft-Aktie und OpenAI (28 Dec)",
+            "url": "https://aktiencheck.de/artikel/microsoft-aktie-openai-verfehlt-die-ziele-wie-viel-redmond-wirklich-daran-haengt"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "change": "+0.79% to €193.16 (Xetra close 29 Dec)",
+        "note": "No company news; the move was attributed to the generally firm market. SAP's announced exclusive talks to buy Pigment (22 December) remain pending.",
+        "sources": [
+          {
+            "label": "aktiencheck.de: DAX Check am Abend (29 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-check-am-abend-siemens-energy-vw-und-rheinmetall-vorn-henkel-merck-und-bayer"
+          }
+        ]
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "RBC raised its price target from €450 to €490 on 16 December and kept its Sector Perform rating, citing the earnings outlook for European insurers (reported 24 December). The shares were shown at €485.70 on 29 December, per the same page.",
+        "sources": [
+          {
+            "label": "Börse Express: Allianz Aktie, RBC hievt Kursziel auf 490 Euro",
+            "url": "https://www.boerse-express.com/news/articles/allianz-aktie-rbc-hievt-kursziel-auf-490-euro-974346"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "No significant news"
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-30",
+        "time": "09:00",
+        "event": "Spain flash inflation (HICP), December",
+        "why": "An early read on euro-area price trends; consensus is 3.8%."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "",
+        "event": "Last Xetra trading day of 2026",
+        "why": "Sets the DAX's final level for the year; Frankfurt is closed on 31 December."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "15:45",
+        "event": "Chicago PMI, December",
+        "why": "A regional gauge of US business activity; consensus is 56.0."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "16:30",
+        "event": "EIA weekly US crude oil inventories",
+        "why": "Shows whether US oil stocks are rising or falling."
+      },
+      {
+        "date": "2026-12-30",
+        "time": "20:00",
+        "event": "Fed minutes from the December meeting",
+        "why": "Show how officials discussed further rate hikes."
+      },
+      {
+        "date": "2026-12-31",
+        "time": "02:30",
+        "event": "China official manufacturing and services PMIs, December",
+        "why": "Year-end read on China's economy."
+      },
+      {
+        "date": "2026-12-31",
+        "time": "14:30",
+        "event": "US initial jobless claims; Frankfurt and several other continental exchanges closed",
+        "why": "A weekly gauge of the US job market while the DAX is shut."
+      },
+      {
+        "date": "2027-01-01",
+        "time": "01:00",
+        "event": "South Korea December exports; global markets closed for New Year's Day",
+        "why": "Korean exports are an early indicator of global chip and trade demand."
+      },
+      {
+        "date": "2027-01-06",
+        "time": "",
+        "event": "First German 10-year Bund auction of 2027",
+        "why": "Shows demand for German government debt as Berlin plans heavy 2027 issuance (about 596 billion euros gross)."
+      }
+    ],
+    "learn": {
+      "term": "Death cross",
+      "explanation": "A death cross happens when a short-term moving average of a price, often the 50-day, falls below a long-term one, often the 200-day. Yahoo Finance reported this pattern on the S&P 500 on Tuesday. Technical analysts read it as a sign that recent momentum has turned weaker than the longer trend. It is based only on past prices, so it has often been followed by both further declines and quick recoveries, and it is best treated as a description rather than a forecast."
+    }
+  },
+  {
     "date": "2026-12-29",
     "headline": "DAX rises for a sixth day to 26,454.58 despite the US strike on Cuba, while Wall Street slips as Trump lets the chip export law pass unsigned; Fed minutes follow on Wednesday",
     "intro": "Frankfurt looked past the US strike on Cuba and the DAX gained for a sixth session, but Wall Street ended slightly lower as chip shares came under pressure. Asian markets are higher this morning, and a thin year-end week now turns to the Fed minutes on Wednesday evening.",
