@@ -1,6 +1,6 @@
 // Market Briefing – basics. The daily task only adds glossary terms.
 window.MARKET_BRIEFING_BASICS = {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "principles": [
     {"title": "Not investment advice", "text": "The briefing explains what happened and why it may matter. It never tells you what to buy or sell."},
     {"title": "Prices are not live", "text": "Every number has a timestamp and may be out of date. Always check the current price with your bank or broker before deciding anything."},
@@ -159,6 +159,8 @@ window.MARKET_BRIEFING_BASICS = {
     }
   },
   "glossary": [
+    {"term":"Book-to-bill ratio","def":"New orders received divided by revenue over the same period. A value above 1 means the order book is growing.","added":"2026-12-31"},
+    {"term":"Performance index","def":"An index, such as the DAX, that assumes dividends are reinvested, so it reflects total return rather than price changes only.","added":"2026-12-31"},
     {"term":"Death cross","def":"A chart pattern in which a short-term moving average (often 50-day) falls below a long-term one (often 200-day). It is based on past prices only and is not a reliable forecast.","added":"2026-12-30"},
     {"term":"Window dressing","def":"Fund managers buying recent winners or selling losers shortly before a reporting date, often year-end, so their holdings look better in reports.","added":"2026-12-29"},
     {"term":"Closing auction","def":"A short call phase at the end of the trading day in which orders are collected and matched at a single price, which sets the official closing level.","added":"2026-12-29"},

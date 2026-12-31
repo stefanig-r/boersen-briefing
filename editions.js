@@ -1,6 +1,395 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2026-12-31",
+    "headline": "DAX ends 2026 at 26,585 (+8.6% for the year) and Xetra is shut today; Wall Street slips for a third day as Fed minutes point to more rate hikes",
+    "intro": "Frankfurt closed the year on a quiet, shortened session with an eighth straight gain, while Wall Street fell as tech shares and hawkish Fed minutes weighed. Germany's exchange is closed today and reopens on Monday 4 January, so the main action is in US trading.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "26,585.06",
+        "change": "+0.35%",
+        "asOf": "Xetra close Wed 30 Dec (eighth straight gain; about +8.6% for 2026; record close 26,771.88)",
+        "source": {
+          "label": "aktiencheck: DAX Jahresschluss 2026 – 26.585 Punkte nach acht Gewinntagen",
+          "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"
+        }
+      },
+      {
+        "name": "MDAX",
+        "value": "31,511.05",
+        "change": "+0.01%",
+        "asOf": "Xetra close Wed 30 Dec (about +2.9% for 2026)",
+        "source": {
+          "label": "aktiencheck: DAX Jahresschluss 2026 – 26.585 Punkte nach acht Gewinntagen",
+          "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "about 6,313",
+        "change": "+0.3%",
+        "asOf": "Close Wed 30 Dec (rounded figures from cash.ch)",
+        "source": {
+          "label": "cash.ch: Dax beendet 2026 mit Jahresplus von 8,5 Prozent",
+          "url": "https://www.cash.ch/news/top-news/dax-beendet-2026-mit-jahresplus-von-85-prozent-995570"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,331.44",
+        "change": "−0.84%",
+        "asOf": "Close Wed 30 Dec (third straight daily loss)",
+        "source": {
+          "label": "The Company Chronicle: Stocks close lower on Fed hike signals (30 Dec)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,729.82",
+        "change": "−0.83%",
+        "asOf": "Close Wed 30 Dec",
+        "source": {
+          "label": "The Company Chronicle: Stocks close lower on Fed hike signals (30 Dec)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,962.51",
+        "change": "−0.98%",
+        "asOf": "Close Wed 30 Dec",
+        "source": {
+          "label": "The Company Chronicle: Stocks close lower on Fed hike signals (30 Dec)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "61,060.46",
+        "change": "+0.50%",
+        "asOf": "Tokyo close Wed 30 Dec (change computed from Tuesday's close of 60,755.81); Tokyo is closed today for the holiday",
+        "source": {
+          "label": "QNC News: Nikkei closes 2026 at 61,060.46 (30 Dec)",
+          "url": "https://qncnews.com/2026/12/30/nikkei-closes-2026-at-61060-46-in-first-year-end-finish-above-60000/"
+        }
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,602.23",
+        "change": "−0.5%",
+        "asOf": "Early trade Thu 31 Dec, about 03:10 CET (not the close)",
+        "source": {
+          "label": "AP via Yahoo Finance: Asian stocks track Wall St lower as rollercoaster year comes to an end",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "about 1.0600",
+        "change": "−0.28%",
+        "asOf": "Wed 30 Dec, end of day (Babypips recap)",
+        "source": {
+          "label": "Babypips: Financial & Forex Market Recap, 30 Dec 2026",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-30"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,522 USD",
+        "change": "−0.6%",
+        "asOf": "Wed 30 Dec (Babypips); other quotes differ, e.g. February futures near 3,555 USD intraday",
+        "source": {
+          "label": "Babypips: Financial & Forex Market Recap, 30 Dec 2026",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-30"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "87.03 USD",
+        "change": "−2.6%",
+        "asOf": "Close Wed 30 Dec",
+        "source": {
+          "label": "BNN Bloomberg: Wall Street losses mount in final stretch of 2026 (30 Dec)",
+          "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "about 49,000 USD",
+        "change": "not available",
+        "asOf": "Fri 25 Dec, the latest verified level (not a 30 Dec quote)",
+        "source": {
+          "label": "Crypto Daily: Bitcoin ends 2026 near $49,000 (25 Dec)",
+          "url": "https://cryptodaily.co.uk/2026/12/bitcoin-ends-2026-near-49-000-down-almost-half-in-cryptos-worst-year-ever"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "3.26%",
+        "change": "not available",
+        "asOf": "Wed 23 Dec, 17:40 CET (latest verified figure)",
+        "source": {
+          "label": "aktiencheck: Bundesanleihen Jahresbilanz 2026 (23 Dec)",
+          "url": "https://aktiencheck.de/artikel/bundesanleihen-jahresbilanz-2026-zehnjaehrige-326-prozent-weihnachtsrally"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "5.06%",
+        "change": "−0.01 pts",
+        "asOf": "Close Wed 30 Dec (from 5.07%)",
+        "source": {
+          "label": "The Company Chronicle: Stocks close lower on Fed hike signals (30 Dec)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "DAX closes 2026 with an eighth straight gain and a year of +8.6%",
+        "summary": "The DAX rose 0.35% to 26,585.06 points on the last Xetra session of the year, which ended early at 14:00 on very low volume. SAP and Siemens supplied about two-thirds of the day's index gain, according to aktiencheck, and 31 of 40 members rose. Most of the year's gain came in the final eight sessions, and the index finished roughly 400 points below its November record area.",
+        "whyItMatters": "Year-end moves on thin volume say little about the new year's direction, but they set the starting level for January when full volume returns on 4 January.",
+        "sources": [
+          {
+            "label": "aktiencheck: DAX-Analyse des Tages (30 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-30"
+          },
+          {
+            "label": "aktiencheck: DAX Jahresschluss 2026 – 26.585 Punkte nach acht Gewinntagen",
+            "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"
+          }
+        ]
+      },
+      {
+        "title": "Wall Street falls for a third straight day",
+        "summary": "The S&P 500 lost 0.84% to 7,331.44, the Dow 0.98% and the Nasdaq Composite 0.83%, with technology the weakest area. Nvidia fell 2.5% and Micron 2.0%, while cybersecurity names such as CrowdStrike and Okta rose. Reports note the decline was already under way before the Fed minutes were published. The US 10-year yield stayed near 5.06%.",
+        "whyItMatters": "Doubts about returns on heavy AI spending, together with yields above 5%, continue to pressure the most richly valued tech shares and widen gaps between sectors.",
+        "sources": [
+          {
+            "label": "BNN Bloomberg: Wall Street losses mount in final stretch of 2026 (30 Dec)",
+            "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+          },
+          {
+            "label": "The Company Chronicle: Stocks close lower on Fed hike signals (30 Dec)",
+            "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+          }
+        ]
+      },
+      {
+        "title": "Fed minutes: officials expect further rate rises",
+        "summary": "The minutes of the 8–9 December meeting show the Fed raised rates by a quarter point, its second increase this year, and that a couple of participants had argued for a half-point move. Almost all officials expect more increases, citing elevated inflation and risks from tariffs and energy costs. Futures markets put the chance of a 25-basis-point hike in January at about 85%, according to CME FedWatch as reported by Yahoo Finance. The next meeting is on 26–27 January.",
+        "whyItMatters": "Higher expected interest rates raise the return that safer bonds offer and can weigh on shares valued on far-off profits, while supporting the dollar.",
+        "sources": [
+          {
+            "label": "The Company Chronicle: Stocks close lower on Fed hike signals (30 Dec)",
+            "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+          },
+          {
+            "label": "Yahoo Finance: Gold price today, 30 Dec 2026",
+            "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-30-2026-gold-prices-dip-below-3600-on-strong-dollar-fed-expectations-144026133.html"
+          }
+        ]
+      },
+      {
+        "title": "Oil slips on a US inventory build; gold and the euro weaker on a firm dollar",
+        "summary": "Brent fell 2.6% to 87.03 dollars after a larger-than-expected rise in US crude stocks, though it remains well above its level of about 72 dollars before the US and Israeli attack on Iran in February. The dollar index rose about 0.2%, the euro slipped to around 1.06 dollars and gold lost roughly 0.6%. Media reports describe the oil market as largely shrugging off the recent US strikes on Cuba.",
+        "whyItMatters": "Energy prices feed into inflation and therefore into interest-rate expectations, so oil and the dollar are watched closely alongside company news.",
+        "sources": [
+          {
+            "label": "BNN Bloomberg: Wall Street losses mount in final stretch of 2026 (30 Dec)",
+            "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+          },
+          {
+            "label": "Babypips: Financial & Forex Market Recap, 30 Dec 2026",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-30"
+          }
+        ]
+      },
+      {
+        "title": "Year-end scorecard: Nikkei up about 20%, Bitcoin down by almost half, DAX winners and losers",
+        "summary": "Japan's Nikkei 225 closed 2026 at 61,060.46, its first year-end finish above 60,000, and headlines put its annual gain at about 20%. Bitcoin ends the year near 49,000 dollars, nearly half below its start, as Crypto Daily cites record hacks and weak sentiment. In the DAX, Bayer, Deutsche Börse and Symrise gained roughly 45–50% for the year, while Rheinmetall, Mercedes-Benz and Volkswagen lost about 30–45%.",
+        "whyItMatters": "The spread between winners and losers shows how unevenly 2026 played out, a reminder of the value of broad diversification over single bets.",
+        "sources": [
+          {
+            "label": "QNC News: Nikkei closes 2026 at 61,060.46 (30 Dec)",
+            "url": "https://qncnews.com/2026/12/30/nikkei-closes-2026-at-61060-46-in-first-year-end-finish-above-60000/"
+          },
+          {
+            "label": "Crypto Daily: Bitcoin ends 2026 near $49,000 (25 Dec)",
+            "url": "https://cryptodaily.co.uk/2026/12/bitcoin-ends-2026-near-49-000-down-almost-half-in-cryptos-worst-year-ever"
+          },
+          {
+            "label": "cash.ch: Dax beendet 2026 mit Jahresplus von 8,5 Prozent",
+            "url": "https://www.cash.ch/news/top-news/dax-beendet-2026-mit-jahresplus-von-85-prozent-995570"
+          }
+        ]
+      },
+      {
+        "title": "Quiet start to 2027: exchanges shut, key dates ahead",
+        "summary": "Xetra and most continental exchanges are closed today and tomorrow, and US markets are closed on 1 January; Frankfurt reopens on 4 January. Germany's minimum wage rises to 14.60 euros on 1 January, and a US chip-export law is due to take effect on 1 January without President Trump's signature, according to aktiencheck. A 5 January deadline in the dispute over US tariffs on EU goods and the first big data week of 2027 follow.",
+        "whyItMatters": "Policy deadlines and the first inflation and jobs figures of the year may reset rate expectations early in January.",
+        "sources": [
+          {
+            "label": "aktiencheck: DAX Ausblick – Xetra-Pause bis 4. Januar",
+            "url": "https://aktiencheck.de/artikel/dax-ausblick-xetra-pause-bis-4-januar-welche-termine-koennten-wall-street-ohne"
+          },
+          {
+            "label": "aktiencheck: Politik-Termine Januar 2027",
+            "url": "https://aktiencheck.de/artikel/politik-termine-januar-2027-zoelle-fed-mindestlohn-welche-entscheidungen-bewegen"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "change": "+1.21% to €195.50 (Xetra close 30 Dec)",
+        "note": "SAP rose for a fourth session in a row and was the largest contributor to the DAX's gain; aktiencheck found no new company news.",
+        "sources": [
+          {
+            "label": "aktiencheck: DAX-Analyse des Tages (30 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-30"
+          }
+        ]
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "Siemens was among the day's main index contributors. A Börse Express report (24 Dec) says preliminary orders of €81.2bn outpaced revenue of €59.8bn in fiscal 2026 (excluding Healthineers), helped by large rail orders, though high orders are not a guide to how fast revenue will grow.",
+        "sources": [
+          {
+            "label": "aktiencheck: DAX-Analyse des Tages (30 Dec)",
+            "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-30"
+          },
+          {
+            "label": "Börse Express: Siemens Aktie – Aufträge enteilen dem Umsatz (24 Dec)",
+            "url": "https://www.boerse-express.com/news/articles/siemens-aktie-auftraege-enteilen-dem-umsatz-974297"
+          }
+        ]
+      },
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "−2.5% to 136.67 USD (close 30 Dec)",
+        "note": "Shares fell with other chip names on the AI-spending worries; investigations into CEO Jensen Huang and the company's governance remain open, as reported on 17 December.",
+        "sources": [
+          {
+            "label": "BNN Bloomberg: Wall Street losses mount in final stretch of 2026 (30 Dec)",
+            "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+          },
+          {
+            "label": "The Company Chronicle: Stocks close lower on Fed hike signals (30 Dec)",
+            "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+          },
+          {
+            "label": "IG: Nvidia shares halve from record high as Jensen Huang scandal exposes AI cracks (17 Dec)",
+            "url": "https://www.ig.com/uk/news/nvidia-shares-halve-from-record-high-as-jensen-huang-scandal-exposes-ai-cracks-261217"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "No new company news. On 22 December ASML said US chip restrictions could disrupt global supplies; the US chip-export law is due to take effect on 1 January.",
+        "sources": [
+          {
+            "label": "EWN: US chip restrictions could disrupt global supplies – ASML (22 Dec)",
+            "url": "https://www.ewn.co.za/2026/12/22/us-chip-restrictions-could-disrupt-global-supplies-asml"
+          },
+          {
+            "label": "aktiencheck: DAX Ausblick – Xetra-Pause bis 4. Januar",
+            "url": "https://aktiencheck.de/artikel/dax-ausblick-xetra-pause-bis-4-januar-welche-termine-koennten-wall-street-ohne"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "+0.07% to 462.17 USD (close 30 Dec)",
+        "note": "No significant news; the shares were roughly flat on a down day for the Nasdaq.",
+        "sources": [
+          {
+            "label": "The Company Chronicle: Stocks close lower on Fed hike signals (30 Dec)",
+            "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+          }
+        ]
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news"
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-31",
+        "time": "02:30",
+        "event": "China official manufacturing PMI, December (previous 49.4)",
+        "why": "Year-end read on China's industry; the result was not yet retrieved for this edition."
+      },
+      {
+        "date": "2026-12-31",
+        "time": "",
+        "event": "Xetra closed; EU deadline on US steel-product tariffs",
+        "why": "The EU Commission could suspend tariff benefits for US goods if steel keeps being taxed above 15%, per aktiencheck."
+      },
+      {
+        "date": "2026-12-31",
+        "time": "14:30",
+        "event": "US initial jobless claims",
+        "why": "Weekly gauge of the US job market; US stock markets trade as usual until 22:00 CET."
+      },
+      {
+        "date": "2027-01-01",
+        "time": "",
+        "event": "New Year's Day: global markets closed; US chip-export law due to take effect",
+        "why": "Rules for chip exports could affect companies such as ASML and NVIDIA."
+      },
+      {
+        "date": "2027-01-04",
+        "time": "10:30",
+        "event": "Xetra reopens; euro-area Sentix investor confidence, January (consensus 1.0)",
+        "why": "First read on investor mood in the new year."
+      },
+      {
+        "date": "2027-01-05",
+        "time": "14:00",
+        "event": "German inflation, December flash (consensus 2.9%; previous 2.6%); unemployment rate 09:55; US ISM manufacturing 16:00",
+        "why": "Inflation data shape expectations for ECB policy."
+      },
+      {
+        "date": "2027-01-06",
+        "time": "11:00",
+        "event": "Euro-area inflation, December flash (consensus 3.7%); first 2027 10-year Bund auction; US ADP payrolls 14:15",
+        "why": "Shows price pressure in the euro area and demand for German debt."
+      },
+      {
+        "date": "2027-01-07",
+        "time": "16:00",
+        "event": "US ISM services index (consensus 55.2)",
+        "why": "Measures activity in the largest part of the US economy."
+      },
+      {
+        "date": "2027-01-08",
+        "time": "14:30",
+        "event": "US jobs report, December (consensus +67,000)",
+        "why": "A key input for the Fed's 26–27 January meeting."
+      }
+    ],
+    "learn": {
+      "term": "Book-to-bill ratio",
+      "explanation": "The book-to-bill ratio compares the value of new orders received with the revenue recorded over the same period. A figure above 1 means a company is winning more orders than it is delivering, which can fill its order book. Siemens' preliminary fiscal 2026 numbers (orders €81.2bn against revenue €59.8bn) work out to about 1.36 by our own calculation. Because large orders can take years to turn into revenue, the ratio hints at future sales but does not guarantee them."
+    }
+  },
+  {
     "date": "2026-12-30",
     "headline": "DAX gains for a seventh straight day to 26,493.64 on a thin year-end session, while Wall Street slips as the 10-year US yield tops 5%; Fed minutes due tonight",
     "intro": "Frankfurt edged higher again on very low trading volume, while Wall Street ended lower as chip shares and rising bond yields weighed. Asian markets are mixed this morning, and attention turns to the Fed minutes this evening before most exchanges close for New Year.",

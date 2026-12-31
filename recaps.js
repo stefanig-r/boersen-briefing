@@ -1,6 +1,148 @@
 // Market Briefing – recaps. Newest first. Weekly on Fridays, monthly on the last trading day of the month.
 window.MARKET_BRIEFING_RECAPS = [
   {
+    "type": "month",
+    "id": "2026-12",
+    "label": "December 2026",
+    "headline": "A year-end rally lifts the DAX to +8.6% for 2026, while US stocks end the month little changed under rate-hike worries",
+    "summary": "Between the 30 November and 30 December closes the DAX gained about 4.8% and the MDAX 6.2%, while the S&P 500 lost about 0.2% and the Dow 1.7%. Rate-hike expectations, chip-export rules and AI-spending doubts shaped the month. US figures run to the 30 December close; the final US session of the year (31 December) is not included.",
+    "performance": [
+      {
+        "name": "DAX (30 Nov–30 Dec)",
+        "weekChange": "+4.77%"
+      },
+      {
+        "name": "MDAX (30 Nov–30 Dec)",
+        "weekChange": "+6.18%"
+      },
+      {
+        "name": "Euro Stoxx 50 (30 Nov–30 Dec)",
+        "weekChange": "+3.63%"
+      },
+      {
+        "name": "S&P 500 (30 Nov–30 Dec)",
+        "weekChange": "−0.18%"
+      },
+      {
+        "name": "Dow Jones (30 Nov–30 Dec)",
+        "weekChange": "−1.69%"
+      },
+      {
+        "name": "Nasdaq Composite (30 Nov–30 Dec)",
+        "weekChange": "+1.02%"
+      }
+    ],
+    "top": [
+      {
+        "title": "DAX rebounds from a mid-December dip to finish the year +8.6%",
+        "text": "The DAX fell back below 25,000 on 11 December, then rose in eight straight sessions to close the year at 26,585.06. Thin year-end volume means the late rally should be read cautiously.",
+        "sources": [
+          {
+            "label": "Deutsche Börse: Aktien 2026 – Die Indizes zeigen nur die halbe Wahrheit (21 Dec)",
+            "url": "https://live.deutsche-boerse.com/nachrichten/aktien-2026-die-indizes-zeigen-nur-die-halbe-wahrheit"
+          },
+          {
+            "label": "aktiencheck: DAX Jahresschluss 2026 – 26.585 Punkte nach acht Gewinntagen",
+            "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"
+          }
+        ]
+      },
+      {
+        "title": "Central banks keep tightening",
+        "text": "The Fed raised rates by a quarter point at its 8–9 December meeting, and the ECB lifted its deposit rate to 2.75% in December, according to aktiencheck. The US 10-year yield ended the month above 5% and futures price a further Fed hike in January.",
+        "sources": [
+          {
+            "label": "The Company Chronicle: Stocks close lower on Fed hike signals (30 Dec)",
+            "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+          },
+          {
+            "label": "aktiencheck: Bundesanleihen Jahresbilanz 2026 (23 Dec)",
+            "url": "https://aktiencheck.de/artikel/bundesanleihen-jahresbilanz-2026-zehnjaehrige-326-prozent-weihnachtsrally"
+          }
+        ]
+      },
+      {
+        "title": "US shares slip at the end of the month",
+        "text": "The S&P 500, Dow and Nasdaq fell for three days in a row into 30 December, with technology weakest as doubts about AI spending persisted.",
+        "sources": [
+          {
+            "label": "BNN Bloomberg: Wall Street losses mount in final stretch of 2026 (30 Dec)",
+            "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+          },
+          {
+            "label": "The Company Chronicle: Stocks close lower on Fed hike signals (30 Dec)",
+            "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+          }
+        ]
+      },
+      {
+        "title": "Nvidia remains under a cloud",
+        "text": "Nvidia's shares have roughly halved from their October peak at one point in December, according to IG, amid investigations involving CEO Jensen Huang and concerns about governance. The stock fell another 2.5% on 30 December.",
+        "sources": [
+          {
+            "label": "IG: Nvidia shares halve from record high as Jensen Huang scandal exposes AI cracks (17 Dec)",
+            "url": "https://www.ig.com/uk/news/nvidia-shares-halve-from-record-high-as-jensen-huang-scandal-exposes-ai-cracks-261217"
+          },
+          {
+            "label": "The Company Chronicle: Stocks close lower on Fed hike signals (30 Dec)",
+            "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+          }
+        ]
+      },
+      {
+        "title": "US chip-export rules hit ASML and chip stocks",
+        "text": "ASML warned on 22 December that new US export curbs could disrupt global supplies. The law is due to take effect on 1 January without President Trump's signature.",
+        "sources": [
+          {
+            "label": "EWN: US chip restrictions could disrupt global supplies – ASML (22 Dec)",
+            "url": "https://www.ewn.co.za/2026/12/22/us-chip-restrictions-could-disrupt-global-supplies-asml"
+          },
+          {
+            "label": "aktiencheck: DAX Ausblick – Xetra-Pause bis 4. Januar",
+            "url": "https://aktiencheck.de/artikel/dax-ausblick-xetra-pause-bis-4-januar-welche-termine-koennten-wall-street-ohne"
+          }
+        ]
+      },
+      {
+        "title": "Oil stays elevated; Bitcoin ends a hard year",
+        "text": "Brent closed the month at 87.03 dollars, still well above its pre-February level, while Bitcoin ended 2026 near 49,000 dollars, almost half lower on the year.",
+        "sources": [
+          {
+            "label": "BNN Bloomberg: Wall Street losses mount in final stretch of 2026 (30 Dec)",
+            "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+          },
+          {
+            "label": "Al-Monitor: Oil shrugs off Cuba strikes despite risk of Hormuz replay",
+            "url": "https://al-monitor.com/originals/2026/12/oil-shrugs-cuba-strikes-despite-risk-hormuz-replay"
+          },
+          {
+            "label": "Crypto Daily: Bitcoin ends 2026 near $49,000 (25 Dec)",
+            "url": "https://cryptodaily.co.uk/2026/12/bitcoin-ends-2026-near-49-000-down-almost-half-in-cryptos-worst-year-ever"
+          }
+        ]
+      },
+      {
+        "title": "Clear winners and losers in the DAX for 2026",
+        "text": "Bayer, Deutsche Börse and Symrise gained roughly 45–50% in 2026, while Rheinmetall, Mercedes-Benz and Volkswagen lost about 30–45%, according to cash.ch.",
+        "sources": [
+          {
+            "label": "cash.ch: Dax beendet 2026 mit Jahresplus von 8,5 Prozent",
+            "url": "https://www.cash.ch/news/top-news/dax-beendet-2026-mit-jahresplus-von-85-prozent-995570"
+          },
+          {
+            "label": "Deutsche Börse: Aktien 2026 – Die Indizes zeigen nur die halbe Wahrheit (21 Dec)",
+            "url": "https://live.deutsche-boerse.com/nachrichten/aktien-2026-die-indizes-zeigen-nur-die-halbe-wahrheit"
+          }
+        ]
+      }
+    ],
+    "outlook": [
+      "Xetra reopens on Monday 4 January; German and euro-area inflation flashes follow on 5 and 6 January.",
+      "The US jobs report on 8 January and the Fed meeting on 26–27 January will test the market's expectation of another rate hike.",
+      "Watch the US chip-export law, the EU–US tariff deadlines and the Q4 earnings season for AI-related spending signals."
+    ]
+  },
+  {
     "type": "week",
     "id": "2026-W52",
     "label": "Week 52 · 21–25 December 2026",
