@@ -1,6 +1,86 @@
 // Market Briefing – recaps. Newest first. Weekly on Fridays, monthly on the last trading day of the month.
 window.MARKET_BRIEFING_RECAPS = [
   {
+    "type": "week",
+    "id": "2026-W53",
+    "label": "Week 53 · 28–31 December 2026",
+    "headline": "A quiet year-end week: the DAX extends its winning streak while Wall Street falls for four days on rising yields and oil",
+    "summary": "In a holiday-thinned week, the DAX rose 1.06% from Wednesday 23 December to its last close of 2026 on 30 December, while US indices fell between 2.0% and 2.8% from 24 to 31 December. Hawkish Fed minutes, a 7% jump in Brent and a 10-year US yield of 5.2% weighed on US shares. Xetra, Wall Street and Tokyo are closed today.",
+    "performance": [
+      {
+        "name": "DAX (Wed 23 Dec to Wed 30 Dec; my calculation from closes)",
+        "weekChange": "+1.06%"
+      },
+      {
+        "name": "S&P 500 (Thu 24 Dec to Thu 31 Dec)",
+        "weekChange": "−2.2%"
+      },
+      {
+        "name": "Nasdaq Composite (Thu 24 Dec to Thu 31 Dec)",
+        "weekChange": "−2.8%"
+      },
+      {
+        "name": "Dow Jones (Thu 24 Dec to Thu 31 Dec)",
+        "weekChange": "−2.0%"
+      }
+    ],
+    "top": [
+      {
+        "title": "DAX closes 2026 at 26,585.06",
+        "text": "The DAX rose for an eighth straight session to finish the year about 8.6% higher, on very low volume. It closed 23 December at 26,305.62.",
+        "sources": [
+          {
+            "label": "aktiencheck: DAX Jahresschluss 2026 – 26.585 Punkte nach acht Gewinntagen",
+            "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"
+          }
+        ]
+      },
+      {
+        "title": "Wall Street ends with four losing days",
+        "text": "The S&P 500 closed 2026 at 7,265.61, up 6.1% for the year but about 7% below its October record. It fell in each of the last four months of the year.",
+        "sources": [
+          {
+            "label": "The Star (Malaysia): US stocks end 2026 with fourth straight loss (31 Dec)",
+            "url": "https://www.thestar.com.my/business/2027/01/01/us-stocks-end-2026-with-fourth-straight-loss"
+          },
+          {
+            "label": "Le Private Banker: Wall Street ends 2026 with a fourth straight loss",
+            "url": "https://leprivatebanker.com/2026/12/31/wall-street-ends-2026-with-a-fourth-straight-loss-as-the-sp-500-finishes-7-below-its-october-record/"
+          }
+        ]
+      },
+      {
+        "title": "Oil and yields jump on Iran reports",
+        "text": "Brent settled at 90.33 USD (+7.1%) on Thursday after reports of US discussions on military options against Iran. The US 10-year yield rose to 5.21%.",
+        "sources": [
+          {
+            "label": "AP via NV Daily: Markets slide, oil prices soar and Treasury yields tick higher to close out 2026",
+            "url": "https://www.nvdaily.com/associated_press_national/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_9a07055d-f2f8-5293-bf26-d79f79202ad1.html"
+          }
+        ]
+      },
+      {
+        "title": "Chip export law and copper tariff start on 1 January",
+        "text": "The chip law takes effect without the president's signature, and a 15% tariff on refined copper also begins. Copper jumped 10.1% and Freeport-McMoRan 12.5% on Thursday.",
+        "sources": [
+          {
+            "label": "Börse Express: Nvidia, ASML und seltene Erden – das Chipgesetz kommt ohne Trumps Unterschrift",
+            "url": "https://www.boerse-express.com/news/articles/nvidia-asml-und-seltene-erden-das-chipgesetz-kommt-ohne-trumps-unterschrift-974796"
+          },
+          {
+            "label": "AP via NV Daily: Markets slide, oil prices soar and Treasury yields tick higher to close out 2026",
+            "url": "https://www.nvdaily.com/associated_press_national/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_9a07055d-f2f8-5293-bf26-d79f79202ad1.html"
+          }
+        ]
+      }
+    ],
+    "outlook": [
+      "Monday 4 January: Xetra reopens after the holiday; euro-area Sentix investor confidence is the first data point.",
+      "Tuesday and Wednesday: German (5 Jan) and euro-area (6 Jan) December inflation flash estimates, plus US ISM manufacturing and ADP payrolls.",
+      "Friday 8 January: US jobs report, consensus about +67,000, a key input for expectations on Fed rate hikes."
+    ]
+  },
+  {
     "type": "month",
     "id": "2026-12",
     "label": "December 2026",

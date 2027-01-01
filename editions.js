@@ -1,6 +1,344 @@
 // Market Briefing – daily editions. Newest edition first.
 window.MARKET_BRIEFING_EDITIONS = [
   {
+    "date": "2027-01-01",
+    "headline": "Markets are closed for New Year's Day after Wall Street ends 2026 with a fourth straight loss; Brent jumps 7% on Iran reports and the US 10-year yield reaches 5.2%",
+    "intro": "Stock exchanges in Germany, the US and Japan are shut today, so the latest moves come from Thursday's US session, where shares fell on a sharp jump in oil prices and bond yields. Xetra reopens on Monday 4 January with the DAX at 26,585 after an eight-day winning run.",
+    "markets": [
+      {
+        "name": "DAX",
+        "value": "26,585.06",
+        "change": "+0.35%",
+        "asOf": "Xetra close Wed 30 Dec (last session of 2026; about +8.6% for the year); Xetra is closed until Mon 4 Jan",
+        "source": {
+          "label": "aktiencheck: DAX Jahresschluss 2026 – 26.585 Punkte nach acht Gewinntagen",
+          "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"
+        }
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "value": "about 6,301",
+        "change": "−0.17%",
+        "asOf": "Close Wed 30 Dec (figure as reported at 17:31 CET)",
+        "source": {
+          "label": "finanzen.at: KI-Boom und Ölschock prägten Börsenjahr 2026",
+          "url": "https://www.finanzen.at/nachrichten/devisen/ki-boom-und-oelschock-praegten-boersenjahr-2026-1036856768"
+        }
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,265.61",
+        "change": "−0.90%",
+        "asOf": "Close Thu 31 Dec (fourth straight loss; +6.1% for 2026)",
+        "source": {
+          "label": "AP via NV Daily: Markets slide, oil prices soar and Treasury yields tick higher to close out 2026",
+          "url": "https://www.nvdaily.com/associated_press_national/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_9a07055d-f2f8-5293-bf26-d79f79202ad1.html"
+        }
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,493.17",
+        "change": "−0.96%",
+        "asOf": "Close Thu 31 Dec (+5.4% for 2026)",
+        "source": {
+          "label": "The Star (Malaysia): US stocks end 2026 with fourth straight loss (31 Dec)",
+          "url": "https://www.thestar.com.my/business/2027/01/01/us-stocks-end-2026-with-fourth-straight-loss"
+        }
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,520.78",
+        "change": "−0.88%",
+        "asOf": "Close Thu 31 Dec (+3.0% for 2026)",
+        "source": {
+          "label": "The Star (Malaysia): US stocks end 2026 with fourth straight loss (31 Dec)",
+          "url": "https://www.thestar.com.my/business/2027/01/01/us-stocks-end-2026-with-fourth-straight-loss"
+        }
+      },
+      {
+        "name": "Nikkei 225",
+        "value": "61,060.46",
+        "change": "+0.50%",
+        "asOf": "Tokyo close Wed 30 Dec (latest available; Tokyo is closed for the New Year holiday)",
+        "source": {
+          "label": "QNC News: Nikkei closes 2026 at 61,060.46 (30 Dec)",
+          "url": "https://qncnews.com/2026/12/30/nikkei-closes-2026-at-61060-46-in-first-year-end-finish-above-60000/"
+        }
+      },
+      {
+        "name": "EUR/USD",
+        "value": "1.0538",
+        "change": "−0.56%",
+        "asOf": "Daily close of a broker feed for Thu 31 Dec (feed time zone GMT+3); a 2026 low of 1.0554 was reported during the day",
+        "source": {
+          "label": "FXNX: Market notes, 31 Dec 2026",
+          "url": "https://fxnx.com/en/analysis/archive/2026-12-31"
+        }
+      },
+      {
+        "name": "Gold",
+        "value": "about 3,571 USD",
+        "change": "+1.40%",
+        "asOf": "Daily close of a broker feed for Thu 31 Dec (feed time zone GMT+3); quotes differ by provider",
+        "source": {
+          "label": "FXNX: Market notes, 31 Dec 2026",
+          "url": "https://fxnx.com/en/analysis/archive/2026-12-31"
+        }
+      },
+      {
+        "name": "Brent crude",
+        "value": "90.33 USD",
+        "change": "+7.1%",
+        "asOf": "Settlement Thu 31 Dec",
+        "source": {
+          "label": "AP via NV Daily: Markets slide, oil prices soar and Treasury yields tick higher to close out 2026",
+          "url": "https://www.nvdaily.com/associated_press_national/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_9a07055d-f2f8-5293-bf26-d79f79202ad1.html"
+        }
+      },
+      {
+        "name": "Bitcoin",
+        "value": "about 49,267 USD",
+        "change": "+2.05%",
+        "asOf": "Daily close of a broker feed for Thu 31 Dec (feed time zone GMT+3)",
+        "source": {
+          "label": "FXNX: Market notes, 31 Dec 2026",
+          "url": "https://fxnx.com/en/analysis/archive/2026-12-31"
+        }
+      },
+      {
+        "name": "10-year Bund yield",
+        "value": "3.29%",
+        "change": "not available",
+        "asOf": "Tue 29 Dec, 16:43 CET (latest verified figure)",
+        "source": {
+          "label": "aktiencheck: Bundesanleihen – letzter Handelstag 2026, Zehnjährige 3,29%",
+          "url": "https://aktiencheck.de/artikel/bundesanleihen-letzter-handelstag-2026-zehnjaehrige-329-prozent-30-12-2026"
+        }
+      },
+      {
+        "name": "10-year US Treasury yield",
+        "value": "5.21%",
+        "change": "+15 bp (from 5.06%)",
+        "asOf": "Close Thu 31 Dec",
+        "source": {
+          "label": "AP via NV Daily: Markets slide, oil prices soar and Treasury yields tick higher to close out 2026",
+          "url": "https://www.nvdaily.com/associated_press_national/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_9a07055d-f2f8-5293-bf26-d79f79202ad1.html"
+        }
+      }
+    ],
+    "news": [
+      {
+        "title": "Wall Street ends 2026 with a fourth straight daily loss as oil and yields jump",
+        "summary": "The S&P 500 fell 0.9% to 7,265.61 on Thursday, the Dow 0.88% to 49,520.78 and the Nasdaq Composite 0.96% to 24,493.17. About 88% of S&P 500 stocks declined, and technology was the biggest drag. The S&P 500 still rose 6.1% for 2026, its weakest year since 2022 according to press reports, and it lost ground in each of the last four months of the year. Media reports tie the fall to higher oil prices and bond yields.",
+        "whyItMatters": "Rising yields make shares relatively less attractive and raise financing costs for companies, which is why the bond market has been a key driver of stock moves since autumn.",
+        "sources": [
+          {
+            "label": "AP via NV Daily: Markets slide, oil prices soar and Treasury yields tick higher to close out 2026",
+            "url": "https://www.nvdaily.com/associated_press_national/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_9a07055d-f2f8-5293-bf26-d79f79202ad1.html"
+          },
+          {
+            "label": "The Star (Malaysia): US stocks end 2026 with fourth straight loss (31 Dec)",
+            "url": "https://www.thestar.com.my/business/2027/01/01/us-stocks-end-2026-with-fourth-straight-loss"
+          }
+        ]
+      },
+      {
+        "title": "Brent crude jumps 7% after reports that the US is weighing military options against Iran",
+        "summary": "Brent settled at 90.33 USD a barrel, up 7.1% on the day. AP says a New York Times report described discussions in the US administration about military options against Iran after attacks on ships in the Strait of Hormuz. Other outlets put WTI at about 80.64 USD, up roughly 5.6%. Over the year Brent has moved between about 60 and 120 USD, according to finanzen.at.",
+        "whyItMatters": "Higher oil prices feed into inflation, which can keep central banks from cutting rates, and they hit energy-intensive industries such as chemicals and airlines while helping oil producers.",
+        "sources": [
+          {
+            "label": "AP via NV Daily: Markets slide, oil prices soar and Treasury yields tick higher to close out 2026",
+            "url": "https://www.nvdaily.com/associated_press_national/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_9a07055d-f2f8-5293-bf26-d79f79202ad1.html"
+          },
+          {
+            "label": "finanzen.at: KI-Boom und Ölschock prägten Börsenjahr 2026",
+            "url": "https://www.finanzen.at/nachrichten/devisen/ki-boom-und-oelschock-praegten-boersenjahr-2026-1036856768"
+          }
+        ]
+      },
+      {
+        "title": "US 10-year yield rises to 5.21%, the highest since mid-October",
+        "summary": "The 10-year Treasury yield climbed from 5.06% to 5.21% and the 2-year from 4.83% to 4.99%, according to AP. Investors worry about inflation and further Fed rate increases; the Fed raised rates in September and again in early December and signalled more hikes for 2027. The 10-year yield is roughly 104 basis points higher than at the end of 2025.",
+        "whyItMatters": "US yields set a benchmark for borrowing costs worldwide, so they can pull German yields up too and weigh on valuations of growth companies.",
+        "sources": [
+          {
+            "label": "AP via NV Daily: Markets slide, oil prices soar and Treasury yields tick higher to close out 2026",
+            "url": "https://www.nvdaily.com/associated_press_national/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_9a07055d-f2f8-5293-bf26-d79f79202ad1.html"
+          },
+          {
+            "label": "Le Private Banker: Wall Street ends 2026 with a fourth straight loss",
+            "url": "https://leprivatebanker.com/2026/12/31/wall-street-ends-2026-with-a-fourth-straight-loss-as-the-sp-500-finishes-7-below-its-october-record/"
+          }
+        ]
+      },
+      {
+        "title": "US tariff on refined copper starts today; copper and miners jump",
+        "summary": "A 15% US duty on refined copper imports applies from 1 January 2027, according to FXNX, and AP reports copper jumped 10.1% on Thursday. Freeport-McMoRan rose 12.5% and Southern Copper 4.5%, per the Star. Other reports say the rate is due to rise to 30% in 2028, though that detail rests on a single source.",
+        "whyItMatters": "Copper is used in cables, motors and grids, so higher prices can raise costs for industrial and electrical companies while benefiting miners.",
+        "sources": [
+          {
+            "label": "AP via NV Daily: Markets slide, oil prices soar and Treasury yields tick higher to close out 2026",
+            "url": "https://www.nvdaily.com/associated_press_national/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_9a07055d-f2f8-5293-bf26-d79f79202ad1.html"
+          },
+          {
+            "label": "The Star (Malaysia): US stocks end 2026 with fourth straight loss (31 Dec)",
+            "url": "https://www.thestar.com.my/business/2027/01/01/us-stocks-end-2026-with-fourth-straight-loss"
+          },
+          {
+            "label": "FXNX: Market notes, 31 Dec 2026",
+            "url": "https://fxnx.com/en/analysis/archive/2026-12-31"
+          }
+        ]
+      },
+      {
+        "title": "US chip export law takes effect today without Trump's signature",
+        "summary": "The bill, passed unanimously by Congress, restricts China's access to advanced AI chips and chipmaking equipment, and it becomes law on 1 January after the president let the signing window pass. Börse Express says it bars Nvidia's B200 and B300 chips from China and could affect servicing of ASML machines already installed there, with a 150-day window for coordination with allies. AP reports AI chipmakers fell on Thursday ahead of the start date, and press reports say Beijing is considering rare-earth export curbs.",
+        "whyItMatters": "China is a large customer for chip and equipment makers, and a supply dispute over rare earths could disrupt production elsewhere in the chain.",
+        "sources": [
+          {
+            "label": "Börse Express: Nvidia, ASML und seltene Erden – das Chipgesetz kommt ohne Trumps Unterschrift",
+            "url": "https://www.boerse-express.com/news/articles/nvidia-asml-und-seltene-erden-das-chipgesetz-kommt-ohne-trumps-unterschrift-974796"
+          },
+          {
+            "label": "AP via NV Daily: Markets slide, oil prices soar and Treasury yields tick higher to close out 2026",
+            "url": "https://www.nvdaily.com/associated_press_national/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_9a07055d-f2f8-5293-bf26-d79f79202ad1.html"
+          }
+        ]
+      },
+      {
+        "title": "A year of AI doubts, an oil shock and rising rates: how 2026 looked for markets",
+        "summary": "Finanzen.at sums up 2026 as a record rally followed by an autumn correction, with doubts about returns on data-centre spending, higher yields and an oil shock after the Iran war began. The DAX finished up about 8.6%, the Nasdaq Composite 5.4% and the Dow 3.0%. Nvidia ended the year down 27.7% and below its October high, according to the Star.",
+        "whyItMatters": "The year shows that index gains can hide large swings underneath, a reminder for long-term investors about diversification and time horizon.",
+        "sources": [
+          {
+            "label": "finanzen.at: KI-Boom und Ölschock prägten Börsenjahr 2026",
+            "url": "https://www.finanzen.at/nachrichten/devisen/ki-boom-und-oelschock-praegten-boersenjahr-2026-1036856768"
+          },
+          {
+            "label": "The Star (Malaysia): US stocks end 2026 with fourth straight loss (31 Dec)",
+            "url": "https://www.thestar.com.my/business/2027/01/01/us-stocks-end-2026-with-fourth-straight-loss"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "change": "−1.3% (close Thu 31 Dec)",
+        "note": "Shares fell with other AI chipmakers ahead of the US chip export law taking effect today, and ended 2026 down 27.7%, according to the Star. Börse Express says the law adds limited near-term change because Nvidia had already stopped H200 shipments to China.",
+        "sources": [
+          {
+            "label": "The Star (Malaysia): US stocks end 2026 with fourth straight loss (31 Dec)",
+            "url": "https://www.thestar.com.my/business/2027/01/01/us-stocks-end-2026-with-fourth-straight-loss"
+          },
+          {
+            "label": "Börse Express: Nvidia, ASML und seltene Erden – das Chipgesetz kommt ohne Trumps Unterschrift",
+            "url": "https://www.boerse-express.com/news/articles/nvidia-asml-und-seltene-erden-das-chipgesetz-kommt-ohne-trumps-unterschrift-974796"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "change": "−1.1% (close Thu 31 Dec)",
+        "note": "Microsoft fell with the rest of big tech on Thursday; no company-specific news was found.",
+        "sources": [
+          {
+            "label": "AP via NV Daily: Markets slide, oil prices soar and Treasury yields tick higher to close out 2026",
+            "url": "https://www.nvdaily.com/associated_press_national/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_9a07055d-f2f8-5293-bf26-d79f79202ad1.html"
+          }
+        ]
+      },
+      {
+        "name": "ASML",
+        "ticker": "ASML",
+        "note": "Börse Express says the new US chip law could affect servicing of ASML machines already installed in China, which made up almost 30% of Q2 revenue in its installed-base business, with a 150-day coordination window for allies.",
+        "sources": [
+          {
+            "label": "Börse Express: Nvidia, ASML und seltene Erden – das Chipgesetz kommt ohne Trumps Unterschrift",
+            "url": "https://www.boerse-express.com/news/articles/nvidia-asml-und-seltene-erden-das-chipgesetz-kommt-ohne-trumps-unterschrift-974796"
+          }
+        ]
+      },
+      {
+        "name": "SAP",
+        "ticker": "SAP",
+        "note": "No significant news"
+      },
+      {
+        "name": "Siemens",
+        "ticker": "SIE",
+        "note": "No significant news"
+      },
+      {
+        "name": "Allianz",
+        "ticker": "ALV",
+        "note": "No significant news"
+      },
+      {
+        "name": "iShares Core MSCI World ETF",
+        "ticker": "EUNL",
+        "note": "No significant news. The broad US-heavy market it tracks fell on Thursday with the S&P 500 (−0.9%)."
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2027-01-01",
+        "time": "",
+        "event": "New Year's Day: Xetra, Wall Street and Tokyo closed; US chip export law and 15% refined-copper tariff take effect",
+        "why": "Rules that can affect chip, equipment and industrial companies start while markets are shut."
+      },
+      {
+        "date": "2027-01-04",
+        "time": "10:30",
+        "event": "Xetra reopens; euro-area Sentix investor confidence, January (consensus 1.0, previous 0.7)",
+        "why": "First read on investor mood in the new year."
+      },
+      {
+        "date": "2027-01-05",
+        "time": "09:55",
+        "event": "German unemployment rate, December (consensus 6.4%)",
+        "why": "Shows the state of Germany's job market."
+      },
+      {
+        "date": "2027-01-05",
+        "time": "14:00",
+        "event": "German inflation, December flash (consensus 2.9%; previous 2.6%); US ISM manufacturing 16:00 (consensus 55.1)",
+        "why": "Inflation figures shape expectations for ECB policy."
+      },
+      {
+        "date": "2027-01-05",
+        "time": "",
+        "event": "German federal 2-year bond auction",
+        "why": "Heavy government issuance starts the year, per aktiencheck, which can affect yields."
+      },
+      {
+        "date": "2027-01-06",
+        "time": "11:00",
+        "event": "Euro-area inflation, December flash (consensus 3.7%); US ADP payrolls 14:15 (consensus +45,000)",
+        "why": "Show price pressure in the euro area and early signs for US hiring."
+      },
+      {
+        "date": "2027-01-07",
+        "time": "16:00",
+        "event": "US ISM services index (consensus 55.2)",
+        "why": "Measures activity in the largest part of the US economy."
+      },
+      {
+        "date": "2027-01-08",
+        "time": "14:30",
+        "event": "US jobs report, December (consensus +67,000; unemployment 4.1% expected)",
+        "why": "A key input for expectations on further Fed rate hikes."
+      }
+    ],
+    "learn": {
+      "term": "Risk premium",
+      "explanation": "A risk premium is the extra price or return the market demands for taking on uncertainty. On Thursday, reports that the US was weighing action against Iran pushed Brent up 7.1% because traders added a war-risk premium to oil, reflecting a possible disruption to supplies through the Strait of Hormuz. The premium can disappear as quickly as it appears if the threat fades, even when no barrel of oil has actually been lost. Bond and share markets use the same idea: investors expect higher returns for riskier assets than for safe ones."
+    }
+  },
+  {
     "date": "2026-12-31",
     "headline": "DAX ends 2026 at 26,585 (+8.6% for the year) and Xetra is shut today; Wall Street slips for a third day as Fed minutes point to more rate hikes",
     "intro": "Frankfurt closed the year on a quiet, shortened session with an eighth straight gain, while Wall Street fell as tech shares and hawkish Fed minutes weighed. Germany's exchange is closed today and reopens on Monday 4 January, so the main action is in US trading.",
